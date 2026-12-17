@@ -1,0 +1,960 @@
+{
+ "suite": "BENG-rot0",
+ "dataset": "canon_beng_rot0.json",
+ "dataset_sha256": "92dfebfa3242a6434260355ee8bcb91197e7d63276f1060264539a60644892d9",
+ "n_instances": 10,
+ "lns_config_sha256": "5aed186dbd2f6cf3a6552f50143634325a4bdb16ac669bf10c0d304120b801aa",
+ "lns_engine_sha256": "d39cc4cea20bb820a5a3ffcbc9261693416fcb0f4f26458e2c36466044b9234e",
+ "time_limit_s": 1.0,
+ "methods_requested": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "rollout3_included": true,
+ "base_seed": 20261217,
+ "seed_rule": "eval_seed = base_seed + instance_index (same for every repair method)",
+ "host": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "cpu_count": 8,
+  "python": "3.11.7"
+ },
+ "wall_sec": 29.648216009140015,
+ "ts": 1797496719.5193338,
+ "instances": [
+  {
+   "name": "BENG01.ins2D",
+   "idx": 0,
+   "family": "BENG",
+   "n": 20,
+   "W": 25,
+   "H": 10,
+   "rot": 0,
+   "lns_seed": 20261217,
+   "greedy": {
+    "bins": 4,
+    "avg_last": 0.384,
+    "valid": true,
+    "errs": [],
+    "sec": 0.000381583000489627,
+    "cpu_sec": 0.0002449999999999952
+   },
+   "rollout3": {
+    "bins": 4,
+    "avg_last": 0.376,
+    "valid": true,
+    "errs": [],
+    "sec": 0.00393991599958099,
+    "cpu_sec": 0.0015059999999999935
+   },
+   "lns": {
+    "LNS-Evolved": {
+     "bins": 4,
+     "min_fill": 0.672,
+     "last_fill": 0.672,
+     "iters": 45786,
+     "sec_engine": 1.000016625,
+     "cpu_engine_sec": 0.977772,
+     "sec": 1.000311958000566,
+     "cpu_sec": 0.9779309999999999,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|area": {
+     "bins": 4,
+     "min_fill": 0.664,
+     "last_fill": 0.744,
+     "iters": 110022,
+     "sec_engine": 1.000000292,
+     "cpu_engine_sec": 0.979161,
+     "sec": 1.000110124999992,
+     "cpu_sec": 0.9792719999999997,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 4,
+     "min_fill": 0.676,
+     "last_fill": 0.7,
+     "iters": 102934,
+     "sec_engine": 1.000002583,
+     "cpu_engine_sec": 0.978129,
+     "sec": 1.000108750000436,
+     "cpu_sec": 0.978234,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-CP|area": {
+     "bins": 4,
+     "min_fill": 0.712,
+     "last_fill": 0.712,
+     "iters": 107506,
+     "sec_engine": 1.000007667,
+     "cpu_engine_sec": 0.980908,
+     "sec": 1.0001137919998655,
+     "cpu_sec": 0.9810160000000003,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BAF|area": {
+     "bins": 4,
+     "min_fill": 0.672,
+     "last_fill": 0.684,
+     "iters": 114451,
+     "sec_engine": 1.000011833,
+     "cpu_engine_sec": 0.97668,
+     "sec": 1.0001808750002965,
+     "cpu_sec": 0.9768509999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797496695.0257778
+  },
+  {
+   "name": "BENG02.ins2D",
+   "idx": 1,
+   "family": "BENG",
+   "n": 40,
+   "W": 25,
+   "H": 10,
+   "rot": 0,
+   "lns_seed": 20261218,
+   "greedy": {
+    "bins": 7,
+    "avg_last": 0.192,
+    "valid": true,
+    "errs": [],
+    "sec": 0.0003177500002493616,
+    "cpu_sec": 0.0003180000000000127
+   },
+   "rollout3": {
+    "bins": 7,
+    "avg_last": 0.168,
+    "valid": true,
+    "errs": [],
+    "sec": 0.008015291999981855,
+    "cpu_sec": 0.007963999999999999
+   },
+   "lns": {
+    "LNS-Evolved": {
+     "bins": 7,
+     "min_fill": 0.66,
+     "last_fill": 0.888,
+     "iters": 13665,
+     "sec_engine": 1.000003791,
+     "cpu_engine_sec": 0.979414,
+     "sec": 1.0001408329999322,
+     "cpu_sec": 0.979552,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|area": {
+     "bins": 7,
+     "min_fill": 0.716,
+     "last_fill": 0.716,
+     "iters": 53543,
+     "sec_engine": 1.000003667,
+     "cpu_engine_sec": 0.98318,
+     "sec": 1.0001437920000171,
+     "cpu_sec": 0.98332,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 7,
+     "min_fill": 0.704,
+     "last_fill": 0.704,
+     "iters": 53325,
+     "sec_engine": 1.000019333,
+     "cpu_engine_sec": 0.978341,
+     "sec": 1.0001930000007633,
+     "cpu_sec": 0.9785170000000001,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-CP|area": {
+     "bins": 7,
+     "min_fill": 0.696,
+     "last_fill": 0.748,
+     "iters": 50976,
+     "sec_engine": 1.000023458,
+     "cpu_engine_sec": 0.982752,
+     "sec": 1.0001966670006368,
+     "cpu_sec": 0.9829269999999997,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BAF|area": {
+     "bins": 7,
+     "min_fill": 0.7,
+     "last_fill": 0.72,
+     "iters": 54441,
+     "sec_engine": 1.0000155,
+     "cpu_engine_sec": 0.978351,
+     "sec": 1.0001554999998916,
+     "cpu_sec": 0.9784920000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797496695.034606
+  },
+  {
+   "name": "BENG03.ins2D",
+   "idx": 2,
+   "family": "BENG",
+   "n": 60,
+   "W": 25,
+   "H": 10,
+   "rot": 0,
+   "lns_seed": 20261219,
+   "greedy": {
+    "bins": 9,
+    "avg_last": 0.676,
+    "valid": true,
+    "errs": [],
+    "sec": 0.0009114999993471429,
+    "cpu_sec": 0.0009119999999995798
+   },
+   "rollout3": {
+    "bins": 9,
+    "avg_last": 0.616,
+    "valid": true,
+    "errs": [],
+    "sec": 0.03758395800014114,
+    "cpu_sec": 0.03713199999999972
+   },
+   "lns": {
+    "LNS-Evolved": {
+     "bins": 9,
+     "min_fill": 0.88,
+     "last_fill": 0.88,
+     "iters": 6864,
+     "sec_engine": 1.000004542,
+     "cpu_engine_sec": 0.963743,
+     "sec": 1.0002799170006256,
+     "cpu_sec": 0.9640189999999995,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|area": {
+     "bins": 9,
+     "min_fill": 0.888,
+     "last_fill": 0.92,
+     "iters": 38895,
+     "sec_engine": 1.000009375,
+     "cpu_engine_sec": 0.985394,
+     "sec": 1.0001998750003622,
+     "cpu_sec": 0.9855850000000004,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 9,
+     "min_fill": 0.888,
+     "last_fill": 0.888,
+     "iters": 38790,
+     "sec_engine": 1.000011458,
+     "cpu_engine_sec": 0.984717,
+     "sec": 1.0001638339999772,
+     "cpu_sec": 0.9848680000000005,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-CP|area": {
+     "bins": 9,
+     "min_fill": 0.88,
+     "last_fill": 0.952,
+     "iters": 37200,
+     "sec_engine": 1.000012,
+     "cpu_engine_sec": 0.984154,
+     "sec": 1.0001640000000407,
+     "cpu_sec": 0.984306000000001,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BAF|area": {
+     "bins": 9,
+     "min_fill": 0.848,
+     "last_fill": 0.856,
+     "iters": 39659,
+     "sec_engine": 1.000023459,
+     "cpu_engine_sec": 0.979842,
+     "sec": 1.0002029999996012,
+     "cpu_sec": 0.980008999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797496700.0655591
+  },
+  {
+   "name": "BENG04.ins2D",
+   "idx": 3,
+   "family": "BENG",
+   "n": 80,
+   "W": 25,
+   "H": 10,
+   "rot": 0,
+   "lns_seed": 20261220,
+   "greedy": {
+    "bins": 11,
+    "avg_last": 0.82,
+    "valid": true,
+    "errs": [],
+    "sec": 0.001067499999408028,
+    "cpu_sec": 0.001068000000000069
+   },
+   "rollout3": {
+    "bins": 11,
+    "avg_last": 0.816,
+    "valid": true,
+    "errs": [],
+    "sec": 0.10315070900014689,
+    "cpu_sec": 0.10057200000000055
+   },
+   "lns": {
+    "LNS-Evolved": {
+     "bins": 11,
+     "min_fill": 0.944,
+     "last_fill": 0.944,
+     "iters": 4768,
+     "sec_engine": 1.000075334,
+     "cpu_engine_sec": 0.968567,
+     "sec": 1.0003244579993407,
+     "cpu_sec": 0.9688180000000006,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|area": {
+     "bins": 11,
+     "min_fill": 0.952,
+     "last_fill": 0.956,
+     "iters": 31827,
+     "sec_engine": 1.000009334,
+     "cpu_engine_sec": 0.98374,
+     "sec": 1.0001822499998525,
+     "cpu_sec": 0.9839130000000003,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 12,
+     "min_fill": 0.82,
+     "last_fill": 0.84,
+     "iters": 31801,
+     "sec_engine": 1.000003208,
+     "cpu_engine_sec": 0.976273,
+     "sec": 1.0001702079998722,
+     "cpu_sec": 0.9764390000000001,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-CP|area": {
+     "bins": 11,
+     "min_fill": 0.944,
+     "last_fill": 1.0,
+     "iters": 31242,
+     "sec_engine": 1.000001583,
+     "cpu_engine_sec": 0.983894,
+     "sec": 1.0001630839997233,
+     "cpu_sec": 0.9840560000000007,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BAF|area": {
+     "bins": 11,
+     "min_fill": 0.952,
+     "last_fill": 0.952,
+     "iters": 33148,
+     "sec_engine": 1.000016875,
+     "cpu_engine_sec": 0.98198,
+     "sec": 1.0001714580002954,
+     "cpu_sec": 0.9821340000000003,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797496700.140028
+  },
+  {
+   "name": "BENG05.ins2D",
+   "idx": 4,
+   "family": "BENG",
+   "n": 100,
+   "W": 25,
+   "H": 10,
+   "rot": 0,
+   "lns_seed": 20261221,
+   "greedy": {
+    "bins": 14,
+    "avg_last": 0.504,
+    "valid": true,
+    "errs": [],
+    "sec": 0.002297083000485145,
+    "cpu_sec": 0.002065999999999235
+   },
+   "rollout3": {
+    "bins": 14,
+    "avg_last": 0.38,
+    "valid": true,
+    "errs": [],
+    "sec": 0.2263455000002068,
+    "cpu_sec": 0.2202699999999993
+   },
+   "lns": {
+    "LNS-Evolved": {
+     "bins": 14,
+     "min_fill": 0.892,
+     "last_fill": 0.908,
+     "iters": 4119,
+     "sec_engine": 1.000276834,
+     "cpu_engine_sec": 0.977273,
+     "sec": 1.0004718749996755,
+     "cpu_sec": 0.977469000000001,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|area": {
+     "bins": 14,
+     "min_fill": 0.9,
+     "last_fill": 0.916,
+     "iters": 27661,
+     "sec_engine": 1.0000565,
+     "cpu_engine_sec": 0.965582,
+     "sec": 1.0002418750000288,
+     "cpu_sec": 0.9657669999999996,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 14,
+     "min_fill": 0.916,
+     "last_fill": 0.928,
+     "iters": 29673,
+     "sec_engine": 1.000016833,
+     "cpu_engine_sec": 0.97744,
+     "sec": 1.000196541999685,
+     "cpu_sec": 0.9776199999999999,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-CP|area": {
+     "bins": 14,
+     "min_fill": 0.904,
+     "last_fill": 0.916,
+     "iters": 26019,
+     "sec_engine": 1.0000045,
+     "cpu_engine_sec": 0.978382,
+     "sec": 1.000191334000192,
+     "cpu_sec": 0.9785690000000002,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BAF|area": {
+     "bins": 14,
+     "min_fill": 0.876,
+     "last_fill": 0.912,
+     "iters": 29006,
+     "sec_engine": 1.007132958,
+     "cpu_engine_sec": 0.976268,
+     "sec": 1.0075979160001225,
+     "cpu_sec": 0.9765869999999985,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797496705.303046
+  },
+  {
+   "name": "BENG06.ins2D",
+   "idx": 5,
+   "family": "BENG",
+   "n": 40,
+   "W": 40,
+   "H": 25,
+   "rot": 0,
+   "lns_seed": 20261222,
+   "greedy": {
+    "bins": 2,
+    "avg_last": 0.451,
+    "valid": true,
+    "errs": [],
+    "sec": 0.00047829100003582425,
+    "cpu_sec": 0.0004779999999993123
+   },
+   "rollout3": {
+    "bins": 2,
+    "avg_last": 0.42,
+    "valid": true,
+    "errs": [],
+    "sec": 0.01523941699997522,
+    "cpu_sec": 0.015095999999999776
+   },
+   "lns": {
+    "LNS-Evolved": {
+     "bins": 2,
+     "min_fill": 0.625,
+     "last_fill": 0.625,
+     "iters": 14844,
+     "sec_engine": 1.000100542,
+     "cpu_engine_sec": 0.985058,
+     "sec": 1.0002921670002252,
+     "cpu_sec": 0.9852509999999999,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|area": {
+     "bins": 2,
+     "min_fill": 0.65,
+     "last_fill": 0.65,
+     "iters": 60188,
+     "sec_engine": 1.000010792,
+     "cpu_engine_sec": 0.963668,
+     "sec": 1.0001419579994035,
+     "cpu_sec": 0.9637999999999991,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 2,
+     "min_fill": 0.663,
+     "last_fill": 0.663,
+     "iters": 61923,
+     "sec_engine": 1.000000667,
+     "cpu_engine_sec": 0.973709,
+     "sec": 1.0001256249997823,
+     "cpu_sec": 0.9738339999999983,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-CP|area": {
+     "bins": 2,
+     "min_fill": 0.709,
+     "last_fill": 0.711,
+     "iters": 51669,
+     "sec_engine": 1.000010208,
+     "cpu_engine_sec": 0.973551,
+     "sec": 1.0001875830002973,
+     "cpu_sec": 0.9737280000000013,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BAF|area": {
+     "bins": 2,
+     "min_fill": 0.67,
+     "last_fill": 0.67,
+     "iters": 58840,
+     "sec_engine": 1.000002,
+     "cpu_engine_sec": 0.977854,
+     "sec": 1.000159708000865,
+     "cpu_sec": 0.9780110000000004,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797496705.156789
+  },
+  {
+   "name": "BENG07.ins2D",
+   "idx": 6,
+   "family": "BENG",
+   "n": 80,
+   "W": 40,
+   "H": 25,
+   "rot": 0,
+   "lns_seed": 20261223,
+   "greedy": {
+    "bins": 3,
+    "avg_last": 0.676,
+    "valid": true,
+    "errs": [],
+    "sec": 0.001960624999810534,
+    "cpu_sec": 0.0019569999999990983
+   },
+   "rollout3": {
+    "bins": 3,
+    "avg_last": 0.673,
+    "valid": true,
+    "errs": [],
+    "sec": 0.15822070899957907,
+    "cpu_sec": 0.14267200000000102
+   },
+   "lns": {
+    "LNS-Evolved": {
+     "bins": 3,
+     "min_fill": 0.844,
+     "last_fill": 0.844,
+     "iters": 2388,
+     "sec_engine": 1.000064,
+     "cpu_engine_sec": 0.969648,
+     "sec": 1.000259250000454,
+     "cpu_sec": 0.9698430000000009,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|area": {
+     "bins": 3,
+     "min_fill": 0.857,
+     "last_fill": 0.857,
+     "iters": 20717,
+     "sec_engine": 1.000030458,
+     "cpu_engine_sec": 0.973104,
+     "sec": 1.0002891669992096,
+     "cpu_sec": 0.9733619999999981,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 3,
+     "min_fill": 0.875,
+     "last_fill": 0.875,
+     "iters": 23884,
+     "sec_engine": 1.00006575,
+     "cpu_engine_sec": 0.984828,
+     "sec": 1.0003519589999996,
+     "cpu_sec": 0.9851160000000014,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-CP|area": {
+     "bins": 3,
+     "min_fill": 0.884,
+     "last_fill": 0.884,
+     "iters": 16857,
+     "sec_engine": 1.000040541,
+     "cpu_engine_sec": 0.981423,
+     "sec": 1.0003382919994692,
+     "cpu_sec": 0.9817210000000003,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BAF|area": {
+     "bins": 3,
+     "min_fill": 0.877,
+     "last_fill": 0.892,
+     "iters": 20154,
+     "sec_engine": 1.000033625,
+     "cpu_engine_sec": 0.983974,
+     "sec": 1.0003256669997427,
+     "cpu_sec": 0.9842660000000016,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797496710.318678
+  },
+  {
+   "name": "BENG08.ins2D",
+   "idx": 7,
+   "family": "BENG",
+   "n": 120,
+   "W": 40,
+   "H": 25,
+   "rot": 0,
+   "lns_seed": 20261224,
+   "greedy": {
+    "bins": 5,
+    "avg_last": 0.092,
+    "valid": true,
+    "errs": [],
+    "sec": 0.009767124999598309,
+    "cpu_sec": 0.004125999999999408
+   },
+   "rollout3": {
+    "bins": 5,
+    "avg_last": 0.034,
+    "valid": true,
+    "errs": [],
+    "sec": 0.6129438749994733,
+    "cpu_sec": 0.5848329999999997
+   },
+   "lns": {
+    "LNS-Evolved": {
+     "bins": 5,
+     "min_fill": 0.275,
+     "last_fill": 0.275,
+     "iters": 946,
+     "sec_engine": 1.000704583,
+     "cpu_engine_sec": 0.989827,
+     "sec": 1.0011025000003428,
+     "cpu_sec": 0.9902260000000016,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|area": {
+     "bins": 5,
+     "min_fill": 0.663,
+     "last_fill": 0.758,
+     "iters": 13034,
+     "sec_engine": 1.000019667,
+     "cpu_engine_sec": 0.980149,
+     "sec": 1.0003821669997706,
+     "cpu_sec": 0.980513000000002,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 5,
+     "min_fill": 0.411,
+     "last_fill": 0.411,
+     "iters": 15993,
+     "sec_engine": 1.000023708,
+     "cpu_engine_sec": 0.983486,
+     "sec": 1.000273417000244,
+     "cpu_sec": 0.9837360000000004,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-CP|area": {
+     "bins": 5,
+     "min_fill": 0.665,
+     "last_fill": 0.665,
+     "iters": 9915,
+     "sec_engine": 1.000029667,
+     "cpu_engine_sec": 0.975287,
+     "sec": 1.0003562499996406,
+     "cpu_sec": 0.9756150000000012,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BAF|area": {
+     "bins": 5,
+     "min_fill": 0.295,
+     "last_fill": 0.295,
+     "iters": 11823,
+     "sec_engine": 1.000070167,
+     "cpu_engine_sec": 0.98581,
+     "sec": 1.0004345830002421,
+     "cpu_sec": 0.9861739999999983,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797496710.928583
+  },
+  {
+   "name": "BENG09.ins2D",
+   "idx": 8,
+   "family": "BENG",
+   "n": 160,
+   "W": 40,
+   "H": 25,
+   "rot": 0,
+   "lns_seed": 20261225,
+   "greedy": {
+    "bins": 6,
+    "avg_last": 0.018,
+    "valid": true,
+    "errs": [],
+    "sec": 0.011132083999655151,
+    "cpu_sec": 0.011091999999997881
+   },
+   "rollout3": {
+    "bins": 6,
+    "avg_last": 0.01,
+    "valid": true,
+    "errs": [],
+    "sec": 1.5755972919996566,
+    "cpu_sec": 1.5427420000000005
+   },
+   "lns": {
+    "LNS-Evolved": {
+     "bins": 6,
+     "min_fill": 0.206,
+     "last_fill": 0.206,
+     "iters": 490,
+     "sec_engine": 1.001226625,
+     "cpu_engine_sec": 0.984334,
+     "sec": 1.001551959000608,
+     "cpu_sec": 0.9846600000000016,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|area": {
+     "bins": 6,
+     "min_fill": 0.506,
+     "last_fill": 0.549,
+     "iters": 8401,
+     "sec_engine": 1.000093625,
+     "cpu_engine_sec": 0.964617,
+     "sec": 1.000359374999789,
+     "cpu_sec": 0.9648819999999994,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 6,
+     "min_fill": 0.409,
+     "last_fill": 0.409,
+     "iters": 11529,
+     "sec_engine": 1.000078458,
+     "cpu_engine_sec": 0.963321,
+     "sec": 1.0004864170005021,
+     "cpu_sec": 0.9637300000000018,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-CP|area": {
+     "bins": 6,
+     "min_fill": 0.685,
+     "last_fill": 0.685,
+     "iters": 6269,
+     "sec_engine": 1.000001167,
+     "cpu_engine_sec": 0.961803,
+     "sec": 1.0002894159997595,
+     "cpu_sec": 0.9620910000000009,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BAF|area": {
+     "bins": 6,
+     "min_fill": 0.349,
+     "last_fill": 0.349,
+     "iters": 9670,
+     "sec_engine": 1.000055375,
+     "cpu_engine_sec": 0.982592,
+     "sec": 1.0005214160000833,
+     "cpu_sec": 0.983034,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797496716.908842
+  },
+  {
+   "name": "BENG10.ins2D",
+   "idx": 9,
+   "family": "BENG",
+   "n": 200,
+   "W": 40,
+   "H": 25,
+   "rot": 0,
+   "lns_seed": 20261226,
+   "greedy": {
+    "bins": 7,
+    "avg_last": 0.246,
+    "valid": true,
+    "errs": [],
+    "sec": 0.01641162499981874,
+    "cpu_sec": 0.016308999999999685
+   },
+   "rollout3": {
+    "bins": 7,
+    "avg_last": 0.217,
+    "valid": true,
+    "errs": [],
+    "sec": 3.536213625000528,
+    "cpu_sec": 3.450109000000001
+   },
+   "lns": {
+    "LNS-Evolved": {
+     "bins": 7,
+     "min_fill": 0.571,
+     "last_fill": 0.571,
+     "iters": 292,
+     "sec_engine": 1.00031725,
+     "cpu_engine_sec": 0.973894,
+     "sec": 1.0007030830001895,
+     "cpu_sec": 0.9742789999999992,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|area": {
+     "bins": 7,
+     "min_fill": 0.696,
+     "last_fill": 0.87,
+     "iters": 7951,
+     "sec_engine": 1.000078459,
+     "cpu_engine_sec": 0.974135,
+     "sec": 1.0003991250005129,
+     "cpu_sec": 0.974454999999999,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 7,
+     "min_fill": 0.572,
+     "last_fill": 0.572,
+     "iters": 9475,
+     "sec_engine": 1.000090917,
+     "cpu_engine_sec": 0.985242,
+     "sec": 1.0005649999993693,
+     "cpu_sec": 0.9857170000000011,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-CP|area": {
+     "bins": 7,
+     "min_fill": 0.743,
+     "last_fill": 0.755,
+     "iters": 5710,
+     "sec_engine": 1.000103209,
+     "cpu_engine_sec": 0.993966,
+     "sec": 1.000451707999673,
+     "cpu_sec": 0.9943160000000013,
+     "valid": true,
+     "errs": []
+    },
+    "LNS-Classical-BAF|area": {
+     "bins": 7,
+     "min_fill": 0.611,
+     "last_fill": 0.611,
+     "iters": 7083,
+     "sec_engine": 1.000045084,
+     "cpu_engine_sec": 0.98637,
+     "sec": 1.0005274590002955,
+     "cpu_sec": 0.986853,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797496719.4840808
+  }
+ ],
+ "summary": {
+  "greedy_bins": 68,
+  "greedy_invalid": 0,
+  "rollout3_bins": 68,
+  "rollout3_invalid": 0,
+  "lns_bins": {
+   "LNS-Evolved": 68,
+   "LNS-Classical-BSSF|area": 68,
+   "LNS-Classical-BSSF|maxside": 69,
+   "LNS-Classical-CP|area": 68,
+   "LNS-Classical-BAF|area": 68
+  },
+  "lns_invalid": {
+   "LNS-Evolved": 0,
+   "LNS-Classical-BSSF|area": 0,
+   "LNS-Classical-BSSF|maxside": 0,
+   "LNS-Classical-CP|area": 0,
+   "LNS-Classical-BAF|area": 0
+  },
+  "lns_iters_total": {
+   "LNS-Evolved": 94162,
+   "LNS-Classical-BSSF|area": 372239,
+   "LNS-Classical-BSSF|maxside": 379327,
+   "LNS-Classical-CP|area": 343363,
+   "LNS-Classical-BAF|area": 378275
+  },
+  "lns_cpu_sec_total": {
+   "LNS-Evolved": 9.76953,
+   "LNS-Classical-BSSF|area": 9.752730000000001,
+   "LNS-Classical-BSSF|maxside": 9.785486,
+   "LNS-Classical-CP|area": 9.796120000000002,
+   "LNS-Classical-BAF|area": 9.809721
+  },
+  "lns_wall_sec_total": {
+   "LNS-Evolved": 10.00543800000196,
+   "LNS-Classical-BSSF|area": 10.002449708998938,
+   "LNS-Classical-BSSF|maxside": 10.002634752000631,
+   "LNS-Classical-CP|area": 10.002452125999298,
+   "LNS-Classical-BAF|area": 10.010277582001436
+  }
+ }
+}

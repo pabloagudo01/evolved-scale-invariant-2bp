@@ -1,0 +1,36 @@
+{
+ "source": "published lns-2bp reference results (Wei et al. 2013), frozen files",
+ "lns2bp": {
+  "n": 538,
+  "noR": {
+   "time_sum_ms": 2211771,
+   "time_mean_ms": 4111.098513011152,
+   "time_max_ms": 59873,
+   "zeros": 101,
+   "bins": 7459
+  },
+  "R": {
+   "time_sum_ms": 2153374,
+   "time_mean_ms": 4002.553903345725,
+   "time_max_ms": 59136,
+   "zeros": 88,
+   "bins": 7190
+  }
+ },
+ "large": {
+  "n": 200,
+  "time_sum_ms": 56229667,
+  "time_mean_ms": 281148.335,
+  "time_median_ms": 271014.5,
+  "time_max_ms": 598982,
+  "time_min_ms": 13067,
+  "time_sum_hours": 15.619351944444444,
+  "time_mean_s": 281.14833500000003,
+  "time_max_s": 598.982,
+  "bins_R": 11841
+ },
+ "source_sha256": {
+  "lns2bp_ref.json": "46d63ec027e3189dc4a55e4a2f770fb3e9abf853f40e71a5cfb72a8afefa7dac",
+  "lns_large_ref.json": "61a1dc37973c7bec5d5eb6b6728a9a74c177cdf4bfe7bca4bd97d2dfd682da6b"
+ }
+}

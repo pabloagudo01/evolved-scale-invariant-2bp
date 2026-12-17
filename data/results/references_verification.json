@@ -1,0 +1,336 @@
+{
+ "references": {
+  "lodi2002survey": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Two-dimensional packing problems: A survey",
+   "authors": [
+    "Andrea Lodi",
+    "Silvano Martello",
+    "Michele Monaci"
+   ],
+   "journal": "European Journal of Operational Research",
+   "volume": "141",
+   "issue": "2",
+   "pages": "241-252",
+   "year": 2002,
+   "doi": "10.1016/s0377-2217(02)00123-6",
+   "url": "https://doi.org/10.1016/s0377-2217(02)00123-6"
+  },
+  "lodimartellovigo1999": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Heuristic and Metaheuristic Approaches for a Class of Two-Dimensional Bin Packing Problems",
+   "authors": [
+    "Andrea Lodi",
+    "Silvano Martello",
+    "Daniele Vigo"
+   ],
+   "journal": "INFORMS Journal on Computing",
+   "volume": "11",
+   "issue": "4",
+   "pages": "345-357",
+   "year": 1999,
+   "doi": "10.1287/ijoc.11.4.345",
+   "url": "https://doi.org/10.1287/ijoc.11.4.345"
+  },
+  "wascher2007": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "An improved typology of cutting and packing problems",
+   "authors": [
+    "Gerhard W\u00e4scher",
+    "Heike Hau\u00dfner",
+    "Holger Schumann"
+   ],
+   "journal": "European Journal of Operational Research",
+   "volume": "183",
+   "issue": "3",
+   "pages": "1109-1130",
+   "year": 2007,
+   "doi": "10.1016/j.ejor.2005.12.047",
+   "url": "https://doi.org/10.1016/j.ejor.2005.12.047",
+   "note": "Published online 2006-06-20; EJOR volume 183, issue 3, pages 1109-1130, year 2007."
+  },
+  "christensen2017": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Approximation and online algorithms for multidimensional bin packing: A survey",
+   "authors": [
+    "Henrik I. Christensen",
+    "Arindam Khan",
+    "Sebastian Pokutta",
+    "Prasad Tetali"
+   ],
+   "journal": "Computer Science Review",
+   "volume": "24",
+   "issue": null,
+   "pages": "63-79",
+   "year": 2017,
+   "doi": "10.1016/j.cosrev.2016.12.001",
+   "url": "https://doi.org/10.1016/j.cosrev.2016.12.001"
+  },
+  "berkey1987": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Two-Dimensional Finite Bin-Packing Algorithms",
+   "authors": [
+    "J. O. Berkey",
+    "P. Y. Wang"
+   ],
+   "journal": "Journal of the Operational Research Society",
+   "volume": "38",
+   "issue": "5",
+   "pages": "423-429",
+   "year": 1987,
+   "doi": "10.1057/jors.1987.70",
+   "url": "https://doi.org/10.1057/jors.1987.70"
+  },
+  "martello1998": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Exact Solution of the Two-Dimensional Finite Bin Packing Problem",
+   "authors": [
+    "Silvano Martello",
+    "Daniele Vigo"
+   ],
+   "journal": "Management Science",
+   "volume": "44",
+   "issue": "3",
+   "pages": "388-399",
+   "year": 1998,
+   "doi": "10.1287/mnsc.44.3.388",
+   "url": "https://doi.org/10.1287/mnsc.44.3.388"
+  },
+  "bengtsson1982": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Packing Rectangular Pieces--A Heuristic Approach",
+   "authors": [
+    "B.-E. Bengtsson"
+   ],
+   "journal": "The Computer Journal",
+   "volume": "25",
+   "issue": "3",
+   "pages": "353-357",
+   "year": 1982,
+   "doi": "10.1093/comjnl/25.3.353",
+   "url": "https://doi.org/10.1093/comjnl/25.3.353"
+  },
+  "iori2022": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "2DPackLib: a two-dimensional cutting and packing library",
+   "authors": [
+    "Manuel Iori",
+    "Vin\u00edcius Loti de Lima",
+    "Silvano Martello",
+    "Michele Monaci"
+   ],
+   "journal": "Optimization Letters",
+   "volume": "16",
+   "issue": "2",
+   "pages": "471-480",
+   "year": 2022,
+   "doi": "10.1007/s11590-021-01808-y",
+   "url": "https://doi.org/10.1007/s11590-021-01808-y",
+   "note": "Published online 2021-10-12; Optimization Letters volume 16, issue 2, pages 471-480, year 2022."
+  },
+  "coffman1980": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Performance Bounds for Level-Oriented Two-Dimensional Packing Algorithms",
+   "authors": [
+    "E. G. Coffman, Jr.",
+    "M. R. Garey",
+    "D. S. Johnson",
+    "R. E. Tarjan"
+   ],
+   "journal": "SIAM Journal on Computing",
+   "volume": "9",
+   "issue": "4",
+   "pages": "808-826",
+   "year": 1980,
+   "doi": "10.1137/0209062",
+   "url": "https://doi.org/10.1137/0209062"
+  },
+  "shaw1998": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Using Constraint Programming and Local Search Methods to Solve Vehicle Routing Problems",
+   "authors": [
+    "Paul Shaw"
+   ],
+   "journal": "Lecture Notes in Computer Science",
+   "volume": null,
+   "issue": null,
+   "pages": "417-431",
+   "year": 1998,
+   "doi": "10.1007/3-540-49481-2_30",
+   "url": "https://doi.org/10.1007/3-540-49481-2_30"
+  },
+  "wei2013": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "A goal-driven approach to the 2D bin packing and variable-sized bin packing problems",
+   "authors": [
+    "Lijun Wei",
+    "Wee-Chong Oon",
+    "Wenbin Zhu",
+    "Andrew Lim"
+   ],
+   "journal": "European Journal of Operational Research",
+   "volume": "224",
+   "issue": "1",
+   "pages": "110-121",
+   "year": 2013,
+   "doi": "10.1016/j.ejor.2012.08.005",
+   "url": "https://doi.org/10.1016/j.ejor.2012.08.005"
+  },
+  "burke2012": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Automating the Packing Heuristic Design Process with Genetic Programming",
+   "authors": [
+    "Edmund K. Burke",
+    "Matthew R. Hyde",
+    "Graham Kendall",
+    "John Woodward"
+   ],
+   "journal": "Evolutionary Computation",
+   "volume": "20",
+   "issue": "1",
+   "pages": "63-89",
+   "year": 2012,
+   "doi": "10.1162/evco_a_00044",
+   "url": "https://doi.org/10.1162/evco_a_00044"
+  },
+  "burke2013": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Hyper-heuristics: a survey of the state of the art",
+   "authors": [
+    "Edmund K Burke",
+    "Michel Gendreau",
+    "Matthew Hyde",
+    "Graham Kendall",
+    "Gabriela Ochoa",
+    "Ender \u00d6zcan",
+    "Rong Qu"
+   ],
+   "journal": "Journal of the Operational Research Society",
+   "volume": "64",
+   "issue": "12",
+   "pages": "1695-1724",
+   "year": 2013,
+   "doi": "10.1057/jors.2013.71",
+   "url": "https://doi.org/10.1057/jors.2013.71"
+  },
+  "romera2024": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Mathematical discoveries from program search with large language models",
+   "authors": [
+    "Bernardino Romera-Paredes",
+    "Mohammadamin Barekatain",
+    "Alexander Novikov",
+    "Matej Balog",
+    "M. Pawan Kumar",
+    "Emilien Dupont",
+    "Francisco J. R. Ruiz",
+    "Jordan S. Ellenberg",
+    "Pengming Wang",
+    "Omar Fawzi",
+    "Pushmeet Kohli",
+    "Alhussein Fawzi"
+   ],
+   "journal": "Nature",
+   "volume": "625",
+   "issue": "7995",
+   "pages": "468-475",
+   "year": 2024,
+   "doi": "10.1038/s41586-023-06924-6",
+   "url": "https://doi.org/10.1038/s41586-023-06924-6",
+   "note": "Published online 2023-12-14; Nature volume 625, issue 7995, pages 468-475, year 2024."
+  },
+  "wilcoxon1945": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Individual Comparisons by Ranking Methods",
+   "authors": [
+    "Frank Wilcoxon"
+   ],
+   "journal": "Biometrics Bulletin",
+   "volume": "1",
+   "issue": "6",
+   "pages": "80-83",
+   "year": 1945,
+   "doi": "10.2307/3001968",
+   "url": "https://doi.org/10.2307/3001968",
+   "note": "Crossref lists first page 80 only; full page range 80-83 confirmed via JSTOR stable/3001968 and the article PDF."
+  },
+  "cliff1993": {
+   "verified": true,
+   "source": "Crossref REST API (api.crossref.org/works/DOI)",
+   "checked_on": "2026-12-17",
+   "title": "Dominance statistics: Ordinal analyses to answer ordinal questions.",
+   "authors": [
+    "Norman Cliff"
+   ],
+   "journal": "Psychological Bulletin",
+   "volume": "114",
+   "issue": "3",
+   "pages": "494-509",
+   "year": 1993,
+   "doi": "10.1037/0033-2909.114.3.494",
+   "url": "https://doi.org/10.1037/0033-2909.114.3.494"
+  },
+  "holm1979": {
+   "verified": true,
+   "source": "JSTOR stable/4615733 and web search (multiple bibliographic records)",
+   "checked_on": "2026-12-17",
+   "title": "A simple sequentially rejective multiple test procedure",
+   "authors": [
+    "Sture Holm"
+   ],
+   "journal": "Scandinavian Journal of Statistics",
+   "volume": "6",
+   "issue": "2",
+   "pages": "65-70",
+   "year": 1979,
+   "url": "https://www.jstor.org/stable/4615733",
+   "doi": null
+  },
+  "jylanki2010": {
+   "verified": true,
+   "source": "Technical report cited in literature; original PDF and reference implementation repository",
+   "checked_on": "2026-12-17",
+   "title": "A Thousand Ways to Pack the Bin -- A Practical Approach to Two-Dimensional Rectangle Bin Packing",
+   "authors": [
+    "Jukka Jyl\u00e4nki"
+   ],
+   "year": 2010,
+   "howpublished": "Technical report, February 27",
+   "url": "https://raw.githubusercontent.com/rougier/freetype-gl/master/doc/RectangleBinPack.pdf",
+   "code_url": "https://github.com/juj/RectangleBinPack"
+  }
+ },
+ "n_references": 18,
+ "all_verified": true,
+ "bibliographic_policy": "No invented authors, years, pages or DOIs; every entry checked against a primary bibliographic record (Crossref REST API, JSTOR, or the original technical report)."
+}

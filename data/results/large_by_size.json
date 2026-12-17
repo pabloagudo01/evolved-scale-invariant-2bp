@@ -1,0 +1,123 @@
+{
+ "suite": "LargeScale-R-rot1",
+ "n_instances": 200,
+ "total_items": 174000,
+ "classes": {
+  "20": {
+   "n_instances": 40,
+   "items": 11600,
+   "Greedy-Evolved": 826,
+   "Oracle60": 832,
+   "Published-LNS": 808,
+   "LNS-Evolved": 819,
+   "LNS-Classical-BSSF|area": 825,
+   "LNS-Classical-BSSF|maxside": 825,
+   "LNS-Classical-CP|area": 824,
+   "LNS-Classical-BAF|area": 830,
+   "iterations": {
+    "LNS-Evolved": 39676,
+    "LNS-Classical-BSSF|area": 449441,
+    "LNS-Classical-BSSF|maxside": 547625,
+    "LNS-Classical-CP|area": 409513,
+    "LNS-Classical-BAF|area": 457424
+   },
+   "e_zero_iters": 0
+  },
+  "40": {
+   "n_instances": 40,
+   "items": 23200,
+   "Greedy-Evolved": 1625,
+   "Oracle60": 1634,
+   "Published-LNS": 1586,
+   "LNS-Evolved": 1621,
+   "LNS-Classical-BSSF|area": 1631,
+   "LNS-Classical-BSSF|maxside": 1627,
+   "LNS-Classical-CP|area": 1636,
+   "LNS-Classical-BAF|area": 1643,
+   "iterations": {
+    "LNS-Evolved": 41826,
+    "LNS-Classical-BSSF|area": 429808,
+    "LNS-Classical-BSSF|maxside": 512194,
+    "LNS-Classical-CP|area": 391789,
+    "LNS-Classical-BAF|area": 409307
+   },
+   "e_zero_iters": 0
+  },
+  "60": {
+   "n_instances": 40,
+   "items": 34800,
+   "Greedy-Evolved": 2416,
+   "Oracle60": 2432,
+   "Published-LNS": 2363,
+   "LNS-Evolved": 2412,
+   "LNS-Classical-BSSF|area": 2436,
+   "LNS-Classical-BSSF|maxside": 2426,
+   "LNS-Classical-CP|area": 2439,
+   "LNS-Classical-BAF|area": 2448,
+   "iterations": {
+    "LNS-Evolved": 22107,
+    "LNS-Classical-BSSF|area": 248951,
+    "LNS-Classical-BSSF|maxside": 317055,
+    "LNS-Classical-CP|area": 233220,
+    "LNS-Classical-BAF|area": 243102
+   },
+   "e_zero_iters": 6
+  },
+  "80": {
+   "n_instances": 40,
+   "items": 46400,
+   "Greedy-Evolved": 3219,
+   "Oracle60": 3248,
+   "Published-LNS": 3152,
+   "LNS-Evolved": 3218,
+   "LNS-Classical-BSSF|area": 3254,
+   "LNS-Classical-BSSF|maxside": 3239,
+   "LNS-Classical-CP|area": 3258,
+   "LNS-Classical-BAF|area": 3273,
+   "iterations": {
+    "LNS-Evolved": 7270,
+    "LNS-Classical-BSSF|area": 95584,
+    "LNS-Classical-BSSF|maxside": 128274,
+    "LNS-Classical-CP|area": 90797,
+    "LNS-Classical-BAF|area": 96534
+   },
+   "e_zero_iters": 10
+  },
+  "100": {
+   "n_instances": 40,
+   "items": 58000,
+   "Greedy-Evolved": 4008,
+   "Oracle60": 4044,
+   "Published-LNS": 3932,
+   "LNS-Evolved": 4006,
+   "LNS-Classical-BSSF|area": 4061,
+   "LNS-Classical-BSSF|maxside": 4040,
+   "LNS-Classical-CP|area": 4059,
+   "LNS-Classical-BAF|area": 4074,
+   "iterations": {
+    "LNS-Evolved": 5727,
+    "LNS-Classical-BSSF|area": 86367,
+    "LNS-Classical-BSSF|maxside": 114139,
+    "LNS-Classical-CP|area": 76850,
+    "LNS-Classical-BAF|area": 81320
+   },
+   "e_zero_iters": 10
+  }
+ },
+ "total_iterations": {
+  "LNS-Evolved": 116606,
+  "LNS-Classical-BSSF|area": 1310151,
+  "LNS-Classical-BSSF|maxside": 1619287,
+  "LNS-Classical-CP|area": 1202169,
+  "LNS-Classical-BAF|area": 1287687
+ },
+ "mean_iters_per_instance": {
+  "LNS-Evolved": 583.03,
+  "LNS-Classical-BSSF|area": 6550.755,
+  "LNS-Classical-BSSF|maxside": 8096.435,
+  "LNS-Classical-CP|area": 6010.845,
+  "LNS-Classical-BAF|area": 6438.435
+ },
+ "e_zero_iters_total": 26,
+ "e_lt10_iters_total": 38
+}

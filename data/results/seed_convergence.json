@@ -1,0 +1,5738 @@
+{
+ "seed1": {
+  "max_gen": 517,
+  "islands": 4,
+  "final_min_best": 1214,
+  "series": [
+   {
+    "gen": 1,
+    "min_best_so_far": 1221,
+    "mean_island_best_so_far": 1223.25
+   },
+   {
+    "gen": 2,
+    "min_best_so_far": 1221,
+    "mean_island_best_so_far": 1222.25
+   },
+   {
+    "gen": 3,
+    "min_best_so_far": 1221,
+    "mean_island_best_so_far": 1222.25
+   },
+   {
+    "gen": 4,
+    "min_best_so_far": 1221,
+    "mean_island_best_so_far": 1222.25
+   },
+   {
+    "gen": 5,
+    "min_best_so_far": 1221,
+    "mean_island_best_so_far": 1222.25
+   },
+   {
+    "gen": 6,
+    "min_best_so_far": 1221,
+    "mean_island_best_so_far": 1221.5
+   },
+   {
+    "gen": 7,
+    "min_best_so_far": 1220,
+    "mean_island_best_so_far": 1221.25
+   },
+   {
+    "gen": 8,
+    "min_best_so_far": 1220,
+    "mean_island_best_so_far": 1221.25
+   },
+   {
+    "gen": 9,
+    "min_best_so_far": 1220,
+    "mean_island_best_so_far": 1221.0
+   },
+   {
+    "gen": 10,
+    "min_best_so_far": 1220,
+    "mean_island_best_so_far": 1221.0
+   },
+   {
+    "gen": 11,
+    "min_best_so_far": 1219,
+    "mean_island_best_so_far": 1220.25
+   },
+   {
+    "gen": 12,
+    "min_best_so_far": 1219,
+    "mean_island_best_so_far": 1219.25
+   },
+   {
+    "gen": 13,
+    "min_best_so_far": 1219,
+    "mean_island_best_so_far": 1219.25
+   },
+   {
+    "gen": 14,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.75
+   },
+   {
+    "gen": 15,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.75
+   },
+   {
+    "gen": 16,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.75
+   },
+   {
+    "gen": 17,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.75
+   },
+   {
+    "gen": 18,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.75
+   },
+   {
+    "gen": 19,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.75
+   },
+   {
+    "gen": 20,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.5
+   },
+   {
+    "gen": 21,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.25
+   },
+   {
+    "gen": 22,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.25
+   },
+   {
+    "gen": 23,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.25
+   },
+   {
+    "gen": 24,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.25
+   },
+   {
+    "gen": 25,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.25
+   },
+   {
+    "gen": 26,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.25
+   },
+   {
+    "gen": 27,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.25
+   },
+   {
+    "gen": 28,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.25
+   },
+   {
+    "gen": 29,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.25
+   },
+   {
+    "gen": 30,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.25
+   },
+   {
+    "gen": 31,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 32,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 33,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 34,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 35,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 36,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 37,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 38,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.75
+   },
+   {
+    "gen": 39,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.75
+   },
+   {
+    "gen": 40,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.75
+   },
+   {
+    "gen": 41,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.75
+   },
+   {
+    "gen": 42,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.75
+   },
+   {
+    "gen": 43,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.75
+   },
+   {
+    "gen": 44,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.5
+   },
+   {
+    "gen": 45,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.5
+   },
+   {
+    "gen": 46,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.5
+   },
+   {
+    "gen": 47,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.5
+   },
+   {
+    "gen": 48,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.25
+   },
+   {
+    "gen": 49,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.25
+   },
+   {
+    "gen": 50,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.25
+   },
+   {
+    "gen": 51,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.25
+   },
+   {
+    "gen": 52,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.25
+   },
+   {
+    "gen": 53,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.25
+   },
+   {
+    "gen": 54,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.25
+   },
+   {
+    "gen": 55,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.25
+   },
+   {
+    "gen": 56,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 57,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 58,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 59,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 60,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 61,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 62,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 63,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 64,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 65,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 66,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 67,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 68,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 69,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 70,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 71,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 72,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 73,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 74,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 75,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 76,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 77,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 78,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 79,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 80,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 81,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 82,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 83,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 84,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 85,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 86,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 87,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 88,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 89,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 90,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 91,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 92,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 93,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 94,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 95,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 96,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 97,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 98,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 99,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 100,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 101,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 102,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 103,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 104,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 105,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 106,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 107,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 108,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 109,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 110,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 111,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 112,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 113,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 114,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 115,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 116,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 117,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 118,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 119,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 120,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 121,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 122,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 123,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 124,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 125,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 126,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 127,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 128,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 129,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 130,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 131,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 132,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 133,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 134,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 135,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 136,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 137,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 138,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 139,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 140,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 141,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 142,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 143,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 144,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 145,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 146,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 147,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 148,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 149,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 150,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 151,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 152,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 153,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 154,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 155,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 156,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 157,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 158,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 159,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 160,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 161,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 162,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 163,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 164,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 165,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 166,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 167,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 168,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 169,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 170,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 171,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 172,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 173,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 174,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 175,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 176,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 177,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 178,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 179,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 180,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 181,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 182,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 183,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 184,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 185,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 186,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 187,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 188,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 189,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 190,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 191,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 192,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 193,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 194,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 195,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 196,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 197,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 198,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 199,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 200,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 201,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 202,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 203,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 204,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 205,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 206,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 207,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 208,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 209,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 210,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 211,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 212,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 213,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 214,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 215,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 216,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 217,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 218,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 219,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 220,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 221,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 222,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 223,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 224,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 225,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 226,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 227,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 228,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 229,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 230,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 231,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 232,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 233,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 234,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 235,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 236,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 237,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 238,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 239,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 240,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 241,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 242,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 243,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 244,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 245,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 246,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 247,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 248,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 249,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 250,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 251,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 252,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 253,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 254,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 255,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 256,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 257,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 258,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 259,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 260,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 261,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 262,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 263,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 264,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 265,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 266,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 267,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 268,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 269,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 270,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 271,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 272,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 273,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 274,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 275,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 276,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 277,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 278,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 279,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 280,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 281,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 282,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 283,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 284,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 285,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 286,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 287,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 288,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 289,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 290,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 291,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 292,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 293,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 294,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 295,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 296,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 297,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 298,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 299,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 300,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 301,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 302,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 303,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 304,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 305,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 306,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 307,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 308,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 309,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 310,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 311,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 312,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 313,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 314,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 315,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 316,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 317,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 318,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 319,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 320,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 321,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 322,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 323,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 324,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 325,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 326,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 327,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 328,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 329,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 330,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 331,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 332,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 333,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 334,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 335,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 336,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 337,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 338,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 339,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 340,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 341,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 342,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 343,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 344,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 345,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 346,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 347,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 348,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 349,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 350,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 351,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 352,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 353,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 354,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 355,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 356,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 357,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 358,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 359,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 360,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 361,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.25
+   },
+   {
+    "gen": 362,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.25
+   },
+   {
+    "gen": 363,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.25
+   },
+   {
+    "gen": 364,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.25
+   },
+   {
+    "gen": 365,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.25
+   },
+   {
+    "gen": 366,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.25
+   },
+   {
+    "gen": 367,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.25
+   },
+   {
+    "gen": 368,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.25
+   },
+   {
+    "gen": 369,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 370,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 371,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 372,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 373,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 374,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 375,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 376,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 377,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 378,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 379,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 380,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 381,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 382,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 383,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 384,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 385,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 386,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 387,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 388,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 389,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 390,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 391,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 392,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 393,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 394,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 395,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 396,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 397,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 398,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 399,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 400,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 401,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 402,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 403,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 404,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 405,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 406,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 407,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 408,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 409,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 410,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 411,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 412,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 413,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 414,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 415,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 416,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 417,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 418,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 419,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 420,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 421,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 422,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 423,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 424,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 425,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 426,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 427,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 428,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 429,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 430,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 431,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 432,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 433,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 434,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 435,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 436,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 437,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 438,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 439,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 440,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 441,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 442,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 443,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 444,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.75
+   },
+   {
+    "gen": 445,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.75
+   },
+   {
+    "gen": 446,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.75
+   },
+   {
+    "gen": 447,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.75
+   },
+   {
+    "gen": 448,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.75
+   },
+   {
+    "gen": 449,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.5
+   },
+   {
+    "gen": 450,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.5
+   },
+   {
+    "gen": 451,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.25
+   },
+   {
+    "gen": 452,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.25
+   },
+   {
+    "gen": 453,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.25
+   },
+   {
+    "gen": 454,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.25
+   },
+   {
+    "gen": 455,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.25
+   },
+   {
+    "gen": 456,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.25
+   },
+   {
+    "gen": 457,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 458,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 459,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 460,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 461,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 462,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 463,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 464,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 465,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 466,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 467,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 468,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 469,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 470,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 471,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 472,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 473,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 474,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 475,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 476,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 477,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 478,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 479,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 480,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 481,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 482,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 483,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 484,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 485,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 486,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 487,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 488,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 489,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 490,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 491,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 492,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 493,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 494,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 495,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 496,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 497,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 498,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 499,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 500,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 501,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 502,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 503,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 504,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 505,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 506,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 507,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 508,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 509,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 510,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 511,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 512,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 513,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 514,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 515,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 516,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 517,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   }
+  ]
+ },
+ "seed2": {
+  "max_gen": 347,
+  "islands": 4,
+  "final_min_best": 1213,
+  "series": [
+   {
+    "gen": 1,
+    "min_best_so_far": 1220,
+    "mean_island_best_so_far": 1220.0
+   },
+   {
+    "gen": 2,
+    "min_best_so_far": 1219,
+    "mean_island_best_so_far": 1219.75
+   },
+   {
+    "gen": 3,
+    "min_best_so_far": 1219,
+    "mean_island_best_so_far": 1219.5
+   },
+   {
+    "gen": 4,
+    "min_best_so_far": 1219,
+    "mean_island_best_so_far": 1219.25
+   },
+   {
+    "gen": 5,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1219.0
+   },
+   {
+    "gen": 6,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1219.0
+   },
+   {
+    "gen": 7,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.75
+   },
+   {
+    "gen": 8,
+    "min_best_so_far": 1218,
+    "mean_island_best_so_far": 1218.75
+   },
+   {
+    "gen": 9,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.5
+   },
+   {
+    "gen": 10,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.5
+   },
+   {
+    "gen": 11,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 12,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 13,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 14,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 15,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 16,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 17,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 18,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 19,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 20,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.0
+   },
+   {
+    "gen": 21,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.5
+   },
+   {
+    "gen": 22,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.5
+   },
+   {
+    "gen": 23,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 24,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 25,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 26,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 27,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 28,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 29,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 30,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 31,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 32,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 33,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 34,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 35,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 36,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 37,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 38,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 39,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 40,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 41,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 42,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 43,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 44,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 45,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 46,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 47,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 48,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 49,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 50,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 51,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.25
+   },
+   {
+    "gen": 52,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.25
+   },
+   {
+    "gen": 53,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.25
+   },
+   {
+    "gen": 54,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.25
+   },
+   {
+    "gen": 55,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.25
+   },
+   {
+    "gen": 56,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.25
+   },
+   {
+    "gen": 57,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 58,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 59,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 60,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 61,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 62,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 63,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 64,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 65,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 66,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 67,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 68,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 69,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 70,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 71,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 72,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 73,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 74,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 75,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 76,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 77,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 78,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 79,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 80,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 81,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 82,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 83,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 84,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 85,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 86,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 87,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 88,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 89,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 90,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 91,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 92,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 93,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 94,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 95,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 96,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 97,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 98,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 99,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 100,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 101,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 102,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 103,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 104,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 105,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 106,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 107,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 108,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 109,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 110,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 111,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 112,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 113,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 114,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 115,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 116,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 117,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 118,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 119,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 120,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 121,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 122,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 123,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 124,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 125,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 126,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 127,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 128,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 129,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 130,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 131,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 132,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 133,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 134,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 135,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 136,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 137,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 138,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 139,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 140,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 141,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 142,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 143,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 144,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 145,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 146,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 147,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 148,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 149,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 150,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 151,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 152,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 153,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 154,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 155,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 156,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 157,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 158,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 159,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 160,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 161,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 162,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 163,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 164,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 165,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 166,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 167,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 168,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 169,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 170,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 171,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 172,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 173,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 174,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 175,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 176,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 177,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 178,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 179,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 180,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 181,
+    "min_best_so_far": 1214,
+    "mean_island_best_so_far": 1214.0
+   },
+   {
+    "gen": 182,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.75
+   },
+   {
+    "gen": 183,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.75
+   },
+   {
+    "gen": 184,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.75
+   },
+   {
+    "gen": 185,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.75
+   },
+   {
+    "gen": 186,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.75
+   },
+   {
+    "gen": 187,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.5
+   },
+   {
+    "gen": 188,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.5
+   },
+   {
+    "gen": 189,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.5
+   },
+   {
+    "gen": 190,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.5
+   },
+   {
+    "gen": 191,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.5
+   },
+   {
+    "gen": 192,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.5
+   },
+   {
+    "gen": 193,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.5
+   },
+   {
+    "gen": 194,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.5
+   },
+   {
+    "gen": 195,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.5
+   },
+   {
+    "gen": 196,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.5
+   },
+   {
+    "gen": 197,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 198,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 199,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 200,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 201,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 202,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 203,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 204,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 205,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 206,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 207,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 208,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 209,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 210,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 211,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 212,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 213,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 214,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 215,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 216,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 217,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 218,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 219,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 220,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 221,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 222,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 223,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 224,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 225,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 226,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 227,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 228,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 229,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 230,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 231,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 232,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 233,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 234,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 235,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 236,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 237,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 238,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 239,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 240,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 241,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 242,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 243,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 244,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 245,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 246,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 247,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 248,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 249,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 250,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 251,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 252,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 253,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 254,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 255,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 256,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 257,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 258,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 259,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 260,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 261,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 262,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 263,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 264,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 265,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 266,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 267,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 268,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 269,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 270,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 271,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 272,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 273,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 274,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 275,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 276,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 277,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 278,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 279,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 280,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 281,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 282,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 283,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 284,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 285,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 286,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 287,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 288,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 289,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 290,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 291,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 292,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 293,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 294,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 295,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 296,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 297,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 298,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 299,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 300,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 301,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 302,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 303,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 304,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 305,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 306,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 307,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 308,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 309,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 310,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 311,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 312,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 313,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 314,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 315,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 316,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 317,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 318,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 319,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 320,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 321,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 322,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 323,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 324,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 325,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 326,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 327,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 328,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 329,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 330,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 331,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 332,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 333,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 334,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 335,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 336,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 337,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 338,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 339,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 340,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 341,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 342,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 343,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 344,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 345,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 346,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   },
+   {
+    "gen": 347,
+    "min_best_so_far": 1213,
+    "mean_island_best_so_far": 1213.0
+   }
+  ]
+ },
+ "seed3": {
+  "max_gen": 279,
+  "islands": 4,
+  "final_min_best": 1215,
+  "series": [
+   {
+    "gen": 1,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.75
+   },
+   {
+    "gen": 2,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1218.75
+   },
+   {
+    "gen": 3,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.75
+   },
+   {
+    "gen": 4,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.75
+   },
+   {
+    "gen": 5,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.5
+   },
+   {
+    "gen": 6,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.5
+   },
+   {
+    "gen": 7,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 8,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 9,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 10,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 11,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 12,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 13,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 14,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 15,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 16,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 17,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 18,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 19,
+    "min_best_so_far": 1217,
+    "mean_island_best_so_far": 1217.0
+   },
+   {
+    "gen": 20,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.75
+   },
+   {
+    "gen": 21,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 22,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 23,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 24,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 25,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 26,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 27,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.5
+   },
+   {
+    "gen": 28,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.25
+   },
+   {
+    "gen": 29,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.25
+   },
+   {
+    "gen": 30,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.25
+   },
+   {
+    "gen": 31,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 32,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 33,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 34,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 35,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 36,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 37,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 38,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 39,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 40,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 41,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 42,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 43,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 44,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 45,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 46,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 47,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 48,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 49,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 50,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 51,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 52,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 53,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 54,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 55,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 56,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 57,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 58,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 59,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 60,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 61,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 62,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 63,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 64,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 65,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 66,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 67,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 68,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 69,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 70,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 71,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 72,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 73,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 74,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 75,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 76,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 77,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 78,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 79,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 80,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 81,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 82,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 83,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 84,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 85,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 86,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 87,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 88,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 89,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 90,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 91,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 92,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 93,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 94,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 95,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 96,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 97,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 98,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 99,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 100,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 101,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 102,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 103,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 104,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 105,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 106,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 107,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 108,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 109,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 110,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 111,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 112,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 113,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 114,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 115,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 116,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 117,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 118,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 119,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 120,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 121,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 122,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 123,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 124,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 125,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 126,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 127,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 128,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 129,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 130,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 131,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 132,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 133,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 134,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 135,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 136,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 137,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 138,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 139,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 140,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 141,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 142,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 143,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 144,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 145,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 146,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 147,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 148,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 149,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 150,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 151,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 152,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 153,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 154,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 155,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 156,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 157,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 158,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 159,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 160,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 161,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 162,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 163,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 164,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 165,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 166,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 167,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 168,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 169,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 170,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 171,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 172,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 173,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 174,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 175,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 176,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 177,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 178,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 179,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 180,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 181,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 182,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 183,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 184,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 185,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 186,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 187,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 188,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 189,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 190,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 191,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 192,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 193,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 194,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 195,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 196,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 197,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 198,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 199,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 200,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 201,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 202,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 203,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 204,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 205,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 206,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 207,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 208,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 209,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 210,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 211,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 212,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 213,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 214,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 215,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 216,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 217,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 218,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 219,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 220,
+    "min_best_so_far": 1216,
+    "mean_island_best_so_far": 1216.0
+   },
+   {
+    "gen": 221,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 222,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 223,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 224,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 225,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 226,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 227,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 228,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 229,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 230,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.75
+   },
+   {
+    "gen": 231,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 232,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 233,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 234,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 235,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 236,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 237,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 238,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 239,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 240,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.5
+   },
+   {
+    "gen": 241,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 242,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 243,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 244,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 245,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 246,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 247,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 248,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 249,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 250,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.25
+   },
+   {
+    "gen": 251,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 252,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 253,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 254,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 255,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 256,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 257,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 258,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 259,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 260,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 261,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 262,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 263,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 264,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 265,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 266,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 267,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 268,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 269,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 270,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 271,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 272,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 273,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 274,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 275,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 276,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 277,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 278,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   },
+   {
+    "gen": 279,
+    "min_best_so_far": 1215,
+    "mean_island_best_so_far": 1215.0
+   }
+  ]
+ }
+}

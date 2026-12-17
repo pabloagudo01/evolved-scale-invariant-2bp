@@ -1,0 +1,72 @@
+{
+  "champion": {
+    "version": "phase2_official_v1",
+    "name": "raw_54246",
+    "id_source": 54246,
+    "place": [
+      "mul",
+      [
+        "mul",
+        [
+          "f",
+          10
+        ],
+        [
+          "f",
+          30
+        ]
+      ],
+      [
+        "f",
+        3
+      ]
+    ],
+    "item": [
+      "add",
+      [
+        "add",
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "mul",
+          [
+            "c",
+            0.2
+          ],
+          [
+            "neg",
+            [
+              "f",
+              32
+            ]
+          ]
+        ]
+      ],
+      [
+        "min",
+        [
+          "c",
+          0.0833
+        ],
+        [
+          "f",
+          10
+        ]
+      ]
+    ],
+    "place_str": "((bssf * rank_max) * imin)",
+    "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+    "synthetic_totals": {
+      "train": 1214,
+      "dev": 926,
+      "test_synth": 788
+    },
+    "synthetic_decision_rule": "choose simplified iff its total bins <= raw on train, dev and test_synth (parsimony tie-break)",
+    "rule_sha256": "eeda90f2d15cd5a982054a93ee123761784f842f6f21e7448abcbdaff0738816"
+  }
+}

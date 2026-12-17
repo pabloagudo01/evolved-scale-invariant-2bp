@@ -1,0 +1,1006 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.35cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\title{Dimensionless evolved priority rules and large neighborhood search for 2D orthogonal bin packing: a reproducible paired evaluation}
+\author{Pablo Agudo Moreno\\[2pt]
+\small Independent Researcher\\[-1pt]
+\small\texttt{paabloagudo01@gmail.com}}
+\date{December 17, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+We study a scale-invariant genetic-programming priority rule for 2D orthogonal bin packing used as repair of a large neighborhood search (LNS). All 40 features are ratios of like-dimension quantities (homogeneous of degree zero), so built rules are exactly invariant under uniform rescaling in exact arithmetic. An IEEE-754 audit (260 instances, 4,680 scalings) finds no flip at power-of-two or tested integer scalings, but 323 flips on 91 instances at non-dyadic fractional scalings from 1e-12 tolerances. A simplification losing one bin on a training instance (1215 vs 1214) is rejected. With a rotation-aware shelf engine and corrected Oracle60 baselines, the frozen rule totals 12094 bins on LargeScale-R (200 instances) vs 12190 (best of 60 static variants) and 11841 (published LNS). In a C++17 LNS where only the repair changes (evolved vs four classical MaxRects repairs; shared destruction, acceptance, seeds, budgets; configuration frozen a priori), all 15,872 canonical and 1,200 clean LargeScale-R layouts pass independent Python validation. Pooled over four small suites (2,076 instances), LNS-Evolved attains 29008 bins vs 29035 (BSSF, area order), 29075 (Rollout-3), 29262 (Oracle60), 29395 (Greedy); Holm-adjusted p at most 0.00158. At 3.0 s on LargeScale-R it reaches 12076 bins, but 26 runs do zero iterations as construction overruns it. At 43.0 s (2.5 times the 17.1957 s worst wall) and a 500-iteration control, all runs iterate and validate: LNS-Evolved reaches 12066 and 12083 bins vs 12194 and 12232 (BSSF, area order). Not uniformly positive: on CLASS-rot0 BSSF (area order) is indistinguishable (10/478/12; Holm p = 1; 7265 vs 7267 bins); published LNS is stronger on lns2bp (7459 and 7190 vs 7493 and 7231; pooled 2/997/77) and LargeScale-R with larger budgets. Time-limited runs are not bitwise reproducible. Artifacts, tests and a number audit are released (v1.0.0).
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+Two-dimensional orthogonal bin packing (2BP) asks for a packing of rectangular items into the minimum
+number of identical rectangular bins, without overlap and with edges parallel to the bin axes; a rotation
+flag may allow 90-degree turns. It is a classic NP-hard cutting and packing problem
+\citep{lodi2002survey,christensen2017}; the typology of \citet{wascher2007} places it among
+two-dimensional bin packing problems, and the survey of \citet{lodi2002survey} reviews exact,
+approximation and heuristic approaches. Practical solvers rely on constructive heuristics such as shelf
+methods and the MaxRects family \citep{coffman1980,jylanki2010}, on genetic programming and
+hyper-heuristic search over heuristic components \citep{burke2012,burke2013}, and on large neighborhood
+search (LNS) in particular \citep{shaw1998,wei2013}. Standard test collections go back to
+\citet{bengtsson1982}, \citet{berkey1987} and \citet{martello1998}, and are maintained today by 2DPackLib
+\citep{iori2022}; metaheuristics and program discovery for packing have a long history
+\citep{lodimartellovigo1999,romera2024}.
+
+We address two questions that are usually conflated in data-driven packing papers. First, when a priority
+rule is discovered by genetic programming (GP) over normalized geometric features, is it invariant to the
+measurement unit, and does a more parsimonious algebraically simplified rule preserve performance?
+Second, if such a rule is embedded as the repair operator of an LNS, how does it compare with classical
+repair operators and with a published LNS when everything else is held fixed and results are evaluated
+blindly, with every layout validated and every claim backed by paired statistics?
+
+Our starting point is a frozen priority rule, \texttt{raw\_54246}, evolved on synthetic instances and
+previously evaluated on canonical suites. This paper reports a complete Phase-2 investigation with the
+following contributions and findings:
+\begin{enumerate}
+\item \textbf{Scale invariance, formally and in floating point.} We prove exact invariance of adimensional
+priority rules under uniform scaling of all lengths (Theorem~\ref{thm:scale}), and delimit the IEEE-754
+boundary empirically and analytically. Exact binary power-of-two scalings and the tested integer grid are
+invariant; non-dyadic fractional scalings can flip decisions.
+\item \textbf{A simplification audit that rejects simplification.} The simplified rule
+\texttt{bssf} (same item score) is identical to the raw rule on dev and test\_synth but uses one extra bin
+on one training instance; by a pre-declared synthetic-only decision rule the raw rule stays official.
+\item \textbf{A corrected LargeScale-R duel.} With a rotation-aware shelf engine and fully validated
+Oracle60 baselines, the frozen static rule beats the per-instance best of 60 static variants on 91 of 200
+instances while losing to published LNS, as reported honestly.
+\item \textbf{A controlled, blind LNS comparison.} We implement a C++17 engine with interchangeable
+repairs, freeze one configuration calibrated on synthetic dev only, and evaluate nine methods on six
+canonical small suites and LargeScale-R. We report totals, paired Wilcoxon--Holm tests, effect sizes,
+win/tie/loss counts and exact CPU, wall and iteration totals, including cases where the evolved repair is
+not significantly better or is worse.
+\item \textbf{A reproducible release and audit.} Sources, prebuilt engines, datasets, per-instance
+results, figures, unit tests and an independent audit of every reported number are released as v1.0.0
+at \url{https://github.com/pabloagudo01/evolved-scale-invariant-2bp}.
+\end{enumerate}
+
+\paragraph{Honest headline verdict.}
+The evolved repair is a statistically significant improvement over its greedy counterpart, over a
+top-3 rollout of the same rule on small instances, over Oracle60, and over the pooled classical LNS
+repairs. However, it is not uniformly superior to the strongest classical repair on \texttt{rot0} suites,
+does not close the gap to the published LNS on lns2bp or LargeScale-R, and its wall-clock-budgeted
+trajectory is not bitwise reproducible. Two pre-declared clean LargeScale-R protocols (43.0 s per
+instance and a deterministic 500-iteration control) eliminate the zero-iteration artefact of the 3.0 s
+budget; under both, LNS-Evolved remains significantly better than the classical repairs and the
+corrected greedy construction. The correct scientific reading is a careful positive result on paired
+comparisons, not a state-of-the-art claim.
+
+\section{Related work}
+\label{sec:related}
+
+\paragraph{Two-dimensional packing: fundamentals, taxonomy and benchmarks.}
+Two-dimensional bin packing is a classical NP-hard combinatorial optimization problem; surveys of
+approximation, online and practical methods are given by \citet{lodi2002survey} and
+\citet{christensen2017}. \citet{wascher2007} provide the standard typology of cutting and packing
+problems, which fixes the terminology used here: identical bins, all items required, orthogonal
+placement and optional rotation. Early level-oriented shelf algorithms with worst-case performance
+bounds include \citet{coffman1980}. Benchmark instance collections were introduced by
+\citet{bengtsson1982}, \citet{berkey1987} and \citet{martello1998}; the latter two underlie the CLASS
+suite, and \citet{iori2022} maintain these and further collections in 2DPackLib. \citet{jylanki2010}
+document and compare practical constructive heuristics, including the shelf variants and the MaxRects
+free-rectangle family used as baselines and classical repair operators in this work.
+
+\paragraph{Metaheuristics, hyper-heuristics and automated heuristic design.}
+\citet{lodimartellovigo1999} combined constructive heuristics with tabu search for two-dimensional bin
+packing, anticipating the hybrid constructive/metaheuristic structure used here.
+\citet{burke2012} used genetic programming to automate the design of packing heuristics, and
+\citet{burke2013} survey the broader hyper-heuristic literature on searching over heuristic components.
+More recently, \citet{romera2024} showed that program search guided by large language models can
+discover new mathematical constructions and algorithms. Our work shares the automated-discovery
+motivation but differs in emphasis: the discovered priority rule is a small expression over explicitly
+dimensionless geometric features, and we subject it to a formal scale-invariance analysis, an IEEE-754
+boundary audit, a rule-simplification test, and a blind paired comparison in which every produced layout
+is independently validated.
+
+\paragraph{Large neighborhood search.}
+LNS was introduced by \citet{shaw1998} for vehicle routing as a constraint-based local search that
+repeatedly destroys and repairs part of a solution. \citet{wei2013} developed a goal-driven LNS approach
+for two-dimensional bin packing and variable-sized bin packing and reported strong results on the
+lns2bp and LargeScale-R collections that we use; the reference results and instance files analysed here
+are those distributed with the authors' released LNS implementation. In contrast to that full solver, we
+isolate the repair operator: destruction, acceptance, random seeds and budgets are shared, and only the
+rule or classical heuristic that rebuilds the destroyed part changes. This design makes the comparisons
+paired and attributional rather than a contest between complete solvers.
+
+\paragraph{Paired statistical evaluation.}
+Because all methods are evaluated on the same instances and bin counts are integer valued, we use the
+two-sided Wilcoxon signed-rank test \citep{wilcoxon1945} on per-instance differences, control the
+family-wise error rate with Holm's step-down adjustment \citep{holm1979}, and report rank-biserial
+correlation alongside Cliff's delta \citep{cliff1993} as effect sizes. Win/tie/loss counts and total
+bins complement the tests, since statistical detectability and practical bin savings need not coincide.
+
+\section{Problem, engines and corrected Oracle60}
+\label{sec:problem}
+
+\paragraph{Problem and validation.}
+An instance consists of a bin of integer width $W$ and height $H$ and $n$ items with integer sides
+$(w_i,h_i)$. When rotation is allowed (\texttt{rot=1}), item $i$ may be placed as $(w_i,h_i)$ or
+$(h_i,w_i)$; when \texttt{rot=0}, only the original orientation is allowed. A solution assigns every item
+to a bin and a position $(x_i,y_i)$ in a chosen orientation; we minimize the number of non-empty bins.
+Every solution reported in this paper (baseline, greedy rule, rollout and LNS) is passed to an independent
+Python validator that checks integer bounds, pairwise non-overlap, exact item multiset (each item exactly
+once), and orientation consistency with the rotation flag. A layout is counted as invalid if any check
+fails or if the validator's used-bin count differs from the engine's count. The tolerance is zero: all
+15,872 canonical layouts are valid. Adding the 2,296 corrected Greedy-Evolved reruns and the 1,200
+layouts of the two complementary clean LargeScale-R protocols gives 19,368 validation checks with 0
+invalid (17,272 distinct primary layouts); the 800 deterministic new layouts were additionally re-solved
+from scratch and re-validated with 0 bin, iteration, min-fill or validity mismatches.
+
+\paragraph{Engines.}
+The base engine is a C++17 shared library implementing MaxRects free-rectangle management and placement
+scoring following \citet{jylanki2010}, wrapped by Python \texttt{ctypes}. Priority rules are expression
+trees over 40 dimensionless features, constants, arithmetic, \texttt{min}/\texttt{max} and unary functions
+(\texttt{neg}, \texttt{abs}, square, square root, inverse, \texttt{tanh}, unit clamp). Features normalize
+every geometric quantity by bin dimensions, bin area, item area or perimeter, or by item ranks; examples
+include item area fraction, minimum/maximum leftover side (BSSF/BLSF), free-rectangle area, normalized
+coordinates, wall contact, remaining-area ratios, side ranks and normalized perimeter. Scores are compared
+with an absolute tie tolerance of $10^{-12}$. Rule \texttt{raw\_54246} uses
+\begin{align}
+  \text{place}(x) &= \mathrm{bssf}(x)\cdot \mathrm{rank\_max}(i)\cdot \mathrm{imin}(i),\\
+  \text{item}(x) &= -\mathrm{item\_perim}(i) - 0.2\,\mathrm{contact}(x)
+                    + \min(0.0833,\mathrm{bssf}(x)),
+\end{align}
+where scores are minimized, and the engine greedily picks the best (item, feasible placement) pair,
+opening a new bin only when no remaining item fits an existing bin.
+
+\paragraph{Rotation-aware shelf engine.}
+Shelf baselines (NFDH, FFDH, BFDH) in the original suite were not rotation-aware, which produced invalid
+layouts on rotation-enabled instances. The corrected Phase-1 engine (\texttt{libbpp\_v2b}) makes all
+shelf and MaxRects/Guillotine baselines respect the rotation flag while preserving the original v2
+behavior when no rotation is possible. On the 200 LargeScale-R instances (174,000 items) the 60 static
+variants (10 algorithms $\times$ 6 item orderings) are all feasible, and all 12,000 baseline layouts pass
+Python validation with zero invalid. On the small synthetic and canonical suites no item requires
+rotation, so v2 and v2b coincide, and canonical small results from both are directly comparable.
+
+\paragraph{Corrected Oracle60 duel on LargeScale-R.}
+Table~\ref{tab:large-oracle} summarises the 200 LargeScale-R instances under the rotation-aware engine.
+Oracle60 is the per-instance minimum over the 60 static baseline variants, a fixed oracle, not a tuned
+parameter. The frozen static rule \texttt{raw\_54246} (which is exactly Greedy-Evolved in the LNS
+experiments) uses 12094 bins, 96 fewer than the best single static variant
+MR-BSSF$|$maxside (12241) and 96 fewer than Oracle60 (12190). Paired comparisons on these 200 instances
+favour the frozen rule: versus Oracle60, win/tie/loss 91/107/2, mean difference $-0.480$ bins,
+Holm-adjusted Wilcoxon $p=3.26\times10^{-19}$, rank-biserial $+0.960$, Cliff's $\delta=-0.0184$; versus
+the best single static variant, 121/79/0, difference $-0.735$, $p_{\mathrm{Holm}}=1.51\times 10^{-24}$,
+rank-biserial $+1.000$, Cliff's $\delta=-0.0296$. The published reference LNS is far ahead:
+0/34/166, difference $+1.265$, $p_{\mathrm{Holm}}=1.17\times 10^{-30}$, rank-biserial $-1.000$,
+Cliff's $\delta=0.0465$ (11841 bins). These numbers already show the candour we keep throughout: a
+single evolved static rule beats every static baseline combination but not a dedicated LNS.
+
+\begin{table}[t]
+\centering\small
+\caption{Corrected Oracle60 duel on LargeScale-R (200 instances, 174,000 items, rotation allowed).
+All 60 static variants are feasible and all 12,000 baseline layouts are valid. ``Diff'' is
+rule minus comparator (negative is better); the last three columns are paired statistics.}
+\label{tab:large-oracle}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Method & Bins & W/T/L vs rule & Diff & $p_{\mathrm{Holm}}$ & RB & Cliff $\delta$ \\
+\midrule
+Greedy-Evolved (\texttt{raw\_54246}) & 12094 & -- & -- & -- & -- & -- \\
+Best static (MR-BSSF$|$maxside) & 12241 & 121/79/0 & $-0.735$ & $1.51{\times}10^{-24}$ & $+1.000$ & $-0.0296$ \\
+Oracle60 (per-instance best) & 12190 & 91/107/2 & $-0.480$ & $3.26{\times}10^{-19}$ & $+0.960$ & $-0.0184$ \\
+Published LNS \citep{wei2013} & 11841 & 0/34/166 & $+1.265$ & $1.17{\times}10^{-30}$ & $-1.000$ & $0.0465$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Scale invariance: theorem and IEEE-754 boundary}
+\label{sec:scale}
+
+\subsection{Exact invariance}
+
+Let an instance be scaled by a unit factor $\lambda>0$: every length is replaced by
+$W\mapsto\lambda W$, $H\mapsto\lambda H$, $w_i\mapsto\lambda w_i$, $h_i\mapsto\lambda h_i$, with the
+rotation flag unchanged.
+
+\begin{theorem}[Exact scale invariance of adimensional rules]
+\label{thm:scale}
+Let an instance have positive bin sides $W,H>0$ and positive item sides $w_i,h_i>0$ for every item $i$,
+and let $\lambda>0$. Work in exact real arithmetic. Suppose that every one of the 40 features is
+homogeneous of degree zero in the lengths,
+$f_k(\lambda W,\lambda H,\{\lambda w_i,\lambda h_i\},\lambda s)=f_k(W,H,\{w_i,h_i\},s)$
+for every placement state $s$ (free rectangles, placed rectangles, bin fill and item ranks), and that
+score comparisons and tie-breaking depend only on feature values and on the fixed deterministic scan
+order of items, bins, free rectangles and orientations, not on absolute coordinates or on $\lambda$.
+Then every priority rule built from these features, constants, arithmetic, \texttt{min}/\texttt{max} and
+the unary functions of the engine yields the same sequence of item choices, orientations, bins and
+free-rectangle choices on the scaled instance as on the original instance, and hence the same bin count
+and the same normalized layout. If the repair is embedded in an iteration-budgeted LNS with a fixed random
+stream, the destroy/repair trajectory and the final solution are identical as well.
+\end{theorem}
+
+\begin{proof}
+Every feature is a ratio of two quantities of the same physical dimension or a pure count: e.g.\
+$\mathrm{bssf}=\min((f_w-w_i)/W,(f_h-h_i)/H)$ (length/length), item area fraction $w_ih_i/(WH)$
+(area/area), normalized perimeter $(w_i+h_i)/(W+H)$ (length/length), wall contact divided by item
+perimeter, free-rectangle aspect ratio, fill fractions, counts of remaining items that fit a strip, and
+item rank fractions. Replacing every length by $\lambda$ times itself leaves each ratio unchanged
+because $\lambda>0$, so every feature value at a corresponding state is identical. Constants and the
+arithmetic, \texttt{min}/\texttt{max} and unary operations of the expression interpreter preserve this
+identity, hence every item and placement score is identical. Feasibility tests compare scaled lengths
+with scaled lengths, so the feasible candidate set corresponds bijectively to the unscaled one, and
+MaxRects split and containment tests preserve the same free-rectangle index structure because
+coordinates, widths and heights all scale. This includes wall-contact and adjacency equalities, which
+are preserved by exact scaling. Since ties are broken by the same deterministic scan order independent
+of $\lambda$, minimizing scores selects the same item, orientation, bin and free-rectangle index, and
+the split free rectangles are again scaled copies. The initial state is empty and the argument proceeds
+by induction over placements until all items are placed; every bin opening decision is identical, so the
+bin count and normalized layout are identical. For the LNS, destruction and fitness depend only on bin
+membership, item areas/order and fill fractions, all invariant under $\lambda$, and the random stream is
+unchanged; induction over iterations gives the same trajectory when the budget is a fixed iteration
+count.
+\end{proof}
+
+\begin{remark}
+The statement is deliberately restricted to exact arithmetic, positive lengths and $\lambda>0$, and to
+scores that depend on features only; it does not claim invariance for classical MaxRects scores that use
+absolute side lengths, nor for wall-clock stopping rules. In the implementation all 40 features are
+dimensionless by construction, the scan order is fixed, and score comparisons use a fixed absolute
+tolerance $10^{-12}$ in score space. In exact arithmetic that tolerance cannot break invariance because
+the scores themselves are unchanged; in binary64 arithmetic, however, rounded features can perturb
+near-ties, which is the boundary audited next. The hypotheses above were checked line by line against
+the 40 feature definitions and the repair loops of \texttt{bpp\_lns\_engine.cpp}.
+\end{remark}
+
+\subsection{IEEE-754 boundary}
+
+In binary64 floating point the theorem has two practical caveats. First, if $\lambda=2^k$ and no
+overflow, underflow or subnormal number occurs, multiplication by $\lambda$ only changes binary exponents;
+all ratios and expressions are evaluated bitwise identically, so layout and bin count are exactly
+invariant. Second, for a general $\lambda$ (for example $\lambda=0.1$ or a random decimal scale),
+$\lambda L$ is rounded for each input length, ratios are rounded differently, and the engine compares
+scores with an absolute tolerance $10^{-12}$. When two scores are mathematically tied or separated by
+rounding noise of that order, the comparison can resolve either way. This is not a failure of the theorem
+but a boundary of the floating-point implementation.
+
+\begin{table}[t]
+\centering\small
+\caption{IEEE-754 scaling audit of \texttt{raw\_54246} (Python emulator verified against the C++
+engine on 12 cases with 0 mismatches): 260 instances, 18 scales each ($[10^{-6},10^{6}]$), 4,680 runs.
+A flip means any difference in primary bins or in secondary average last-bin fill beyond a relative
+$10^{-9}$ tolerance relative to $\lambda=1$. The integer-engine scaling audit (300 cases, integer
+$\lambda$) has 0 mismatches.}
+\label{tab:ieee}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Instance family & Instances & Instances with $\ge 1$ flip & Flip runs \\
+\midrule
+Random general & 160 & 39 & 160 \\
+Tie-rich crafted & 60 & 52 & 163 \\
+Near-tie crafted & 40 & 0 & 0 \\
+\midrule
+Total & 260 & 91 & 323 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:ieee} reports the audit. All flips occur at non-dyadic fractional scaling factors:
+the decimal grid $10^{-6},10^{-5},10^{-4},10^{-3},10^{-2},0.1,0.3$ and random log-uniform factors in
+$[10^{-6},10^{6}]$. We observed zero flips at every tested integer scaling factor at least 1
+(1, 3, 10, 100, 1000, 10000, 100000, 1000000) and zero at every power-of-two factor encountered in the
+audit. The 40 crafted near-tie instances (perturbations from $10^{-15}$ to $10^{-9}$) produce zero flips.
+Of the 323 flip runs, 174 increase the bin count by 1, 13 by 2, 3 decrease it by 1 and 133 keep the same
+bin count while changing the secondary fill or layout. The smallest nonzero item-score margin at a flip
+is $1.04\times 10^{-4}$. Independent integer-engine checks ($\lambda\in\{1,3,10,\dots\}$ on integer
+instances, 300 cases) show no mismatch. Practical consequence: unit invariance should be proved or tested
+with exact or power-of-two scalings, not inferred from decimal perturbations; our reported results use
+integer instance dimensions directly and never rescale inputs.
+
+\section{Simplification audit and official rule}
+\label{sec:official}
+
+Before any canonical evaluation, the frozen raw champion (id 54246) was compared with an algebraically
+simplified version that drops the placement multipliers and uses $\text{place}=\mathrm{bssf}$ with the
+same item expression. The pre-declared decision rule selects the simplified rule only if its total bin
+count is no larger than the raw rule on each synthetic split (train, dev, test\_synth). On train, the raw
+rule uses 1214 bins and the simplified rule uses 1215 bins; the raw rule wins 1 instance, ties 139 and
+losses 0 (equivalently simplified versus raw is 0/139/1). On dev both use 926 bins (84 ties), and on
+test\_synth both use 788 bins (70 ties). The simplified rule is therefore rejected, and \texttt{raw\_54246}
+is frozen as the official rule. Its rule hash (SHA-256 of the serialized rule object) is
+\texttt{eeda90f2\allowbreak d15cd5a9\allowbreak 82054a93\allowbreak ee123761\allowbreak 784f842f\allowbreak 6f21e744\allowbreak 8abcbdaf\allowbreak f0738816}, recorded in
+\texttt{data/results/official\_rule\_frozen.json} and rechecked by the release tests.
+
+\section{LNS design and frozen evaluation protocol}
+\label{sec:lns}
+
+\paragraph{Engine and shared components.}
+The C++17 engine (\texttt{bpp\_lns\_engine.cpp}) starts from an empty solution and builds the initial
+solution with the repair operator of the chosen method. Each LNS iteration copies the current solution,
+selects a destruction strategy and rebuilds the removed items with the repair operator, then accepts
+or rejects the candidate by simulated annealing on
+\begin{equation}
+  \mathrm{fitness} = B + 0.01\,(1 - \mathrm{min\_fill}),
+\end{equation}
+where $B$ is the bin count and $\mathrm{min\_fill}$ is the fill fraction of the least-filled bin. This
+makes bins primary and the fill of the least-filled bin a continuous secondary criterion. Acceptance is
+greedy for non-worsening moves and probabilistic with $\exp(-\Delta/T)$ otherwise. The temperature is
+geometric from $T_0=0.02$ to $T_1=0.001$ over the elapsed budget fraction. All five LNS methods share:
+\begin{itemize}
+\item \textbf{Destruction:} choose $k$ uniformly in $[2,12]$; pick strategy with probabilities
+  0.5 least-filled bins, 0.25 random bins, 0.25 partial-small-items; in the partial strategy, select $k$
+  random bins and remove $\lceil 0.5\cdot m\rceil$ smallest-area items from each (at least one),
+  keeping the rest.
+\item \textbf{Acceptance, seed, budget:} identical annealing schedule and fitness, seed
+  $20261217+\mathrm{idx}$ per instance, zero perturbation noise, iteration budget 0 and wall-clock budget
+  1.0 s per small instance or 3.0 s per LargeScale-R instance.
+\end{itemize}
+Only the repair operator differs across the five LNS arms:
+\begin{enumerate}
+\item \textbf{LNS-Evolved:} two-level greedy repair using \texttt{raw\_54246}: among unplaced items, each
+  item is evaluated at its best placement in existing bins (or a new bin if none fits), and the pair with
+  the best item score (then placement score) is committed; if no item fits any existing bin, a new bin is
+  opened.
+\item \textbf{LNS-Classical-BSSF$|$area}: items sorted by decreasing area, placed at the free-rectangle
+  position with best-short-side-fit score; new bin if needed.
+\item \textbf{LNS-Classical-BSSF$|$maxside}: same with items sorted by decreasing maximum side and
+  BSSF$|$maxside score.
+\item \textbf{LNS-Classical-CP$|$area}: area order with contact-point score.
+\item \textbf{LNS-Classical-BAF$|$area}: area order with best-area-fit score.
+\end{enumerate}
+The classical MaxRects placement scores follow \citet{jylanki2010}. The engine supports both iteration
+and wall-clock budgets; the latter checks elapsed time at the start of each iteration, so a single
+expensive initial repair or iteration can overrun the nominal budget. This is visible on LargeScale-R
+(Section~\ref{sec:timing}).
+
+\paragraph{Development calibration only.}
+Configuration was chosen on a 16-instance subset of the synthetic dev split at a 0.2 s budget
+(\texttt{dev\_tuning.json}); no canonical instance was consulted. Eight configurations C0--C7 varied
+$k_{\max}$, destruction weights, partial fraction, noise and annealing temperatures. All five repair
+operators were within one bin of each other on this small subset (for the chosen C1: LNS-Evolved 184,
+BSSF$|$area 184, BSSF$|$maxside 185, CP$|$area 185, BAF$|$area 185, zero invalid). C1 was selected;
+the frozen configuration has hash
+\[
+\texttt{5aed186dbd2f6cf3a6552f50143634325a4bdb16ac669bf10c0d304120b801aa}
+\]
+and the engine source has hash
+\[
+\texttt{d39cc4cea20bb820a5a3ffcbc9261693416fcb0f4f26458e2c36466044b9234e}.
+\]
+Both hashes are
+verified by the released tests and audit. The configuration was frozen before any canonical run.
+The choice among near-tied dev configurations is not evidence of a tuned advantage; all canonical
+comparisons use the same single frozen configuration.
+
+\paragraph{Complementary clean LargeScale-R protocols.}
+The canonical 3.0 s budget yielded zero LNS iterations for LNS-Evolved on 26 LargeScale-R instances
+because the initial evolved construction can take up to 17.1965 s wall (corrected greedy measurement),
+so those runs effectively returned the greedy layout. To separate repair quality from construction
+overrun we pre-declared two complementary protocols on the same 200 instances, with the same frozen
+rule, configuration, seeds and four-worker harness: (i) a wall-clock budget of 43.0 s per instance, set
+before seeing the results as $\max(10.0, 2.5\times 17.1957\,\mathrm{s})$, where 17.1957 s is the maximum
+per-instance construction wall time of corrected Greedy-Evolved on this suite; and (ii) a deterministic
+equal-iteration control with exactly 500 LNS iterations per instance and no wall-clock stopping
+(\texttt{time\_limit=0}, \texttt{iter\_limit=500}). Both protocols compare LNS-Evolved with
+LNS-Classical-BSSF$|$area and LNS-Classical-BSSF$|$maxside (methods 0, 1 and 2), use the same paired
+statistics (Holm adjustment within the two classical comparators; the single Greedy-Evolved reference
+comparison is reported with its raw $p$-value), and validate every produced layout independently in
+Python. The canonical 3.0 s results and tables are retained in full for transparency
+(Tables~\ref{tab:large-clean-t43} and \ref{tab:large-clean-iter}).
+
+\paragraph{Canonical protocol.}
+Six small suites are evaluated with rotation off and on: CLASS from 2DPackLib (500 instances per
+rotation; classes \texttt{cl01--cl10}, sizes 20, 40, 60, 80, 100), the 538-instance lns2bp collection
+(bwmv, cgcut, gcut, ngcut and BENG as distributed with the published LNS repository), and the
+2DPackLib BENG collection (10 instances). LargeScale-R (200 instances, rotation on) has 40 instances per
+prefix $i\in\{20,40,60,80,100\}$ with $n\in[160,2500]$. Methods are Greedy-Evolved (single application
+of \texttt{raw\_54246}), Rollout-3-Evolved (at each step, the three best candidate moves of the evolved
+rule are each completed greedily to the end and the best completion is committed; small suites only),
+the five LNS arms, Oracle60 (per-instance best of the same 60 static baselines, rotation-aware), and,
+for lns2bp and LargeScale-R, the published LNS results from the authors' released JSON files
+\citep{wei2013}. Published results were not rerun; their recorded times are reported separately.
+
+\section{Canonical paired evaluation}
+\label{sec:results}
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\caption{Canonical blind evaluation: total bins (lower is better) by suite and method.
+All 15,872 canonical layouts have zero invalid layouts (19,368 validation checks in the extended
+accounting, 0 invalid); each small suite has 7 methods (Greedy,
+Rollout-3, 5 LNS), LargeScale-R has 6 (Greedy and 5 LNS; Rollout-3 omitted). ``--'' means not
+evaluated or no published reference for that suite. BSSFa/BSSFm/CP/BAF abbreviate the four classical
+LNS repairs.}
+\label{tab:totals}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Suite & $n$ & Greedy & Rollout-3 & LNS-E & BSSFa & BSSFm & CP & BAF & Oracle60 & Pub.-LNS \\
+\midrule
+CLASS-rot0 & 500 & 7358 & 7282 & 7267 & 7265 & 7297 & 7276 & 7269 & 7319 & -- \\
+CLASS-rot1 & 500 & 7110 & 7031 & 7017 & 7029 & 7041 & 7034 & 7032 & 7084 & -- \\
+lns2bp-rot0 & 538 & 7597 & 7513 & 7493 & 7497 & 7526 & 7509 & 7497 & 7557 & 7459 \\
+lns2bp-rot1 & 538 & 7330 & 7249 & 7231 & 7244 & 7267 & 7251 & 7250 & 7302 & 7190 \\
+BENG-rot0 & 10 & 68 & 68 & 68 & 68 & 69 & 68 & 68 & 68 & -- \\
+BENG-rot1 & 10 & 67 & 67 & 67 & 67 & 67 & 67 & 67 & 67 & -- \\
+LargeScale-R-rot1 & 200 & 12094 & -- & 12076 & 12207 & 12157 & 12216 & 12268 & 12190 & 11841 \\
+\midrule
+Main-4 pooled & 2076 & 29395 & 29075 & 29008 & 29035 & 29131 & 29070 & 29048 & 29262 & -- \\
+All-6 pooled & 2096 & 29530 & 29210 & 29143 & 29170 & 29267 & 29205 & 29183 & 29397 & -- \\
+lns2bp pooled & 1076 & 14927 & 14762 & 14724 & 14741 & 14793 & 14760 & 14747 & 14859 & 14649 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:totals} reports total bins for every suite and method. Pairwise tests use the two-sided
+Wilcoxon signed-rank test \citep{wilcoxon1945} on per-instance differences, Holm correction
+\citep{holm1979} within each family of comparisons against LNS-Evolved, win/tie/loss counts of
+LNS-Evolved versus the comparator, rank-biserial correlation and Cliff's $\delta$ \citep{cliff1993};
+negative mean difference and negative Cliff's $\delta$ mean LNS-Evolved uses fewer bins. Table~\ref{tab:pooled} gives the pooled main-four and LargeScale-R comparisons, and
+Table~\ref{tab:persuite} gives per-suite W/T/L counts with Holm-adjusted $p$-values.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Paired comparisons of LNS-Evolved against comparators on the pooled main four small suites
+(2,076 instances) and on LargeScale-R-rot1 (200 instances). W/T/L counts refer to LNS-Evolved; Diff is
+mean LNS-Evolved minus comparator (bins); $p_{\mathrm{Holm}}$ is Holm-adjusted within the full
+comparison family of the block; RB is rank-biserial correlation, Cliff $\delta$ is Cliff's delta
+(negative favours LNS-Evolved).}
+\label{tab:pooled}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Comparator & W/T/L & Diff & $p_{\mathrm{Holm}}$ & RB & Cliff $\delta$ \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Main-4 pooled (2,076 instances)}}\\
+Greedy-Evolved & 382/1694/0 & $-0.1864$ & $3.63\times 10^{-83}$ & $+1.000$ & $-0.0097$ \\
+Rollout-3-Evolved & 83/1977/16 & $-0.0323$ & $4.96\times 10^{-11}$ & $+0.677$ & $-0.0013$ \\
+Oracle60 & 254/1822/0 & $-0.1224$ & $2.09\times 10^{-56}$ & $+1.000$ & $-0.0073$ \\
+LNS-Classical-BSSF$|$area & 50/2003/23 & $-0.0130$ & $0.00158$ & $+0.370$ & $-0.0020$ \\
+LNS-Classical-BSSF$|$maxside & 132/1935/9 & $-0.0592$ & $1.92\times 10^{-24}$ & $+0.872$ & $-0.0036$ \\
+LNS-Classical-CP$|$area & 70/1998/8 & $-0.0299$ & $8.87\times 10^{-12}$ & $+0.795$ & $-0.0020$ \\
+LNS-Classical-BAF$|$area & 60/1996/20 & $-0.0193$ & $1.55\times 10^{-5}$ & $+0.500$ & $-0.0024$ \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{LargeScale-R-rot1 (200 instances)}}\\
+Greedy-Evolved & 18/182/0 & $-0.0900$ & $2.21\times 10^{-5}$ & $+1.000$ & $-0.0050$ \\
+Oracle60 & 105/95/0 & $-0.5700$ & $2.69\times 10^{-22}$ & $+1.000$ & $-0.0231$ \\
+LNS-Classical-BSSF$|$area & 103/97/0 & $-0.6550$ & $4.13\times 10^{-20}$ & $+1.000$ & $-0.0229$ \\
+LNS-Classical-BSSF$|$maxside & 76/123/1 & $-0.4050$ & $2.47\times 10^{-16}$ & $+0.976$ & $-0.0147$ \\
+LNS-Classical-CP$|$area & 113/87/0 & $-0.7000$ & $4.91\times 10^{-22}$ & $+1.000$ & $-0.0249$ \\
+LNS-Classical-BAF$|$area & 129/71/0 & $-0.9600$ & $1.46\times 10^{-23}$ & $+1.000$ & $-0.0342$ \\
+Published-LNS & 0/41/159 & $+1.1750$ & $3.26\times 10^{-29}$ & $-1.000$ & $+0.0419$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{2pt}
+\caption{Per-suite paired comparisons of LNS-Evolved against comparators: W/T/L of LNS-Evolved with
+Holm-adjusted $p$-values in parentheses. Panel A compares with Greedy-Evolved, Rollout-3-Evolved,
+Oracle60 and, where available, the published LNS; Panel B compares with the four classical LNS repair
+operators. ``--'' means not applicable or not evaluated.}
+\label{tab:persuite}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\multicolumn{6}{@{}l}{\emph{Panel A: Greedy, Rollout-3, Oracle60, Published-LNS}}\\
+Suite & $n$ & vs Greedy & vs Rollout-3 & vs Oracle60 & vs Published \\
+\midrule
+CLASS-rot0 & 500 & 90/410/0 ($2.7{\times} 10^{-20}$) & 23/469/8 ($0.0282$) & 52/448/0 ($3.33{\times} 10^{-12}$) & -- \\
+CLASS-rot1 & 500 & 91/409/0 ($2.59{\times} 10^{-20}$) & 16/482/2 ($0.00193$) & 67/433/0 ($1.63{\times} 10^{-15}$) & -- \\
+lns2bp-rot0 & 538 & 103/435/0 ($4.36{\times} 10^{-23}$) & 25/508/5 ($0.000782$) & 64/474/0 ($8.71{\times} 10^{-15}$) & 1/502/35 ($8.74{\times} 10^{-8}$) \\
+lns2bp-rot1 & 538 & 98/440/0 ($5.44{\times} 10^{-22}$) & 19/518/1 ($0.000171$) & 71/467/0 ($2.5{\times} 10^{-16}$) & 1/495/42 ($2.42{\times} 10^{-9}$) \\
+BENG-rot0 & 10 & 0/10/0 ($1$) & 0/10/0 ($1$) & 0/10/0 ($1$) & -- \\
+BENG-rot1 & 10 & 0/10/0 ($1$) & 0/10/0 ($1$) & 0/10/0 ($1$) & -- \\
+LargeScale-R-rot1 & 200 & 18/182/0 ($2.21{\times} 10^{-5}$) & -- & 105/95/0 ($2.69{\times} 10^{-22}$) & 0/41/159 ($3.26{\times} 10^{-29}$) \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Panel B: classical LNS repairs (BSSFa, BSSFm, CP, BAF)}}\\
+Suite & $n$ & vs BSSFa & vs BSSFm & vs CP & vs BAF \\
+\midrule
+CLASS-rot0 & 500 & 10/478/12 ($1$) & 33/464/3 ($2.87{\times} 10^{-6}$) & 16/477/7 ($0.182$) & 13/476/11 ($1$) \\
+CLASS-rot1 & 500 & 15/482/3 ($0.00468$) & 25/474/1 ($1.26{\times} 10^{-5}$) & 17/483/0 ($0.00015$) & 16/483/1 ($0.000824$) \\
+lns2bp-rot0 & 538 & 10/522/6 ($0.635$) & 37/497/4 ($1.28{\times} 10^{-6}$) & 17/520/1 ($0.00065$) & 10/522/6 ($0.635$) \\
+lns2bp-rot1 & 538 & 15/521/2 ($0.00162$) & 37/500/1 ($2.61{\times} 10^{-8}$) & 20/518/0 ($3.1{\times} 10^{-5}$) & 21/515/2 ($0.000171$) \\
+BENG-rot0 & 10 & 0/10/0 ($1$) & 1/9/0 ($1$) & 0/10/0 ($1$) & 0/10/0 ($1$) \\
+BENG-rot1 & 10 & 0/10/0 ($1$) & 0/10/0 ($1$) & 0/10/0 ($1$) & 0/10/0 ($1$) \\
+LargeScale-R-rot1 & 200 & 103/97/0 ($4.13{\times} 10^{-20}$) & 76/123/1 ($2.47{\times} 10^{-16}$) & 113/87/0 ($4.91{\times} 10^{-22}$) & 129/71/0 ($1.46{\times} 10^{-23}$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Small suites.}
+On the four large small suites, LNS-Evolved improves on Greedy-Evolved on every significant comparison
+(e.g.\ CLASS-rot0 90/410/0, $p_{\mathrm{Holm}}=2.7\times 10^{-20}$; lns2bp-rot0 103/435/0,
+$p_{\mathrm{Holm}}=4.36\times 10^{-23}$), and beats Rollout-3-Evolved in every one of those suites with
+Holm-adjusted $p\le 0.0282$. It also beats Oracle60 in all four (for example CLASS-rot0 52/448/0,
+$p_{\mathrm{Holm}}=3.33\times 10^{-12}$). Against classical LNS repairs, the result depends on the
+repair and rotation setting: on \texttt{rot0}, BSSF$|$area is essentially tied on CLASS-rot0
+(10/478/12, $p_{\mathrm{Holm}}=1$, BSSFa total 7265 versus 7267) and not significantly different on
+lns2bp-rot0 (10/522/6, $p_{\mathrm{Holm}}=0.635$, 7497 versus 7493); on \texttt{rot1}, LNS-Evolved is
+clearly better than BSSF$|$area (CLASS-rot1 15/482/3, $p_{\mathrm{Holm}}=0.00468$; lns2bp-rot1
+15/521/2, $p_{\mathrm{Holm}}=0.00162$). BENG is tiny and saturated (all methods produce 68 bins on rot0
+except BSSF$|$maxside with 69; all produce 67 on rot1), so no claim is made there. Pooled over the main
+four suites, LNS-Evolved is significantly better than each classical repair individually, with the
+smallest margin over BSSF$|$area: 29008 versus 29035 bins, 50/2003/23, difference $-0.0130$,
+$p_{\mathrm{Holm}}=0.00158$, rank-biserial $+0.370$, Cliff's $\delta=-0.0020$. These are small effect
+sizes in absolute bins; we report them as statistically detectable but practically modest.
+
+\paragraph{LargeScale-R.}
+With 3.0 s per instance, LNS-Evolved reaches 12076 bins, improving over Greedy-Evolved by 18 bins on 18
+instances (182 ties, 0 losses; $p_{\mathrm{Holm}}=2.21\times 10^{-5}$), over Oracle60 (105/95/0,
+$p_{\mathrm{Holm}}=2.69\times 10^{-22}$) and over every classical repair (for example BSSF$|$area
+103/97/0, $p_{\mathrm{Holm}}=4.13\times 10^{-20}$; 12207 versus 12076). Its advantage is limited by the
+budget and by the initial construction: on 26 LargeScale-R instances the evolved initial repair alone
+exhausts the 3.0 s budget, so the LNS loop performs zero iterations and returns the greedy layout; the
+classical repairs always complete at least one iteration. Iterations total 116606 for LNS-Evolved versus
+1202169--1619287 for the classical repairs (Table~\ref{tab:timing}), a direct consequence of the more
+expensive evolved construction. The published LNS remains far better on this suite (11841 versus 12076;
+0/41/159, mean difference $+1.175$, $p_{\mathrm{Holm}}=3.26\times 10^{-29}$, Cliff's $\delta=0.0419$).
+
+
+
+% === BEGIN CLEAN LARGESCALE BLOCK ===
+\paragraph{Complementary clean LargeScale-R results.}
+Table~\ref{tab:large-clean-t43} reports the pre-declared 43.0 s protocol. All 600 layouts are valid and every LNS method completes at least one iteration on every instance (zero-iteration instances: 0 for each method). LNS-Evolved reaches 12066 bins, 28 fewer than corrected Greedy-Evolved (12094) and a change of -10 bins relative to its own 3.0 s total (12076). Against the classical repairs it records 104/96/0 W/T/L, mean difference $-0.6400$ bins, Holm-adjusted $p=8.17\times 10^{-21}$ (significant), rank-biserial $+1.000$, Cliff's $\delta=-0.0227$ versus BSSF$|$area (12194 bins), and 78/122/0 W/T/L, mean difference $-0.3900$ bins, Holm-adjusted $p=1.03\times 10^{-18}$ (significant), rank-biserial $+1.000$, Cliff's $\delta=-0.0150$ versus BSSF$|$maxside (12144 bins); versus Greedy-Evolved it records 28/172/0 W/T/L, mean difference $-0.1400$ bins, raw $p=1.21\times 10^{-7}$ (significant), rank-biserial $+1.000$, Cliff's $\delta=-0.0075$. The engine wall sum for LNS-Evolved is 8608.25 s against the nominal 8600 s (+0.096\%), and its 1265485 iterations are fewer than the 11625870 (9.2 times fewer) and 14081852 (11.1 times fewer) iterations of the classical repairs.
+
+\begin{table}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{2.0pt}
+\caption{Complementary clean LargeScale-R-rot1 evaluation at 43.0 s per instance, $\max(10.0, 2.5\times 17.1957\,\mathrm{s})$, with four workers and the frozen configuration and rule. All 600 produced layouts (3 LNS methods $\times$ 200 instances) pass independent Python validation and every LNS run performs at least one iteration (zero-iteration instances: 0 for each method); the Greedy-Evolved reference row has zero LNS iterations by definition. Engine CPU and wall times and iteration counts are sums over the 200 instances (nominal wall total 8600 s; measured LNS-Evolved wall 8608.25 s, +0.096\% versus nominal). Greedy-Evolved is the corrected LNS-engine construction with zero LNS iterations. Paired statistics compare LNS-Evolved with each comparator: W/T/L of LNS-Evolved, mean difference (LNS-Evolved minus comparator), Holm-adjusted $p$ (within the two classical comparators; raw $p$ for Greedy-Evolved), rank-biserial correlation and Cliff's delta (negative favours LNS-Evolved).}
+\label{tab:large-clean-t43}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Method & Bins & Iterations & Zero-it. & CPU (s) & Wall (s) & W/T/L & Diff & $p_{\mathrm{Holm}}$ & RB & Cliff $\delta$ \\
+\midrule
+LNS-Evolved & 12066 & 1265485 & 0 & 5510.6 & 8608.3 & -- & -- & -- & -- & -- \\
+LNS-Classical-BSSF$|$area & 12194 & 11625870 & 0 & 5632.8 & 8601.2 & 104/96/0 & $-0.6400$ & $8.17\times 10^{-21}$ & $+1.000$ & $-0.0227$ \\
+LNS-Classical-BSSF$|$maxside & 12144 & 14081852 & 0 & 4745.4 & 8601.5 & 78/122/0 & $-0.3900$ & $1.03\times 10^{-18}$ & $+1.000$ & $-0.0150$ \\
+Greedy-Evolved (0 LNS it.) & 12094 & 0 & 200 & 142.1 & 334.1 & 28/172/0 & $-0.1400$ & $1.21\times 10^{-7}$ & $+1.000$ & $-0.0075$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{2.0pt}
+\caption{Equal-iteration deterministic control on LargeScale-R-rot1: exactly 500 LNS iterations per instance for every LNS method, with no wall-clock stopping. All 600 produced layouts (3 LNS methods $\times$ 200 instances) pass independent Python validation; the Greedy-Evolved reference row executes 0 LNS iterations. Engine CPU and wall times are sums over the 200 instances. Paired statistics as in Table~\ref{tab:large-clean-t43}.}
+\label{tab:large-clean-iter}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Method & Bins & Iterations & Zero-it. & CPU (s) & Wall (s) & W/T/L & Diff & $p_{\mathrm{Holm}}$ & RB & Cliff $\delta$ \\
+\midrule
+LNS-Evolved & 12083 & 100000 & 0 & 2444.2 & 4093.8 & -- & -- & -- & -- & -- \\
+LNS-Classical-BSSF$|$area & 12232 & 100000 & 0 & 128.7 & 249.5 & 114/86/0 & $-0.7450$ & $4.37\times 10^{-22}$ & $+1.000$ & $-0.0276$ \\
+LNS-Classical-BSSF$|$maxside & 12186 & 100000 & 0 & 81.8 & 145.5 & 94/105/1 & $-0.5150$ & $5.68\times 10^{-20}$ & $+0.981$ & $-0.0202$ \\
+Greedy-Evolved (0 LNS it.) & 12094 & 0 & 200 & 142.1 & 334.1 & 11/189/0 & $-0.0550$ & $9.77\times 10^{-4}$ & $+1.000$ & $-0.0034$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:large-clean-iter} reports the deterministic 500-iteration control: every LNS method executes exactly 500 iterations per instance (100000 in total for each of the three LNS methods) and all 600 layouts are valid. LNS-Evolved reaches 12083 bins versus 12232 for BSSF$|$area (114/86/0 W/T/L, mean difference $-0.7450$ bins, Holm-adjusted $p=4.37\times 10^{-22}$ (significant), rank-biserial $+1.000$, Cliff's $\delta=-0.0276$) and 12186 for BSSF$|$maxside (94/105/1 W/T/L, mean difference $-0.5150$ bins, Holm-adjusted $p=5.68\times 10^{-20}$ (significant), rank-biserial $+0.981$, Cliff's $\delta=-0.0202$); versus the zero-iteration Greedy-Evolved construction (12094 bins) it records 11/189/0 W/T/L, mean difference $-0.0550$ bins, raw $p=9.77\times 10^{-4}$ (significant), rank-biserial $+1.000$, Cliff's $\delta=-0.0034$. Figure~\ref{fig:largescale-clean} summarises both clean protocols.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/fig5_largescale_clean.pdf}
+\caption{Complementary clean LargeScale-R protocols: (a) total bins over the 200 instances for the
+43.0 s budget and the deterministic 500-iteration control, with the corrected Greedy-Evolved total as
+a dashed reference; (b) total LNS iterations executed, on a log scale.}
+\label{fig:largescale-clean}
+\end{figure}
+% === END CLEAN LARGESCALE BLOCK ===
+
+
+\paragraph{Published LNS on lns2bp.}
+The published reference results \citep{wei2013} are stronger than LNS-Evolved on lns2bp: 7459 versus 7493
+on rot0 (W/T/L 1/502/35, mean difference $+0.0632$, $p_{\mathrm{Holm}}=8.74\times 10^{-8}$,
+rank-biserial $-0.944$, Cliff's $\delta=0.0033$) and 7190 versus 7231 on rot1 (1/495/42, difference
+$+0.0762$, $p_{\mathrm{Holm}}=2.42\times 10^{-9}$, rank-biserial $-0.953$, Cliff's $\delta=0.0035$).
+Pooled over both rotations (1,076 instances), LNS-Evolved loses 75 bins in total: 14724 versus 14649,
+2/997/77, mean difference $+0.0697$, $p_{\mathrm{Holm}}=1.93\times 10^{-16}$, rank-biserial $-0.949$,
+Cliff's $\delta=0.0034$. This is a genuine loss, not a statistical artefact, albeit over a small
+average gap and against an LNS that uses a much larger time budget: the recorded time sums in the
+published JSONs are 2211771 ms (no rotation) and 2153374 ms (rotation) over the 538 instances, with
+recorded zeros in 101 and 88 instances respectively; see Section~\ref{sec:timing} for details.
+
+\section{Timing, scaling, and quality-versus-time}
+\label{sec:timing}
+
+\paragraph{Hardware and execution.}
+All canonical experiments ran on an Apple M2 host with 8 cores and 8 GB RAM, macOS 27.2.1, Python 3.11.7,
+NumPy 2.4.4, SciPy 1.17.1, matplotlib 3.10.8, and Homebrew clang 23.1.7 with \texttt{-O3 -march=native}.
+The canonical evaluator used 4 worker processes. The machine was shared with unrelated background work,
+so wall-clock-limited runs experienced variable CPU contention; this is one reason we report CPU seconds,
+wall seconds and iteration counts alongside each other. Wall-clock budgets were 1.0 s per small instance
+and 3.0 s per LargeScale-R instance.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{LNS CPU seconds per suite and repair operator (sums over instances).
+Every cell has zero invalid layouts. CPU is the engine CPU time recorded per call; the exact
+iteration totals are given in Table~\ref{tab:iters} and the wall sums in Table~\ref{tab:wall}.}
+\label{tab:timing}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Suite & $n$ & Limit (s) & LNS-E & BSSFa & BSSFm & CP & BAF \\
+\midrule
+CLASS-rot0 & 500 & 1.0 & 279.9 & 279.6 & 281.4 & 281.4 & 280.7 \\
+CLASS-rot1 & 500 & 1.0 & 368.5 & 369.2 & 368.9 & 370.1 & 369.1 \\
+lns2bp-rot0 & 538 & 1.0 & 314.7 & 313.3 & 315.9 & 315.7 & 314.9 \\
+lns2bp-rot1 & 538 & 1.0 & 396.3 & 395.4 & 394.9 & 395.7 & 394.4 \\
+BENG-rot0 & 10 & 1.0 & 9.8 & 9.8 & 9.8 & 9.8 & 9.8 \\
+BENG-rot1 & 10 & 1.0 & 9.9 & 9.9 & 9.9 & 9.9 & 9.8 \\
+LargeScale-R-rot1 & 200 & 3.0 & 476.4 & 427.0 & 421.9 & 420.2 & 421.9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{LNS iteration totals per suite and repair operator (sums over instances). Iterations are
+exact. The evolved repair executes far fewer iterations per second than the classical repairs.}
+\label{tab:iters}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Suite & $n$ & Limit (s) & LNS-E & BSSFa & BSSFm & CP & BAF \\
+\midrule
+CLASS-rot0 & 500 & 1.0 & 4022990 & 12333461 & 12568673 & 11800165 & 12383979 \\
+CLASS-rot1 & 500 & 1.0 & 4771832 & 16991597 & 17192460 & 15863893 & 16739111 \\
+lns2bp-rot0 & 538 & 1.0 & 6396421 & 16970834 & 17273223 & 16586804 & 17207970 \\
+lns2bp-rot1 & 538 & 1.0 & 5809854 & 18807561 & 18889229 & 17534468 & 18509554 \\
+BENG-rot0 & 10 & 1.0 & 94162 & 372239 & 379327 & 343363 & 378275 \\
+BENG-rot1 & 10 & 1.0 & 83450 & 433627 & 449095 & 364859 & 414300 \\
+LargeScale-R-rot1 & 200 & 3.0 & 116606 & 1310151 & 1619287 & 1202169 & 1287687 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Wall-clock seconds (sums over instances) for the five LNS arms. The nominal total is
+$n\times$limit; overshoot on LargeScale-R and the gap between suites reflects the single-instance
+overrun, worker scheduling and background contention described in the text.}
+\label{tab:wall}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Suite & LNS-E & BSSFa & BSSFm & CP & BAF \\
+\midrule
+CLASS-rot0 & 502.2 & 501.7 & 501.9 & 502.0 & 502.2 \\
+CLASS-rot1 & 501.0 & 500.8 & 501.0 & 500.8 & 500.8 \\
+lns2bp-rot0 & 540.0 & 539.9 & 539.9 & 540.0 & 539.9 \\
+lns2bp-rot1 & 539.0 & 539.0 & 538.9 & 539.1 & 539.1 \\
+BENG-rot0 & 10.0 & 10.0 & 10.0 & 10.0 & 10.0 \\
+BENG-rot1 & 10.0 & 10.0 & 10.0 & 10.0 & 10.0 \\
+LargeScale-R-rot1 & 698.4 & 601.4 & 601.1 & 601.3 & 601.5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Corrected Greedy-Evolved timing.}
+The Greedy-Evolved timings in an earlier version of this study came from the rotation-aware base
+engine \texttt{libbpp\_v2b}, whose rule-evaluation path was not specialized for the frozen rule: it
+computed extra features 32--39 (including an $O(n)$ remaining-item strip-fit scan for every scored
+placement) and dynamic area/side rank blocks 25--27 unconditionally, whereas \texttt{raw\_54246}
+references only feature 32. Both engines were compiled with the same compiler and flags (Homebrew
+clang 23.1.7, \texttt{-O3 -march=native}); instrumented copies confirmed identical decisions and
+candidate counts. Re-evaluating Greedy-Evolved through the LNS engine with zero iterations
+(\texttt{iter\_limit=0}) and the same four-worker harness reproduces every per-instance bin count:
+0 mismatches over all 2,096 small and 200 large instances, 12094 bins and 0 invalid layouts on
+LargeScale-R. On LargeScale-R the measured cost drops from 1333.59 s CPU / 2277.13 s wall to 142.19 s
+CPU / 334.30 s wall (engine 142.08 / 334.06 s; maximum per instance 5.30 s CPU and 17.20 s wall). A
+diagnostic build that merely gated the unused extra-feature loop and rank blocks reduced instance
+\texttt{80\_85\_0} from about 30--34 s to 5.23 s CPU, isolating the cause; validation overhead in the
+old wrapper is negligible (about 0.01 s). All greedy timings reported below use the corrected
+LNS-engine measurement.
+
+\paragraph{Compute cost.}
+Tables~\ref{tab:timing}, \ref{tab:iters} and \ref{tab:wall} give the exact totals. Greedy-Evolved is nearly free on
+small suites (0.16 s CPU / 0.16 s wall on CLASS-rot0; 0.23 / 0.25 on CLASS-rot1; 0.18 / 0.18 on
+lns2bp-rot0; 0.22 / 0.23 on lns2bp-rot1; 0.01 / 0.01 on each BENG suite) and, through the LNS engine,
+costs 142.19 s CPU / 334.30 s wall over the 200 LargeScale-R instances. Rollout-3-Evolved costs
+48.83 / 96.18 s on CLASS-rot0, 62.03 / 90.49 on CLASS-rot1, 54.92 / 102.34 on lns2bp-rot0,
+68.74 / 97.97 on lns2bp-rot1, 6.10 / 6.28 on BENG-rot0 and 6.13 / 6.21 on BENG-rot1 (CPU / wall sums).
+This measured cost explains why Rollout-3 was omitted on LargeScale-R: a single greedy pass takes up
+to 17.20 s wall (5.30 s CPU) on the largest instances, already exceeding the 3.0 s budget, and rollout
+repeats suffix completion at every decision; within the 3.0 s per-instance protocol the rollout is
+infeasible. The classical LNS repairs execute roughly 2.5--3 times more iterations than
+LNS-Evolved at the same wall budget (e.g.\ 12333461 versus 4022990 on CLASS-rot0), because each
+evolved iteration is more expensive; the evolved repair trades iteration throughput for repair quality.
+On LargeScale-R, LNS-Evolved has 26 zero-iteration instances and mean 583.03 iterations per instance,
+while classical repairs range from 6010.85 to 8096.44 mean iterations; this is the main reason its wall
+total is 698.4 s rather than the nominal 600 s and a clear limitation of the current implementation. The
+complementary 43.0 s and 500-iteration protocols in Section~\ref{sec:results} eliminate zero-iteration
+runs and align the LNS-Evolved wall total with nominal within 1\%.
+The recorded published-LNS times, for comparison, are 2211771 ms over 538 lns2bp rot0 instances (mean
+4111 ms, maximum 59873 ms, 101 recorded zeros) and 2153374 ms over rot1 (mean 4003 ms, maximum 59136 ms,
+88 zeros); on LargeScale-R the 200 published runs record a \texttt{bestTime} sum of 56229667 ms
+(about 15.62 hours, mean 281.1 s per instance, maximum 599.0 s). Those budgets are orders of magnitude
+larger than 1.0 s and 3.0 s per instance.
+
+\paragraph{Quality versus time on dev.}
+Table~\ref{tab:pareto} and Figure~\ref{fig:pareto} show the dev-only quality-versus-time curves of three
+repair operators at budgets from 0.05 s to 1.0 s (84 synthetic dev instances, no canonical tuning). At
+every budget LNS-Evolved attains the lowest total bins (916--918), ahead of CP$|$area (918--919) and
+BSSF$|$area (918--920), with much fewer iterations (389282 versus 1405651--1539806 at 1.0 s). The curve
+is not monotone: LNS-Evolved gives 916 bins at 0.5 s and 917 at 1.0 s, and all methods fluctuate, because
+the wall-clock time budget determines elapsed-time temperature annealing and interaction with CPU load.
+Budgets are therefore not nested: a longer run is a different stochastic trajectory, not an extension of
+a shorter one. This is an honest reproducibility limitation of time-budgeted SA; iteration-limited runs
+(used in tests and smoke verification) are deterministic.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Dev-only quality-versus-time results (84 synthetic dev instances, totals over instances).
+Columns show total bins, total engine CPU seconds and total iterations for each repair.}
+\label{tab:pareto}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Budget (s) & \multicolumn{3}{c}{LNS-Evolved} & \multicolumn{3}{c}{BSSF$|$area} & \multicolumn{3}{c}{CP$|$area} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+ & bins & CPU & iters & bins & CPU & iters & bins & CPU & iters \\
+\midrule
+0.05 & 918 & 2.44 & 18221 & 920 & 2.47 & 74943 & 919 & 2.49 & 68648 \\
+0.1 & 918 & 4.96 & 39832 & 920 & 4.92 & 159047 & 919 & 4.74 & 139965 \\
+0.2 & 917 & 9.07 & 75585 & 919 & 9.03 & 300179 & 918 & 8.93 & 275502 \\
+0.5 & 916 & 23.11 & 197849 & 918 & 23.35 & 789066 & 918 & 22.89 & 714960 \\
+1 & 917 & 45.83 & 389282 & 918 & 45.93 & 1539806 & 918 & 45.22 & 1405651 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.86\linewidth]{figures/fig3_pareto_dev.pdf}
+\caption{Dev-only quality-versus-time curves for LNS-Evolved, BSSF$|$area and CP$|$area. Non-monotonicity
+reflects the wall-clock-dependent annealing schedule; longer budgets are not nested trajectories.}
+\label{fig:pareto}
+\end{figure}
+
+\paragraph{LargeScale scaling by instance size.}
+Table~\ref{tab:largescale} and Figure~\ref{fig:scaling} break LargeScale-R down by the prefix
+$i\in\{20,40,60,80,100\}$ (40 instances each; 11600, 23200, 34800, 46400 and 58000 items respectively).
+LNS-Evolved is below Greedy-Evolved in every class (819 versus 826; 1621 versus 1625; 2412 versus 2416;
+3218 versus 3219; 4006 versus 4008), and below Oracle60 and every classical repair in every class. The
+absolute improvement shrinks as $i$ grows (7, 4, 4, 1 and 2 bins over Greedy), consistent with the fall
+in completed LNS iterations from 39676 at $i=20$ to 5727 at $i=100$ and with 6, 10 and 10 zero-iteration
+instances in the $i=60$, 80 and 100 classes. The published LNS is better in every class, reaching 3932
+bins at $i=100$ versus 4006 for LNS-Evolved and 4008 for Greedy-Evolved.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{LargeScale-R-rot1 totals by prefix $i$ (40 instances per class, rotation on; 174,000 items in
+total). ``Pub.'' is the published LNS reference.}
+\label{tab:largescale}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+$i$ & Items & Greedy & LNS-E & BSSFa & BSSFm & CP & BAF & Oracle60 & Pub.-LNS & E iters \\
+\midrule
+20 & 11600 & 826 & 819 & 825 & 825 & 824 & 830 & 832 & 808 & 39676 \\
+40 & 23200 & 1625 & 1621 & 1631 & 1627 & 1636 & 1643 & 1634 & 1586 & 41826 \\
+60 & 34800 & 2416 & 2412 & 2436 & 2426 & 2439 & 2448 & 2432 & 2363 & 22107 \\
+80 & 46400 & 3219 & 3218 & 3254 & 3239 & 3258 & 3273 & 3248 & 3152 & 7270 \\
+100 & 58000 & 4008 & 4006 & 4061 & 4040 & 4059 & 4074 & 4044 & 3932 & 5727 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\linewidth]{figures/fig1_canonical_totals_wtl.pdf}
+\caption{Pooled main-four canonical totals and paired win/tie/loss structure of LNS-Evolved against
+comparators. The evolved LNS wins on aggregate but the margins over classical repairs are small and the
+published LNS is ahead on lns2bp.}
+\label{fig:canonical}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/fig2_largescale_scaling.pdf}
+\caption{LargeScale-R scaling by prefix $i$: (a) absolute bins and (b) bins minus LNS-Evolved. The
+corrected Oracle60 and rotation-aware baselines are used. LNS-Evolved is the best non-published method
+in every class; published LNS uses far larger time budgets.}
+\label{fig:scaling}
+\end{figure}
+
+\section{Ablation and genetic-programming seed convergence}
+\label{sec:ablation}
+
+\paragraph{Rule-component ablation.}
+Table~\ref{tab:ablation} removes or replaces components of \texttt{raw\_54246} on dev, test\_synth and
+the two \texttt{rot0} canonical suites (static single-pass rule evaluation, all zero invalid). The item
+components are supported: dropping contact or the $\min(0.0833,\mathrm{bssf})$ bonus worsens dev
+(928 and 929 versus 926), test\_synth (791 and 791 versus 788), CLASS-rot0 (7382 and 7379 versus 7358)
+and lns2bp-rot0 (7622 and 7620 versus 7597), and using perimeter only for the item score is much worse
+(935, 801, 7408 and 7648). In contrast, the placement complexity is weakly supported: removing
+\texttt{rank\_max} or \texttt{imin} leaves dev and test\_synth unchanged (926 and 788), changes
+CLASS-rot0 to 7357 and lns2bp-rot0 to 7597 or 7596, and replacing the evolved placement with plain
+$\mathrm{bssf}$ gives 7356 on CLASS-rot0 and 7595 on lns2bp-rot0 while matching dev (926) and test\_synth
+(788). Because the synthetic splits are the only selection data, the parsimony case for the multiplicative
+placement factors is weak; the evolved multiplication may encode robustness to family mixtures not visible
+in these aggregate tables, but our data do not establish that. The v1 rule (7358-based earlier rule)
+scores 925 on dev but 794 on test\_synth, 7374 on CLASS-rot0 and 7612 on lns2bp-rot0, so it is worse on
+the held-out synthetic split and on canonical rot0. Classic static area/perimeter BSSF rules are worse
+everywhere (935/797/7393/7633 and 934/800/7407/7651). Ablation deltas are also plotted in
+Figure~\ref{fig:ablation}a.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Static rule ablation: total bins (lower is better) of rule variants on synthetic splits and two
+canonical \texttt{rot0} suites. All runs produce zero invalid layouts.}
+\label{tab:ablation}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Variant & dev & test\_synth & CLASS-rot0 & lns2bp-rot0 \\
+\midrule
+Full champion \texttt{raw\_54246} & 926 & 788 & 7358 & 7597 \\
+Drop contact from item & 928 & 791 & 7382 & 7622 \\
+Drop $\min(0.0833,\mathrm{bssf})$ bonus & 929 & 791 & 7379 & 7620 \\
+Place = BSSF only, champion item & 926 & 788 & 7356 & 7595 \\
+Item = perimeter only & 935 & 801 & 7408 & 7648 \\
+Drop \texttt{rank\_max} from place & 926 & 788 & 7357 & 7597 \\
+Drop \texttt{imin} from place & 926 & 788 & 7357 & 7596 \\
+v1\_1217 rule & 925 & 794 & 7374 & 7612 \\
+Classic static BSSF$|$area & 935 & 797 & 7393 & 7633 \\
+Classic static BSSF$|$perimeter & 934 & 800 & 7407 & 7651 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Seed reproducibility and motifs.}
+Independent GP runs with different seeds converge to the same core motifs. Table~\ref{tab:seeds}
+summarises three runs: seed1 is the original run that produced \texttt{raw\_54246} (train 1214,
+dev 926); seed2 (resumed from its checkpoint and stopped cleanly) finds a champion with better train
+(1213) but one more dev bin (927); seed3 (fresh run, stopped cleanly) finds train 1215, dev 929. Across
+the top-40 genomes of every seed, 100\% use \texttt{bssf} in the placement score, \texttt{item\_perim} in
+the item score, and a negative \texttt{contact} term; 100\% of seed1 genomes also use a minimum of a
+constant and \texttt{bssf}, whereas seed2 and seed3 use different placement combinations and contact
+weights. The frequency of \texttt{rank\_max} in top-40 placements is 0.275 for seed1, 0 for seed2 and
+0.025 for seed3; \texttt{imin} appears in 0.2 of seed1 top-40 but 0 in seed2 and seed3. Thus the
+qualitative ingredients replicate, while the exact algebraic structure does not; this is consistent with
+the weak placement ablation and motivates reporting rule discovery as motif convergence rather than
+unique rule identification. We also note an honesty caveat: seed1 used population size 24 per island,
+whereas seed2 and seed3 used population size 36 per island (four islands each); the runs are therefore
+not perfectly matched in search budget. Figure~\ref{fig:ablation}b shows convergence of the best-so-far
+training objective for all three seeds.
+
+\begin{table}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{GP seed reproducibility. All runs use four islands; seed1 used population 24 per island, seed2
+and seed3 used population 36. ``Max gen'' is the last generation recorded in the convergence series.}
+\label{tab:seeds}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Seed & Rule id & Place score & Item score & Train & Dev & Nodes/depth & Max gen \\
+\midrule
+seed1 & 54246 & $bssf{\cdot}rank\_max{\cdot}imin$ &
+$-perim-0.2\,contact+\min(0.0833,bssf)$ & 1214 & 926 & 16/4 & 517 \\
+seed2 & 28748 & $clip01(bssf/wall){\cdot}top+ia$ &
+$contact{\cdot}perim{\cdot}(-perim)$ & 1213 & 927 & 14/4 & 347 \\
+seed3 & 26485 & $free\_asp{\cdot}bssf$ &
+$-perim+0.5117{\cdot}(-contact)$ & 1215 & 929 & 10/3 & 279 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\linewidth]{figures/fig4_ablation_convergence.pdf}
+\caption{(a) Static rule ablation deltas on dev and canonical \texttt{rot0} suites; (b) GP seed
+best-so-far convergence on the training split. Ingredient patterns replicate across seeds while exact
+placement algebra does not.}
+\label{fig:ablation}
+\end{figure}
+
+\section{Discussion, limitations, and reproducibility}
+\label{sec:discussion}
+
+\paragraph{What is established.}
+(i) The frozen rule is exactly scale-invariant in exact arithmetic by construction, and the IEEE-754
+boundary is sharp: benign scalings are invariant, near-ties at non-dyadic scales can flip. (ii) The
+simplification of the rule is rejected by the synthetic data. (iii) On LargeScale-R the corrected,
+fully validated Oracle60 duel shows the evolved static rule beats the per-instance best of 60 static
+variants and the best single variant, but not published LNS. (iv) Under a frozen, dev-calibrated
+protocol, LNS-Evolved improves significantly over Greedy-Evolved, Rollout-3-Evolved (small suites),
+Oracle60 and each classical repair in pooled comparisons and on LargeScale-R. (v) The two complementary
+clean LargeScale-R protocols remove the zero-iteration artefact: at 43.0 s LNS-Evolved reaches 12066
+bins with 0 zero-iteration instances and wall time within 1\% of nominal (versus 12194 for BSSF$|$area,
+12144 for BSSF$|$maxside and 12094 for Greedy-Evolved), and at 500 deterministic iterations it reaches
+12083 bins (versus 12232 and 12186 for the two classical repairs). (vi) Every layout is valid and every
+number is audit-traceable.
+
+\paragraph{What is not established, and known limitations.}
+\begin{itemize}
+\item \textbf{Published LNS remains stronger.} On lns2bp the published LNS wins by 34 and 41 bins on the
+  two rotations and by 75 bins pooled (2/997/77); on LargeScale-R its 11841 bins remain ahead of our
+  12076 bins at 3.0 s, 12066 bins at 43.0 s and 12083 bins at 500 iterations, at a recorded average of
+  281.1 s per instance. We do not claim state-of-the-art performance.
+\item \textbf{CLASS-rot0 tie/loss.} BSSF$|$area is not significantly different from LNS-Evolved on
+  CLASS-rot0 and has two fewer total bins (7265 versus 7267). The pooled classical advantage of
+  LNS-Evolved is statistically detectable but small in bins.
+\item \textbf{Time-budget nondeterminism.} Time-limited LNS uses the elapsed wall-clock fraction for the
+  annealing schedule; runs on a contended machine execute different numbers of iterations and are not
+  bitwise reproducible, and budgets are not nested. The Pareto curve is non-monotone for this reason.
+  Iteration-limited runs are deterministic and are what the tests exercise.
+\item \textbf{Budget overrun and zero-iteration instances.} The time limit is checked at iteration
+  boundaries and includes the initial repair. On LargeScale-R, 26 evolved runs complete zero LNS
+  iterations within the 3.0 s budget; wall totals reach 698.4 s against the nominal 600 s. Classical
+  repairs are cheaper per iteration and execute far more iterations. The complementary clean protocols
+  address this limitation at the cost of a longer budget: at 43.0 s every LNS method iterates on every
+  instance, all 600 layouts are valid, LNS-Evolved reaches 12066 bins and its wall total stays within 1\%
+  of nominal; the deterministic 500-iteration control removes wall-clock dependence altogether and gives
+  12083 bins for LNS-Evolved, all 600 layouts valid.
+\item \textbf{Rollout-3 omitted on LargeScale-R.} With the corrected measurement Greedy-Evolved alone
+  costs 142.19 s CPU and 334.30 s wall over the 200 large instances (maximum 17.20 s wall and 5.30 s CPU
+  on a single instance), so rollout suffix re-evaluation is still infeasible within the 3.0 s protocol.
+  Small-suite rollout results are reported, but the large-suite comparison lacks this lookahead baseline.
+\item \textbf{GP seed comparability.} Seed1 used population 24 per island versus 36 for seed2/seed3, and
+  seed2 was resumed from a checkpoint. Convergence conclusions are qualitative.
+\item \textbf{Placement complexity weakly supported.} Ablation shows the evolved placement multipliers
+  are not necessary on synthetic dev/test and are slightly worse than plain BSSF on the two canonical
+  rot0 suites; the item contact and BSSF-bonus terms are consistently supported.
+\item \textbf{Scope of validation.} Validation certifies geometric feasibility and item consistency, not
+  optimality. The canonical small suites contain instances up to 200 items; LargeScale-R up to 2500;
+  results need not transfer to larger or continuous-coordinate instances.
+\item \textbf{Shared-host contention.} Executions shared an 8-core host with unrelated background work;
+  CPU and wall times reflect this environment. We report both, plus iteration counts, so readers can
+  separate algorithmic work from scheduling noise.
+\end{itemize}
+
+\paragraph{Reproducibility and artifact audit.}
+The v1.0.0 release contains the C++17 engine sources and macOS arm64 shared libraries, Python
+wrappers and tests, all datasets and per-instance canonical and clean-protocol results, the 18 verified
+bibliographic references, the frozen configuration and rule, five vector figures (PDF and PNG), and two
+drivers. The quick verification
+driver checks the SHA-256 manifest of \texttt{data/}, verifies the frozen configuration, rule and engine
+source hashes, runs pytest, executes a deterministic iteration-limited LNS smoke test on six dev
+instances for all five repairs plus greedy and Rollout-3 with independent Python validation of every
+layout, and runs the number audit. The audit independently recomputes every total, paired statistic
+(Wilcoxon, Holm, rank-biserial, Cliff's delta), timing sum and validity count from per-instance JSON
+files, cross-checks the CSV table and recomputes Oracle60 and IEEE audit summaries, and checks that
+numeric tokens in the manuscript, README and submission guide are traceable to verified result files; it
+exits successfully only with zero discrepancies. An optional full-evaluation mode reruns the canonical suites into a
+separate directory with the frozen configuration. The unit test suite passed on three consecutive runs
+during packaging; all canonical and clean-protocol layouts are valid.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+We turned a discovered 2D bin-packing priority rule into a formally scale-invariant, empirically audited
+predictor and embedded it in a C++ LNS with interchangeable repairs. The exact theory and the IEEE-754
+audit agree: adimensional features give exact unit invariance, while non-dyadic floating-point scalings
+expose the absolute tolerance boundary. Simplification of the rule was rejected on synthetic evidence,
+and the corrected Oracle60 experiment favours the evolved static rule over all 60 static baselines but
+not over a dedicated published LNS. In the blind LNS comparison, the evolved repair brings small but
+consistent and statistically significant gains over greedy, rollout, Oracle60 and classical repairs, with
+important exceptions: BSSF$|$area matches it on CLASS-rot0 and the published LNS outperforms it on
+lns2bp and LargeScale-R with much larger budgets. Time-budgeted annealing is not bitwise reproducible
+and the LargeScale-R evolved construction can exhaust the budget before any LNS iteration. We regard
+these negative and limiting findings as integral to the result, and we provide the v1.0.0 release,
+tests and number audit so that every claim can be checked and extended.
+
+{\raggedright
+\bibliographystyle{plainnat}
+\bibliography{references}
+}
+
+\end{document}

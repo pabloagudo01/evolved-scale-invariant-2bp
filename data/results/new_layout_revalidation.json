@@ -1,0 +1,51 @@
+{
+ "greedy_lns_engine": {
+  "n_instances": 200,
+  "layouts_validated": 200,
+  "invalid": 0,
+  "bin_or_iter_mismatches": 0,
+  "mismatch_names": [],
+  "total_bins": 12094,
+  "total_iters": 0
+ },
+ "iter500": {
+  "LNS-Evolved": {
+   "n_instances": 200,
+   "layouts_validated": 200,
+   "invalid": 0,
+   "bin_or_iter_mismatches": 0,
+   "mismatch_names": [],
+   "min_fill_mismatches": 0,
+   "total_bins": 12083,
+   "total_iters": 100000
+  },
+  "LNS-Classical-BSSF|area": {
+   "n_instances": 200,
+   "layouts_validated": 200,
+   "invalid": 0,
+   "bin_or_iter_mismatches": 0,
+   "mismatch_names": [],
+   "min_fill_mismatches": 0,
+   "total_bins": 12232,
+   "total_iters": 100000
+  },
+  "LNS-Classical-BSSF|maxside": {
+   "n_instances": 200,
+   "layouts_validated": 200,
+   "invalid": 0,
+   "bin_or_iter_mismatches": 0,
+   "mismatch_names": [],
+   "min_fill_mismatches": 0,
+   "total_bins": 12186,
+   "total_iters": 100000
+  }
+ },
+ "summary": {
+  "n_instances_total": 800,
+  "layouts_validated_total": 800,
+  "invalid_total": 0,
+  "bin_or_iter_mismatches_total": 0,
+  "min_fill_mismatches_total": 0
+ },
+ "elapsed_sec": 611.2398931980133
+}

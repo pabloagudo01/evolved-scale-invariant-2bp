@@ -1,0 +1,24 @@
+{
+ "title": "Dimensionless evolved priority rules and large neighborhood search for 2D orthogonal bin packing: a reproducible paired evaluation",
+ "authors": [
+  {
+   "name": "Pablo Agudo Moreno",
+   "affiliation": "Independent Researcher",
+   "email": "paabloagudo01@gmail.com"
+  }
+ ],
+ "categories": {
+  "primary": "cs.NE",
+  "cross": "cs.DS"
+ },
+ "license": "CC BY 4.0",
+ "abstract": "We study a scale-invariant genetic-programming priority rule for 2D orthogonal bin packing used as repair of a large neighborhood search (LNS). All 40 features are ratios of like-dimension quantities (homogeneous of degree zero), so built rules are exactly invariant under uniform rescaling in exact arithmetic. An IEEE-754 audit (260 instances, 4,680 scalings) finds no flip at power-of-two or tested integer scalings, but 323 flips on 91 instances at non-dyadic fractional scalings from 1e-12 tolerances. A simplification losing one bin on a training instance (1215 vs 1214) is rejected. With a rotation-aware shelf engine and corrected Oracle60 baselines, the frozen rule totals 12094 bins on LargeScale-R (200 instances) vs 12190 (best of 60 static variants) and 11841 (published LNS). In a C++17 LNS where only the repair changes (evolved vs four classical MaxRects repairs; shared destruction, acceptance, seeds, budgets; configuration frozen a priori), all 15,872 canonical and 1,200 clean LargeScale-R layouts pass independent Python validation. Pooled over four small suites (2,076 instances), LNS-Evolved attains 29008 bins vs 29035 (BSSF, area order), 29075 (Rollout-3), 29262 (Oracle60), 29395 (Greedy); Holm-adjusted p at most 0.00158. At 3.0 s on LargeScale-R it reaches 12076 bins, but 26 runs do zero iterations as construction overruns it. At 43.0 s (2.5 times the 17.1957 s worst wall) and a 500-iteration control, all runs iterate and validate: LNS-Evolved reaches 12066 and 12083 bins vs 12194 and 12232 (BSSF, area order). Not uniformly positive: on CLASS-rot0 BSSF (area order) is indistinguishable (10/478/12; Holm p = 1; 7265 vs 7267 bins); published LNS is stronger on lns2bp (7459 and 7190 vs 7493 and 7231; pooled 2/997/77) and LargeScale-R with larger budgets. Time-limited runs are not bitwise reproducible. Artifacts, tests and a number audit are released (v1.0.0).",
+ "abstract_chars": 1895,
+ "pages": 19,
+ "figures": 5,
+ "tables": 14,
+ "comments": "19 pages, 5 figures, 14 tables; code, data and audit: https://github.com/pabloagudo01/evolved-scale-invariant-2bp (tag v1.0.0)",
+ "github": "https://github.com/pabloagudo01/evolved-scale-invariant-2bp",
+ "version": "v1.0.0",
+ "date": "2026-12-17"
+}

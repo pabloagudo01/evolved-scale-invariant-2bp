@@ -1,0 +1,244 @@
+{
+ "suite": "canon_beng_rot0",
+ "dataset": "canon_beng_rot0.json",
+ "dataset_sha256": "92dfebfa3242a6434260355ee8bcb91197e7d63276f1060264539a60644892d9",
+ "n_instances": 10,
+ "method": "Greedy-Evolved via libbpp_lns.dylib lns_solve(method=0, iter_limit=0, time_limit=1e-9)",
+ "lns_engine_sha256": "d39cc4cea20bb820a5a3ffcbc9261693416fcb0f4f26458e2c36466044b9234e",
+ "lns_lib_sha256": "5dd5746ee504f039dfe2b72a39d05aa167ada7d9744087173cba7effeb76fb3f",
+ "time_limit_s": 1e-09,
+ "iter_limit": 0,
+ "host": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "cpu_count": 8,
+  "python": "3.11.7"
+ },
+ "wall_sec": 0.12218785285949707,
+ "ts": 1797505607.5296042,
+ "instances": [
+  {
+   "name": "BENG01.ins2D",
+   "idx": 0,
+   "family": "BENG",
+   "n": 20,
+   "W": 25,
+   "H": 10,
+   "rot": 0,
+   "greedy": {
+    "bins": 4,
+    "avg_last": 0.384,
+    "iters": 0,
+    "valid": true,
+    "errs": [],
+    "sec_engine": 3.0542e-05,
+    "cpu_engine_sec": 3e-05,
+    "sec": 0.0001099580003938172,
+    "cpu_sec": 0.00010799999999999699
+   },
+   "done_ts": 1797505607.509569
+  },
+  {
+   "name": "BENG02.ins2D",
+   "idx": 1,
+   "family": "BENG",
+   "n": 40,
+   "W": 25,
+   "H": 10,
+   "rot": 0,
+   "greedy": {
+    "bins": 7,
+    "avg_last": 0.192,
+    "iters": 0,
+    "valid": true,
+    "errs": [],
+    "sec_engine": 6.9209e-05,
+    "cpu_engine_sec": 7e-05,
+    "sec": 0.0001384999995934777,
+    "cpu_sec": 0.0001380000000000131
+   },
+   "done_ts": 1797505607.509645
+  },
+  {
+   "name": "BENG03.ins2D",
+   "idx": 2,
+   "family": "BENG",
+   "n": 60,
+   "W": 25,
+   "H": 10,
+   "rot": 0,
+   "greedy": {
+    "bins": 9,
+    "avg_last": 0.676,
+    "iters": 0,
+    "valid": true,
+    "errs": [],
+    "sec_engine": 0.000142209,
+    "cpu_engine_sec": 0.000141,
+    "sec": 0.00018116700084647164,
+    "cpu_sec": 0.0001810000000000006
+   },
+   "done_ts": 1797505607.509848
+  },
+  {
+   "name": "BENG04.ins2D",
+   "idx": 3,
+   "family": "BENG",
+   "n": 80,
+   "W": 25,
+   "H": 10,
+   "rot": 0,
+   "greedy": {
+    "bins": 11,
+    "avg_last": 0.82,
+    "iters": 0,
+    "valid": true,
+    "errs": [],
+    "sec_engine": 0.00023725,
+    "cpu_engine_sec": 0.000236,
+    "sec": 0.00027433300056145526,
+    "cpu_sec": 0.00027400000000001035
+   },
+   "done_ts": 1797505607.5100229
+  },
+  {
+   "name": "BENG05.ins2D",
+   "idx": 4,
+   "family": "BENG",
+   "n": 100,
+   "W": 25,
+   "H": 10,
+   "rot": 0,
+   "greedy": {
+    "bins": 14,
+    "avg_last": 0.504,
+    "iters": 0,
+    "valid": true,
+    "errs": [],
+    "sec_engine": 0.000376167,
+    "cpu_engine_sec": 0.000376,
+    "sec": 0.00040858399916032795,
+    "cpu_sec": 0.0004090000000000066
+   },
+   "done_ts": 1797505607.510348
+  },
+  {
+   "name": "BENG06.ins2D",
+   "idx": 5,
+   "family": "BENG",
+   "n": 40,
+   "W": 40,
+   "H": 25,
+   "rot": 0,
+   "greedy": {
+    "bins": 2,
+    "avg_last": 0.451,
+    "iters": 0,
+    "valid": true,
+    "errs": [],
+    "sec_engine": 0.000124583,
+    "cpu_engine_sec": 0.000125,
+    "sec": 0.00015329199959523976,
+    "cpu_sec": 0.00015300000000000036
+   },
+   "done_ts": 1797505607.5102348
+  },
+  {
+   "name": "BENG07.ins2D",
+   "idx": 6,
+   "family": "BENG",
+   "n": 80,
+   "W": 40,
+   "H": 25,
+   "rot": 0,
+   "greedy": {
+    "bins": 3,
+    "avg_last": 0.676,
+    "iters": 0,
+    "valid": true,
+    "errs": [],
+    "sec_engine": 0.000456292,
+    "cpu_engine_sec": 0.000456,
+    "sec": 0.0004877499995927792,
+    "cpu_sec": 0.00048799999999998844
+   },
+   "done_ts": 1797505607.510808
+  },
+  {
+   "name": "BENG08.ins2D",
+   "idx": 7,
+   "family": "BENG",
+   "n": 120,
+   "W": 40,
+   "H": 25,
+   "rot": 0,
+   "greedy": {
+    "bins": 5,
+    "avg_last": 0.092,
+    "iters": 0,
+    "valid": true,
+    "errs": [],
+    "sec_engine": 0.000969,
+    "cpu_engine_sec": 0.000969,
+    "sec": 0.0010027500011347001,
+    "cpu_sec": 0.0010040000000000049
+   },
+   "done_ts": 1797505607.5114691
+  },
+  {
+   "name": "BENG09.ins2D",
+   "idx": 8,
+   "family": "BENG",
+   "n": 160,
+   "W": 40,
+   "H": 25,
+   "rot": 0,
+   "greedy": {
+    "bins": 6,
+    "avg_last": 0.018,
+    "iters": 0,
+    "valid": true,
+    "errs": [],
+    "sec_engine": 0.001822917,
+    "cpu_engine_sec": 0.001824,
+    "sec": 0.001854542000728543,
+    "cpu_sec": 0.0018540000000000084
+   },
+   "done_ts": 1797505607.5128162
+  },
+  {
+   "name": "BENG10.ins2D",
+   "idx": 9,
+   "family": "BENG",
+   "n": 200,
+   "W": 40,
+   "H": 25,
+   "rot": 0,
+   "greedy": {
+    "bins": 7,
+    "avg_last": 0.246,
+    "iters": 0,
+    "valid": true,
+    "errs": [],
+    "sec_engine": 0.00295525,
+    "cpu_engine_sec": 0.002881,
+    "sec": 0.0030453750005108304,
+    "cpu_sec": 0.0029650000000000093
+   },
+   "done_ts": 1797505607.514708
+  }
+ ],
+ "summary": {
+  "greedy_bins": 68,
+  "greedy_invalid": 0,
+  "greedy_iters_total": 0,
+  "greedy_cpu_sec_total_wrapper": 0.007574000000000039,
+  "greedy_wall_sec_total_wrapper": 0.007656251002117642,
+  "greedy_cpu_sec_total_engine": 0.007108,
+  "greedy_wall_sec_total_engine": 0.007183419,
+  "greedy_max_cpu_sec": 0.0029650000000000093,
+  "greedy_max_wall_sec": 0.0030453750005108304,
+  "greedy_max_engine_wall_sec": 0.00295525,
+  "greedy_max_engine_cpu_sec": 0.002881
+ }
+}

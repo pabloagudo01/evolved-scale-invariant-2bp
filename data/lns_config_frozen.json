@@ -1,0 +1,48 @@
+{
+  "name": "libbpp_lns_v1_frozen",
+  "frozen_before_canonical_evaluation": true,
+  "frozen_ts": 1797496515.361535,
+  "engine_source": "phase2_2bp/src/bpp_lns_engine.cpp",
+  "engine_source_sha256": "d39cc4cea20bb820a5a3ffcbc9261693416fcb0f4f26458e2c36466044b9234e",
+  "optimized_rule": "phase2_2bp/results/official_rule_frozen.json (id_source 54246, raw not simplified)",
+  "objective": "primary bins; secondary min-fill fraction (fitness = bins + 0.01*(1 - min_fill))",
+  "repair_methods": {
+    "0": "LNS-Evolved: two-level evolved priority rule PLACE/ITEM from frozen official rule",
+    "1": "LNS-Classical-BSSF|area: MaxRects BSSF, static area-desc item order",
+    "2": "LNS-Classical-BSSF|maxside: MaxRects BSSF, static maxside-desc item order",
+    "3": "LNS-Classical-CP|area: MaxRects contact-point, static area-desc item order",
+    "4": "LNS-Classical-BAF|area: MaxRects best-area-fit, static area-desc item order"
+  },
+  "destruction_shared": {
+    "k_min": 2,
+    "k_max": 12,
+    "strategies": {
+      "least_filled": 0.5,
+      "random_bins": 0.25,
+      "partial_small_items": 0.25
+    },
+    "partial_frac": 0.5
+  },
+  "acceptance_shared": {
+    "type": "SA with threshold acceptance for equal/bin-delta",
+    "sa_t0": 0.02,
+    "sa_t1": 0.001,
+    "tie_tol": 1e-15
+  },
+  "evolved_perturbation_noise": 0.0,
+  "budgets": {
+    "small_canonical_time_limit_s": 1.0,
+    "large_scale_time_limit_s": 3.0,
+    "iteration_limit": 0,
+    "note": "wall-clock seconds per LNS run; initial solution construction is included and may slightly exceed the limit on very large instances; identical budget across compared repair operators"
+  },
+  "seed_rule": "eval_seed = base_seed + instance_index (same for every repair method)",
+  "base_seed": 20261217,
+  "dev_calibration": {
+    "dataset": "datos/dev.json only (synthetic)",
+    "result_file": "phase2_2bp/results/dev_tuning.json",
+    "selected_variant": "C1_k2_12_bal",
+    "selection": "lowest LNS-Evolved dev total bins, parsimony tie-break (no noise, balanced destruction)"
+  },
+  "config_sha256": "5aed186dbd2f6cf3a6552f50143634325a4bdb16ac669bf10c0d304120b801aa"
+}

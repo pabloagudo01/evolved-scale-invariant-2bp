@@ -1,0 +1,743 @@
+{
+ "variants": {
+  "full_champion": {
+   "place": [
+    "mul",
+    [
+     "mul",
+     [
+      "f",
+      10
+     ],
+     [
+      "f",
+      30
+     ]
+    ],
+    [
+     "f",
+     3
+    ]
+   ],
+   "item": [
+    "add",
+    [
+     "add",
+     [
+      "neg",
+      [
+       "f",
+       31
+      ]
+     ],
+     [
+      "mul",
+      [
+       "c",
+       0.2
+      ],
+      [
+       "neg",
+       [
+        "f",
+        32
+       ]
+      ]
+     ]
+    ],
+    [
+     "min",
+     [
+      "c",
+      0.0833
+     ],
+     [
+      "f",
+      10
+     ]
+    ]
+   ]
+  },
+  "item_drop_contact": {
+   "place": [
+    "mul",
+    [
+     "mul",
+     [
+      "f",
+      10
+     ],
+     [
+      "f",
+      30
+     ]
+    ],
+    [
+     "f",
+     3
+    ]
+   ],
+   "item": [
+    "add",
+    [
+     "neg",
+     [
+      "f",
+      31
+     ]
+    ],
+    [
+     "min",
+     [
+      "c",
+      0.0833
+     ],
+     [
+      "f",
+      10
+     ]
+    ]
+   ]
+  },
+  "item_drop_bssf_bonus": {
+   "place": [
+    "mul",
+    [
+     "mul",
+     [
+      "f",
+      10
+     ],
+     [
+      "f",
+      30
+     ]
+    ],
+    [
+     "f",
+     3
+    ]
+   ],
+   "item": [
+    "add",
+    [
+     "neg",
+     [
+      "f",
+      31
+     ]
+    ],
+    [
+     "mul",
+     [
+      "c",
+      0.2
+     ],
+     [
+      "neg",
+      [
+       "f",
+       32
+      ]
+     ]
+    ]
+   ]
+  },
+  "place_classic_bssf__item_champion": {
+   "place": [
+    "f",
+    10
+   ],
+   "item": [
+    "add",
+    [
+     "add",
+     [
+      "neg",
+      [
+       "f",
+       31
+      ]
+     ],
+     [
+      "mul",
+      [
+       "c",
+       0.2
+      ],
+      [
+       "neg",
+       [
+        "f",
+        32
+       ]
+      ]
+     ]
+    ],
+    [
+     "min",
+     [
+      "c",
+      0.0833
+     ],
+     [
+      "f",
+      10
+     ]
+    ]
+   ]
+  },
+  "place_champion__item_perim_only": {
+   "place": [
+    "mul",
+    [
+     "mul",
+     [
+      "f",
+      10
+     ],
+     [
+      "f",
+      30
+     ]
+    ],
+    [
+     "f",
+     3
+    ]
+   ],
+   "item": [
+    "neg",
+    [
+     "f",
+     31
+    ]
+   ]
+  },
+  "place_drop_rankmax": {
+   "place": [
+    "mul",
+    [
+     "f",
+     10
+    ],
+    [
+     "f",
+     3
+    ]
+   ],
+   "item": [
+    "add",
+    [
+     "add",
+     [
+      "neg",
+      [
+       "f",
+       31
+      ]
+     ],
+     [
+      "mul",
+      [
+       "c",
+       0.2
+      ],
+      [
+       "neg",
+       [
+        "f",
+        32
+       ]
+      ]
+     ]
+    ],
+    [
+     "min",
+     [
+      "c",
+      0.0833
+     ],
+     [
+      "f",
+      10
+     ]
+    ]
+   ]
+  },
+  "place_drop_imin": {
+   "place": [
+    "mul",
+    [
+     "f",
+     10
+    ],
+    [
+     "f",
+     30
+    ]
+   ],
+   "item": [
+    "add",
+    [
+     "add",
+     [
+      "neg",
+      [
+       "f",
+       31
+      ]
+     ],
+     [
+      "mul",
+      [
+       "c",
+       0.2
+      ],
+      [
+       "neg",
+       [
+        "f",
+        32
+       ]
+      ]
+     ]
+    ],
+    [
+     "min",
+     [
+      "c",
+      0.0833
+     ],
+     [
+      "f",
+      10
+     ]
+    ]
+   ]
+  },
+  "v1_1217_rule": {
+   "place": [
+    "f",
+    10
+   ],
+   "item": [
+    "add",
+    [
+     "neg",
+     [
+      "f",
+      31
+     ]
+    ],
+    [
+     "min",
+     [
+      "c",
+      0.328
+     ],
+     [
+      "f",
+      10
+     ]
+    ]
+   ]
+  },
+  "classic_static_area": {
+   "place": [
+    "f",
+    10
+   ],
+   "item": [
+    "neg",
+    [
+     "f",
+     1
+    ]
+   ]
+  },
+  "classic_static_perim": {
+   "place": [
+    "f",
+    10
+   ],
+   "item": [
+    "neg",
+    [
+     "f",
+     31
+    ]
+   ]
+  }
+ },
+ "datasets": {
+  "dev.json": {
+   "full_champion": {
+    "total_bins": 926,
+    "mean_bins": 11.023809523809524,
+    "invalid": 0,
+    "vs_full_wins": 0,
+    "vs_full_ties": 84,
+    "vs_full_losses": 0,
+    "sec": 0.12
+   },
+   "item_drop_contact": {
+    "total_bins": 928,
+    "mean_bins": 11.047619047619047,
+    "invalid": 0,
+    "vs_full_wins": 2,
+    "vs_full_ties": 78,
+    "vs_full_losses": 4,
+    "sec": 0.11
+   },
+   "item_drop_bssf_bonus": {
+    "total_bins": 929,
+    "mean_bins": 11.05952380952381,
+    "invalid": 0,
+    "vs_full_wins": 2,
+    "vs_full_ties": 77,
+    "vs_full_losses": 5,
+    "sec": 0.15
+   },
+   "place_classic_bssf__item_champion": {
+    "total_bins": 926,
+    "mean_bins": 11.023809523809524,
+    "invalid": 0,
+    "vs_full_wins": 0,
+    "vs_full_ties": 84,
+    "vs_full_losses": 0,
+    "sec": 0.2
+   },
+   "place_champion__item_perim_only": {
+    "total_bins": 935,
+    "mean_bins": 11.130952380952381,
+    "invalid": 0,
+    "vs_full_wins": 2,
+    "vs_full_ties": 71,
+    "vs_full_losses": 11,
+    "sec": 0.13
+   },
+   "place_drop_rankmax": {
+    "total_bins": 926,
+    "mean_bins": 11.023809523809524,
+    "invalid": 0,
+    "vs_full_wins": 0,
+    "vs_full_ties": 84,
+    "vs_full_losses": 0,
+    "sec": 0.13
+   },
+   "place_drop_imin": {
+    "total_bins": 926,
+    "mean_bins": 11.023809523809524,
+    "invalid": 0,
+    "vs_full_wins": 0,
+    "vs_full_ties": 84,
+    "vs_full_losses": 0,
+    "sec": 0.18
+   },
+   "v1_1217_rule": {
+    "total_bins": 925,
+    "mean_bins": 11.011904761904763,
+    "invalid": 0,
+    "vs_full_wins": 4,
+    "vs_full_ties": 77,
+    "vs_full_losses": 3,
+    "sec": 0.07
+   },
+   "classic_static_area": {
+    "total_bins": 935,
+    "mean_bins": 11.130952380952381,
+    "invalid": 0,
+    "vs_full_wins": 2,
+    "vs_full_ties": 71,
+    "vs_full_losses": 11,
+    "sec": 0.1
+   },
+   "classic_static_perim": {
+    "total_bins": 934,
+    "mean_bins": 11.119047619047619,
+    "invalid": 0,
+    "vs_full_wins": 3,
+    "vs_full_ties": 70,
+    "vs_full_losses": 11,
+    "sec": 0.11
+   }
+  },
+  "test_synth.json": {
+   "full_champion": {
+    "total_bins": 788,
+    "mean_bins": 11.257142857142858,
+    "invalid": 0,
+    "vs_full_wins": 0,
+    "vs_full_ties": 70,
+    "vs_full_losses": 0,
+    "sec": 0.14
+   },
+   "item_drop_contact": {
+    "total_bins": 791,
+    "mean_bins": 11.3,
+    "invalid": 0,
+    "vs_full_wins": 1,
+    "vs_full_ties": 66,
+    "vs_full_losses": 3,
+    "sec": 0.1
+   },
+   "item_drop_bssf_bonus": {
+    "total_bins": 791,
+    "mean_bins": 11.3,
+    "invalid": 0,
+    "vs_full_wins": 2,
+    "vs_full_ties": 63,
+    "vs_full_losses": 5,
+    "sec": 0.16
+   },
+   "place_classic_bssf__item_champion": {
+    "total_bins": 788,
+    "mean_bins": 11.257142857142858,
+    "invalid": 0,
+    "vs_full_wins": 0,
+    "vs_full_ties": 70,
+    "vs_full_losses": 0,
+    "sec": 0.23
+   },
+   "place_champion__item_perim_only": {
+    "total_bins": 801,
+    "mean_bins": 11.442857142857143,
+    "invalid": 0,
+    "vs_full_wins": 0,
+    "vs_full_ties": 58,
+    "vs_full_losses": 12,
+    "sec": 0.1
+   },
+   "place_drop_rankmax": {
+    "total_bins": 788,
+    "mean_bins": 11.257142857142858,
+    "invalid": 0,
+    "vs_full_wins": 0,
+    "vs_full_ties": 70,
+    "vs_full_losses": 0,
+    "sec": 0.17
+   },
+   "place_drop_imin": {
+    "total_bins": 788,
+    "mean_bins": 11.257142857142858,
+    "invalid": 0,
+    "vs_full_wins": 0,
+    "vs_full_ties": 70,
+    "vs_full_losses": 0,
+    "sec": 0.17
+   },
+   "v1_1217_rule": {
+    "total_bins": 794,
+    "mean_bins": 11.342857142857143,
+    "invalid": 0,
+    "vs_full_wins": 1,
+    "vs_full_ties": 63,
+    "vs_full_losses": 6,
+    "sec": 0.12
+   },
+   "classic_static_area": {
+    "total_bins": 797,
+    "mean_bins": 11.385714285714286,
+    "invalid": 0,
+    "vs_full_wins": 1,
+    "vs_full_ties": 60,
+    "vs_full_losses": 9,
+    "sec": 0.09
+   },
+   "classic_static_perim": {
+    "total_bins": 800,
+    "mean_bins": 11.428571428571429,
+    "invalid": 0,
+    "vs_full_wins": 0,
+    "vs_full_ties": 59,
+    "vs_full_losses": 11,
+    "sec": 0.08
+   }
+  },
+  "canon_class_rot0.json": {
+   "full_champion": {
+    "total_bins": 7358,
+    "mean_bins": 14.716,
+    "invalid": 0,
+    "vs_full_wins": 0,
+    "vs_full_ties": 500,
+    "vs_full_losses": 0,
+    "sec": 1.15
+   },
+   "item_drop_contact": {
+    "total_bins": 7382,
+    "mean_bins": 14.764,
+    "invalid": 0,
+    "vs_full_wins": 9,
+    "vs_full_ties": 458,
+    "vs_full_losses": 33,
+    "sec": 0.76
+   },
+   "item_drop_bssf_bonus": {
+    "total_bins": 7379,
+    "mean_bins": 14.758,
+    "invalid": 0,
+    "vs_full_wins": 15,
+    "vs_full_ties": 449,
+    "vs_full_losses": 36,
+    "sec": 1.07
+   },
+   "place_classic_bssf__item_champion": {
+    "total_bins": 7356,
+    "mean_bins": 14.712,
+    "invalid": 0,
+    "vs_full_wins": 3,
+    "vs_full_ties": 496,
+    "vs_full_losses": 1,
+    "sec": 1.18
+   },
+   "place_champion__item_perim_only": {
+    "total_bins": 7408,
+    "mean_bins": 14.816,
+    "invalid": 0,
+    "vs_full_wins": 14,
+    "vs_full_ties": 422,
+    "vs_full_losses": 64,
+    "sec": 0.66
+   },
+   "place_drop_rankmax": {
+    "total_bins": 7357,
+    "mean_bins": 14.714,
+    "invalid": 0,
+    "vs_full_wins": 1,
+    "vs_full_ties": 499,
+    "vs_full_losses": 0,
+    "sec": 1.12
+   },
+   "place_drop_imin": {
+    "total_bins": 7357,
+    "mean_bins": 14.714,
+    "invalid": 0,
+    "vs_full_wins": 1,
+    "vs_full_ties": 499,
+    "vs_full_losses": 0,
+    "sec": 1.13
+   },
+   "v1_1217_rule": {
+    "total_bins": 7374,
+    "mean_bins": 14.748,
+    "invalid": 0,
+    "vs_full_wins": 17,
+    "vs_full_ties": 450,
+    "vs_full_losses": 33,
+    "sec": 0.68
+   },
+   "classic_static_area": {
+    "total_bins": 7393,
+    "mean_bins": 14.786,
+    "invalid": 0,
+    "vs_full_wins": 23,
+    "vs_full_ties": 419,
+    "vs_full_losses": 58,
+    "sec": 0.66
+   },
+   "classic_static_perim": {
+    "total_bins": 7407,
+    "mean_bins": 14.814,
+    "invalid": 0,
+    "vs_full_wins": 14,
+    "vs_full_ties": 423,
+    "vs_full_losses": 63,
+    "sec": 0.64
+   }
+  },
+  "canon_lns2bp_rot0.json": {
+   "full_champion": {
+    "total_bins": 7597,
+    "mean_bins": 14.12081784386617,
+    "invalid": 0,
+    "vs_full_wins": 0,
+    "vs_full_ties": 538,
+    "vs_full_losses": 0,
+    "sec": 1.18
+   },
+   "item_drop_contact": {
+    "total_bins": 7622,
+    "mean_bins": 14.16728624535316,
+    "invalid": 0,
+    "vs_full_wins": 7,
+    "vs_full_ties": 499,
+    "vs_full_losses": 32,
+    "sec": 0.71
+   },
+   "item_drop_bssf_bonus": {
+    "total_bins": 7620,
+    "mean_bins": 14.1635687732342,
+    "invalid": 0,
+    "vs_full_wins": 18,
+    "vs_full_ties": 479,
+    "vs_full_losses": 41,
+    "sec": 1.23
+   },
+   "place_classic_bssf__item_champion": {
+    "total_bins": 7595,
+    "mean_bins": 14.117100371747211,
+    "invalid": 0,
+    "vs_full_wins": 3,
+    "vs_full_ties": 534,
+    "vs_full_losses": 1,
+    "sec": 1.24
+   },
+   "place_champion__item_perim_only": {
+    "total_bins": 7648,
+    "mean_bins": 14.215613382899628,
+    "invalid": 0,
+    "vs_full_wins": 15,
+    "vs_full_ties": 457,
+    "vs_full_losses": 66,
+    "sec": 0.73
+   },
+   "place_drop_rankmax": {
+    "total_bins": 7597,
+    "mean_bins": 14.12081784386617,
+    "invalid": 0,
+    "vs_full_wins": 1,
+    "vs_full_ties": 536,
+    "vs_full_losses": 1,
+    "sec": 1.22
+   },
+   "place_drop_imin": {
+    "total_bins": 7596,
+    "mean_bins": 14.118959107806692,
+    "invalid": 0,
+    "vs_full_wins": 1,
+    "vs_full_ties": 537,
+    "vs_full_losses": 0,
+    "sec": 1.19
+   },
+   "v1_1217_rule": {
+    "total_bins": 7612,
+    "mean_bins": 14.148698884758364,
+    "invalid": 0,
+    "vs_full_wins": 20,
+    "vs_full_ties": 483,
+    "vs_full_losses": 35,
+    "sec": 0.66
+   },
+   "classic_static_area": {
+    "total_bins": 7633,
+    "mean_bins": 14.187732342007434,
+    "invalid": 0,
+    "vs_full_wins": 23,
+    "vs_full_ties": 456,
+    "vs_full_losses": 59,
+    "sec": 0.69
+   },
+   "classic_static_perim": {
+    "total_bins": 7651,
+    "mean_bins": 14.221189591078067,
+    "invalid": 0,
+    "vs_full_wins": 15,
+    "vs_full_ties": 454,
+    "vs_full_losses": 69,
+    "sec": 0.68
+   }
+  }
+ }
+}

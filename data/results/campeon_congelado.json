@@ -1,0 +1,3835 @@
+{
+  "champion": {
+    "id": 54246,
+    "hash": "cc2b50af9111a05d552cd64b",
+    "db_nb": 1214,
+    "place": [
+      "mul",
+      [
+        "mul",
+        [
+          "f",
+          10
+        ],
+        [
+          "f",
+          30
+        ]
+      ],
+      [
+        "f",
+        3
+      ]
+    ],
+    "item": [
+      "add",
+      [
+        "add",
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "mul",
+          [
+            "c",
+            0.2
+          ],
+          [
+            "neg",
+            [
+              "f",
+              32
+            ]
+          ]
+        ]
+      ],
+      [
+        "min",
+        [
+          "c",
+          0.0833
+        ],
+        [
+          "f",
+          10
+        ]
+      ]
+    ],
+    "place_str": "((bssf * rank_max) * imin)",
+    "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+    "nodes": 16,
+    "depth": 4,
+    "train_nb": 1214,
+    "train_fit": 1214.004235,
+    "train_ok": true,
+    "dev_nb": 926,
+    "dev_fit": 926.0038667380952,
+    "dev_avg_last": 0.3866738095238093,
+    "dev_valid": 84,
+    "dev_n": 84,
+    "dev_families": {
+      "uniform": 132,
+      "large": 343,
+      "bars": 53,
+      "bimodal": 161,
+      "guillotine": 50,
+      "nearsquare": 158,
+      "smalls": 29
+    },
+    "train_families": {
+      "uniform": 176,
+      "large": 400,
+      "bars": 73,
+      "bimodal": 236,
+      "guillotine": 79,
+      "nearsquare": 216,
+      "smalls": 34
+    },
+    "dev_ok": true,
+    "selected_ts": 1797460477.943097,
+    "selection_rule": "min dev bins, then dev fitness, then train bins, then nodes",
+    "dev_per_family": {
+      "uniform": 132,
+      "large": 343,
+      "bars": 53,
+      "bimodal": 161,
+      "guillotine": 50,
+      "nearsquare": 158,
+      "smalls": 29
+    },
+    "frozen": true
+  },
+  "candidates": [
+    {
+      "id": 54246,
+      "hash": "cc2b50af9111a05d552cd64b",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            10
+          ],
+          [
+            "f",
+            30
+          ]
+        ],
+        [
+          "f",
+          3
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf * rank_max) * imin)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.004235,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038667380952,
+      "dev_avg_last": 0.3866738095238093,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true,
+      "selected_ts": 1797460477.943097,
+      "selection_rule": "min dev bins, then dev fitness, then train bins, then nodes",
+      "dev_per_family": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "frozen": true
+    },
+    {
+      "id": 59910,
+      "hash": "24861722933535b96bcd55e4",
+      "db_nb": 1214,
+      "place": [
+        "sub",
+        [
+          "f",
+          10
+        ],
+        [
+          "f",
+          29
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "(bssf - rank_area)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042298071428,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038695833333,
+      "dev_avg_last": 0.38695833333333307,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 54963,
+      "hash": "6c07129e59805e4c6f8a5e16",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.3372
+          ]
+        ],
+        [
+          "f",
+          3
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.3372) * imin)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042315214287,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038700595238,
+      "dev_avg_last": 0.3870059523809522,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 53856,
+      "hash": "4bd33f72a9089c553fd0a146",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "add",
+            [
+              "f",
+              10
+            ],
+            [
+              "c",
+              0.4619
+            ]
+          ],
+          [
+            "c",
+            -0.2214
+          ]
+        ],
+        [
+          "f",
+          3
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "(((bssf + 0.4619) + -0.2214) * imin)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 18,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350071428,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038700595238,
+      "dev_avg_last": 0.3870059523809522,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 54005,
+      "hash": "8cc2493c5b8e1b269ce84b19",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.4619
+          ]
+        ],
+        [
+          "add",
+          [
+            "add",
+            [
+              "f",
+              10
+            ],
+            [
+              "c",
+              0.4619
+            ]
+          ],
+          [
+            "f",
+            4
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.4619) * ((bssf + 0.4619) + iasp))",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 20,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042323785715,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038725357143,
+      "dev_avg_last": 0.38725357142857114,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 53615,
+      "hash": "aae4f76d2e1d7ee9f149e44a",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.0731
+          ]
+        ],
+        [
+          "f",
+          30
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.0731) * rank_max)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042323714285,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038775833333,
+      "dev_avg_last": 0.3877583333333331,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 54331,
+      "hash": "af54e516797a8f1c38b09657",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.1213
+          ]
+        ],
+        [
+          "f",
+          30
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.1213) * rank_max)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042323785715,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038775833333,
+      "dev_avg_last": 0.3877583333333331,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 54029,
+      "hash": "ac690146b5a100ebd94181c8",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.0731
+          ]
+        ],
+        [
+          "f",
+          30
+        ]
+      ],
+      "item": [
+        "tanh",
+        [
+          "add",
+          [
+            "add",
+            [
+              "neg",
+              [
+                "f",
+                31
+              ]
+            ],
+            [
+              "mul",
+              [
+                "c",
+                0.2
+              ],
+              [
+                "neg",
+                [
+                  "f",
+                  32
+                ]
+              ]
+            ]
+          ],
+          [
+            "min",
+            [
+              "c",
+              0.0833
+            ],
+            [
+              "f",
+              10
+            ]
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.0731) * rank_max)",
+      "item_str": "tanh((((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf)))",
+      "nodes": 17,
+      "depth": 5,
+      "train_nb": 1214,
+      "train_fit": 1214.0042323714285,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038775833333,
+      "dev_avg_last": 0.3877583333333331,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 54581,
+      "hash": "6785c9c53c1d10ba27b964a3",
+      "db_nb": 1214,
+      "place": [
+        "clamp01",
+        [
+          "mul",
+          [
+            "add",
+            [
+              "f",
+              10
+            ],
+            [
+              "c",
+              0.0731
+            ]
+          ],
+          [
+            "f",
+            30
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "clip01(((bssf + 0.0731) * rank_max))",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 17,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042323714285,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038775833333,
+      "dev_avg_last": 0.3877583333333331,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 54340,
+      "hash": "c19bfa1efb41bde8d1feb423",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.0731
+          ]
+        ],
+        [
+          "f",
+          30
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "min",
+            [
+              "c",
+              0.0833
+            ],
+            [
+              "f",
+              10
+            ]
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.0731) * rank_max)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(min(0.0833,bssf),bssf))",
+      "nodes": 18,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042323714285,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038775833333,
+      "dev_avg_last": 0.3877583333333331,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 55442,
+      "hash": "a7c1a3a9b0773b05bf352b3e",
+      "db_nb": 1214,
+      "place": [
+        "add",
+        [
+          "f",
+          10
+        ],
+        [
+          "inv",
+          [
+            "f",
+            29
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "(bssf + (1/rank_area))",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 15,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042315214287,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038856428572,
+      "dev_avg_last": 0.3885642857142855,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 53791,
+      "hash": "062b105c0f916b1ce54b35ea",
+      "db_nb": 1214,
+      "place": [
+        "add",
+        [
+          "mul",
+          [
+            "c",
+            0.574
+          ],
+          [
+            "tanh",
+            [
+              "add",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                4
+              ]
+            ]
+          ]
+        ],
+        [
+          "f",
+          31
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((0.574 * tanh((bssf + iasp))) + item_perim)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 19,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042315214287,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038859761905,
+      "dev_avg_last": 0.3885976190476188,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 55250,
+      "hash": "e5afd46517aeaf47b3831ac5",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.3845
+          ]
+        ],
+        [
+          "f",
+          3
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.3845) * imin)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042315214287,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038861190476,
+      "dev_avg_last": 0.3886119047619045,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 52611,
+      "hash": "495697c688c22cfaf42768bc",
+      "db_nb": 1214,
+      "place": [
+        "sub",
+        [
+          "mul",
+          [
+            "add",
+            [
+              "f",
+              10
+            ],
+            [
+              "c",
+              0.4619
+            ]
+          ],
+          [
+            "f",
+            30
+          ]
+        ],
+        [
+          "f",
+          25
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "(((bssf + 0.4619) * rank_max) - frac_big_area)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 18,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042315214287,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038861190476,
+      "dev_avg_last": 0.3886119047619045,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 60058,
+      "hash": "3adf78b431ed4086e788281e",
+      "db_nb": 1214,
+      "place": [
+        "add",
+        [
+          "f",
+          10
+        ],
+        [
+          "sub",
+          [
+            "add",
+            [
+              "c",
+              1.9118
+            ],
+            [
+              "f",
+              4
+            ]
+          ],
+          [
+            "add",
+            [
+              "f",
+              25
+            ],
+            [
+              "c",
+              0.6143
+            ]
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "(bssf + ((1.912 + iasp) - (frac_big_area + 0.6143)))",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 20,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042315214287,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038861190476,
+      "dev_avg_last": 0.3886119047619045,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 60185,
+      "hash": "dd6f0e3dcc2a4e7db51e1132",
+      "db_nb": 1214,
+      "place": [
+        "add",
+        [
+          "f",
+          10
+        ],
+        [
+          "sub",
+          [
+            "add",
+            [
+              "c",
+              1.9118
+            ],
+            [
+              "f",
+              4
+            ]
+          ],
+          [
+            "add",
+            [
+              "f",
+              25
+            ],
+            [
+              "c",
+              0.8055
+            ]
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "(bssf + ((1.912 + iasp) - (frac_big_area + 0.8055)))",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 20,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042315214287,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038861190476,
+      "dev_avg_last": 0.3886119047619045,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 54178,
+      "hash": "7b64fb76b662ff302141ae51",
+      "db_nb": 1214,
+      "place": [
+        "add",
+        [
+          "f",
+          10
+        ],
+        [
+          "mul",
+          [
+            "add",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              26
+            ]
+          ],
+          [
+            "f",
+            4
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "min",
+            [
+              "c",
+              0.0833
+            ],
+            [
+              "f",
+              10
+            ]
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "(bssf + ((bssf + frac_big_max) * iasp))",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(min(0.0833,bssf),bssf))",
+      "nodes": 20,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042341357143,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038865952381,
+      "dev_avg_last": 0.3886595238095236,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 55354,
+      "hash": "9dca20e3ad8fc64d1ce15767",
+      "db_nb": 1214,
+      "place": [
+        "add",
+        [
+          "f",
+          10
+        ],
+        [
+          "f",
+          4
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "(bssf + iasp)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038881785714,
+      "dev_avg_last": 0.38881785714285694,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 52937,
+      "hash": "00dad795b03ffd6af3a7000a",
+      "db_nb": 1214,
+      "place": [
+        "tanh",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "f",
+            4
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "tanh((bssf + iasp))",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 15,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038881785714,
+      "dev_avg_last": 0.38881785714285694,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 51321,
+      "hash": "68e8f4d0b2b561b9b2de6cb6",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.4619
+          ]
+        ],
+        [
+          "f",
+          4
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.4619) * iasp)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038881785714,
+      "dev_avg_last": 0.38881785714285694,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 52561,
+      "hash": "baa19966026426b1731db16c",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.9351
+          ]
+        ],
+        [
+          "f",
+          4
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.9351) * iasp)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038881785714,
+      "dev_avg_last": 0.38881785714285694,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 52565,
+      "hash": "472d4ced81507363ec5794cf",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.3181
+          ]
+        ],
+        [
+          "f",
+          4
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.3181) * iasp)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038881785714,
+      "dev_avg_last": 0.38881785714285694,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 53414,
+      "hash": "46e97ea8dc712f8253ae9d57",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.4619
+          ]
+        ],
+        [
+          "f",
+          3
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.4619) * imin)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042315214287,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038881785714,
+      "dev_avg_last": 0.38881785714285694,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 55416,
+      "hash": "41cbe6447ccf19e541e28e46",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.453
+          ]
+        ],
+        [
+          "f",
+          3
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.453) * imin)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042315214287,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038881785714,
+      "dev_avg_last": 0.38881785714285694,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 54827,
+      "hash": "bdf677a0796b680119cfa18c",
+      "db_nb": 1214,
+      "place": [
+        "add",
+        [
+          "mul",
+          [
+            "add",
+            [
+              "f",
+              10
+            ],
+            [
+              "c",
+              0.4619
+            ]
+          ],
+          [
+            "f",
+            3
+          ]
+        ],
+        [
+          "c",
+          0.3
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "(((bssf + 0.4619) * imin) + 0.3)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 18,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042315214287,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038881785714,
+      "dev_avg_last": 0.38881785714285694,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 54969,
+      "hash": "c0be1295cb66847cf7a3a418",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.4619
+          ]
+        ],
+        [
+          "f",
+          3
+        ]
+      ],
+      "item": [
+        "sub",
+        [
+          "add",
+          [
+            "add",
+            [
+              "neg",
+              [
+                "f",
+                31
+              ]
+            ],
+            [
+              "mul",
+              [
+                "c",
+                0.2
+              ],
+              [
+                "neg",
+                [
+                  "f",
+                  32
+                ]
+              ]
+            ]
+          ],
+          [
+            "min",
+            [
+              "c",
+              0.0833
+            ],
+            [
+              "f",
+              10
+            ]
+          ]
+        ],
+        [
+          "f",
+          0
+        ]
+      ],
+      "place_str": "((bssf + 0.4619) * imin)",
+      "item_str": "((((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf)) - one)",
+      "nodes": 18,
+      "depth": 5,
+      "train_nb": 1214,
+      "train_fit": 1214.0042315214287,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038881785714,
+      "dev_avg_last": 0.38881785714285694,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 52260,
+      "hash": "e81726f8629cca23e072222e",
+      "db_nb": 1214,
+      "place": [
+        "add",
+        [
+          "f",
+          10
+        ],
+        [
+          "f",
+          26
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "(bssf + frac_big_max)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 54345,
+      "hash": "8ef06dac87697a8d5c384f8c",
+      "db_nb": 1214,
+      "place": [
+        "add",
+        [
+          "f",
+          10
+        ],
+        [
+          "f",
+          30
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "(bssf + rank_max)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 54768,
+      "hash": "1baa278db7c3929b6a6bc307",
+      "db_nb": 1214,
+      "place": [
+        "tanh",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "f",
+            26
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "tanh((bssf + frac_big_max))",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 15,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 55077,
+      "hash": "64d75897ded5ffbefb2b0b5b",
+      "db_nb": 1214,
+      "place": [
+        "clamp01",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "f",
+            26
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "clip01((bssf + frac_big_max))",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 15,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 55790,
+      "hash": "d7b08cf2ef691b7507ad4e02",
+      "db_nb": 1214,
+      "place": [
+        "tanh",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "f",
+            30
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "tanh((bssf + rank_max))",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 15,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 56315,
+      "hash": "edd4d880397abd460425783f",
+      "db_nb": 1214,
+      "place": [
+        "sq",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "f",
+            26
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + frac_big_max))^2",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 15,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 56546,
+      "hash": "31efac5044eada1af1ffb6fa",
+      "db_nb": 1214,
+      "place": [
+        "abs",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "f",
+            26
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "|(bssf + frac_big_max)|",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 15,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 56807,
+      "hash": "beeeb481d0c0c02c733492a4",
+      "db_nb": 1214,
+      "place": [
+        "sqrt",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "f",
+            26
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "sqrt|(bssf + frac_big_max)|",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 15,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 57905,
+      "hash": "9ef9fd05ae4f63d7b20da3e3",
+      "db_nb": 1214,
+      "place": [
+        "add",
+        [
+          "f",
+          10
+        ],
+        [
+          "f",
+          26
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "clamp01",
+          [
+            "min",
+            [
+              "c",
+              0.0833
+            ],
+            [
+              "f",
+              10
+            ]
+          ]
+        ]
+      ],
+      "place_str": "(bssf + frac_big_max)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + clip01(min(0.0833,bssf)))",
+      "nodes": 15,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 60556,
+      "hash": "0dce7fdb243447248f625c61",
+      "db_nb": 1214,
+      "place": [
+        "add",
+        [
+          "f",
+          10
+        ],
+        [
+          "f",
+          26
+        ]
+      ],
+      "item": [
+        "tanh",
+        [
+          "add",
+          [
+            "add",
+            [
+              "neg",
+              [
+                "f",
+                31
+              ]
+            ],
+            [
+              "mul",
+              [
+                "c",
+                0.2
+              ],
+              [
+                "neg",
+                [
+                  "f",
+                  32
+                ]
+              ]
+            ]
+          ],
+          [
+            "min",
+            [
+              "c",
+              0.0833
+            ],
+            [
+              "f",
+              10
+            ]
+          ]
+        ]
+      ],
+      "place_str": "(bssf + frac_big_max)",
+      "item_str": "tanh((((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf)))",
+      "nodes": 15,
+      "depth": 5,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 60829,
+      "hash": "4acd6f2faabdb60d3d5db48d",
+      "db_nb": 1214,
+      "place": [
+        "sq",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "f",
+            30
+          ]
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + rank_max))^2",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 15,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 52381,
+      "hash": "cbd1167689f405c63d1fb477",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "f",
+            26
+          ]
+        ],
+        [
+          "f",
+          4
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + frac_big_max) * iasp)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 52463,
+      "hash": "5ee13345e3e0bf94c4e2089b",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "c",
+            0.4619
+          ]
+        ],
+        [
+          "f",
+          30
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + 0.4619) * rank_max)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042350285714,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038919642857,
+      "dev_avg_last": 0.38919642857142833,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 60064,
+      "hash": "80f749a09aac9c580bdff6eb",
+      "db_nb": 1214,
+      "place": [
+        "mul",
+        [
+          "add",
+          [
+            "f",
+            10
+          ],
+          [
+            "f",
+            26
+          ]
+        ],
+        [
+          "f",
+          2
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "add",
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "mul",
+            [
+              "c",
+              0.2
+            ],
+            [
+              "neg",
+              [
+                "f",
+                32
+              ]
+            ]
+          ]
+        ],
+        [
+          "min",
+          [
+            "c",
+            0.0833
+          ],
+          [
+            "f",
+            10
+          ]
+        ]
+      ],
+      "place_str": "((bssf + frac_big_max) * imax)",
+      "item_str": "(((-item_perim) + (0.2 * (-contact))) + min(0.0833,bssf))",
+      "nodes": 16,
+      "depth": 4,
+      "train_nb": 1214,
+      "train_fit": 1214.0042348857144,
+      "train_ok": true,
+      "dev_nb": 926,
+      "dev_fit": 926.0038967142857,
+      "dev_avg_last": 0.3896714285714284,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 132,
+        "large": 343,
+        "bars": 53,
+        "bimodal": 161,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 400,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    }
+  ]
+}

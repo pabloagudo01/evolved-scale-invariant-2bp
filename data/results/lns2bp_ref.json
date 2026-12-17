@@ -1,0 +1,3230 @@
+{
+ "BENG1.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 397,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 0
+ },
+ "BENG10.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 2581,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 25250
+ },
+ "BENG2.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 11583,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 2879
+ },
+ "BENG3.txt": {
+  "lns_R_bins": 9,
+  "lns_R_bins_time": 27711,
+  "lns_noR_bins": 9,
+  "lns_noR_bins_time": 9561
+ },
+ "BENG4.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 2021,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 2370
+ },
+ "BENG5.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 443,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 498
+ },
+ "BENG6.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 22,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 31746
+ },
+ "BENG7.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 72,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 6441
+ },
+ "BENG8.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 30701,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 22813
+ },
+ "BENG9.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 5258,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 7070
+ },
+ "bwmv_10_0_0.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_10_0_1.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 4734,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 864
+ },
+ "bwmv_10_0_2.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 4,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 16
+ },
+ "bwmv_10_0_3.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_10_0_4.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 12,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_10_0_5.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 3541,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 7032
+ },
+ "bwmv_10_0_6.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 523,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_10_0_7.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 265,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_10_0_8.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 905,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 411
+ },
+ "bwmv_10_0_9.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 2568,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 130
+ },
+ "bwmv_10_1_0.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 881,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 29
+ },
+ "bwmv_10_1_1.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 2262,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 647
+ },
+ "bwmv_10_1_2.txt": {
+  "lns_R_bins": 9,
+  "lns_R_bins_time": 850,
+  "lns_noR_bins": 9,
+  "lns_noR_bins_time": 448
+ },
+ "bwmv_10_1_3.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 4410,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 825
+ },
+ "bwmv_10_1_4.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 596,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 8639
+ },
+ "bwmv_10_1_5.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 2923,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 1816
+ },
+ "bwmv_10_1_6.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 6056,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 623
+ },
+ "bwmv_10_1_7.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 2012,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 1500
+ },
+ "bwmv_10_1_8.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 4438,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 41
+ },
+ "bwmv_10_1_9.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 2,
+  "lns_noR_bins": 9,
+  "lns_noR_bins_time": 1
+ },
+ "bwmv_10_2_0.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 9855,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 1547
+ },
+ "bwmv_10_2_1.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 128,
+  "lns_noR_bins": 12,
+  "lns_noR_bins_time": 94
+ },
+ "bwmv_10_2_2.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 4594,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 769
+ },
+ "bwmv_10_2_3.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 7161,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 2084
+ },
+ "bwmv_10_2_4.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 8414,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 3334
+ },
+ "bwmv_10_2_5.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 267,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 21
+ },
+ "bwmv_10_2_6.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 4914,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 144
+ },
+ "bwmv_10_2_7.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 120,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 6018
+ },
+ "bwmv_10_2_8.txt": {
+  "lns_R_bins": 9,
+  "lns_R_bins_time": 4651,
+  "lns_noR_bins": 9,
+  "lns_noR_bins_time": 2087
+ },
+ "bwmv_10_2_9.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 1151,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 6137
+ },
+ "bwmv_10_3_0.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 1577,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 3078
+ },
+ "bwmv_10_3_1.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 2909,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 6784
+ },
+ "bwmv_10_3_2.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 10481,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 1412
+ },
+ "bwmv_10_3_3.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 1253,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 5897
+ },
+ "bwmv_10_3_4.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 704,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 3454
+ },
+ "bwmv_10_3_5.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 5305,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 774
+ },
+ "bwmv_10_3_6.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 9729,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 142
+ },
+ "bwmv_10_3_7.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 12727,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 4221
+ },
+ "bwmv_10_3_8.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 7370,
+  "lns_noR_bins": 12,
+  "lns_noR_bins_time": 899
+ },
+ "bwmv_10_3_9.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 10547,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 1830
+ },
+ "bwmv_10_4_0.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 6277,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 4559
+ },
+ "bwmv_10_4_1.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 19976,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 814
+ },
+ "bwmv_10_4_2.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 4425,
+  "lns_noR_bins": 16,
+  "lns_noR_bins_time": 9125
+ },
+ "bwmv_10_4_3.txt": {
+  "lns_R_bins": 17,
+  "lns_R_bins_time": 6510,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 5821
+ },
+ "bwmv_10_4_4.txt": {
+  "lns_R_bins": 17,
+  "lns_R_bins_time": 600,
+  "lns_noR_bins": 18,
+  "lns_noR_bins_time": 6763
+ },
+ "bwmv_10_4_5.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 4436,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 4461
+ },
+ "bwmv_10_4_6.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 7806,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 5169
+ },
+ "bwmv_10_4_7.txt": {
+  "lns_R_bins": 18,
+  "lns_R_bins_time": 8723,
+  "lns_noR_bins": 18,
+  "lns_noR_bins_time": 5524
+ },
+ "bwmv_10_4_8.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 10580,
+  "lns_noR_bins": 16,
+  "lns_noR_bins_time": 1961
+ },
+ "bwmv_10_4_9.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 9301,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 9277
+ },
+ "bwmv_1_0_0.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 6
+ },
+ "bwmv_1_0_1.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 18,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_1_0_2.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 3,
+  "lns_noR_bins": 9,
+  "lns_noR_bins_time": 8
+ },
+ "bwmv_1_0_3.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 4,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_1_0_4.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 101,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 32
+ },
+ "bwmv_1_0_5.txt": {
+  "lns_R_bins": 9,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 9,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_1_0_6.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 52,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_1_0_7.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 60,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 5
+ },
+ "bwmv_1_0_8.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_1_0_9.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_1_1_0.txt": {
+  "lns_R_bins": 9,
+  "lns_R_bins_time": 224,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 3
+ },
+ "bwmv_1_1_1.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 24,
+  "lns_noR_bins": 12,
+  "lns_noR_bins_time": 4
+ },
+ "bwmv_1_1_2.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_1_1_3.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_1_1_4.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 2,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 6
+ },
+ "bwmv_1_1_5.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 8,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 1
+ },
+ "bwmv_1_1_6.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 9,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 13
+ },
+ "bwmv_1_1_7.txt": {
+  "lns_R_bins": 17,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 19,
+  "lns_noR_bins_time": 1
+ },
+ "bwmv_1_1_8.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 1115,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 1170
+ },
+ "bwmv_1_1_9.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 16,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 46
+ },
+ "bwmv_1_2_0.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 6,
+  "lns_noR_bins": 23,
+  "lns_noR_bins_time": 158
+ },
+ "bwmv_1_2_1.txt": {
+  "lns_R_bins": 18,
+  "lns_R_bins_time": 506,
+  "lns_noR_bins": 19,
+  "lns_noR_bins_time": 98
+ },
+ "bwmv_1_2_2.txt": {
+  "lns_R_bins": 21,
+  "lns_R_bins_time": 13,
+  "lns_noR_bins": 21,
+  "lns_noR_bins_time": 24
+ },
+ "bwmv_1_2_3.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 2,
+  "lns_noR_bins": 22,
+  "lns_noR_bins_time": 9
+ },
+ "bwmv_1_2_4.txt": {
+  "lns_R_bins": 17,
+  "lns_R_bins_time": 32,
+  "lns_noR_bins": 19,
+  "lns_noR_bins_time": 6
+ },
+ "bwmv_1_2_5.txt": {
+  "lns_R_bins": 17,
+  "lns_R_bins_time": 129,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 1319
+ },
+ "bwmv_1_2_6.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 26,
+  "lns_noR_bins": 16,
+  "lns_noR_bins_time": 30
+ },
+ "bwmv_1_2_7.txt": {
+  "lns_R_bins": 21,
+  "lns_R_bins_time": 13,
+  "lns_noR_bins": 21,
+  "lns_noR_bins_time": 344
+ },
+ "bwmv_1_2_8.txt": {
+  "lns_R_bins": 18,
+  "lns_R_bins_time": 608,
+  "lns_noR_bins": 18,
+  "lns_noR_bins_time": 7786
+ },
+ "bwmv_1_2_9.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 24,
+  "lns_noR_bins_time": 43
+ },
+ "bwmv_1_3_0.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 314,
+  "lns_noR_bins": 25,
+  "lns_noR_bins_time": 83
+ },
+ "bwmv_1_3_1.txt": {
+  "lns_R_bins": 25,
+  "lns_R_bins_time": 120,
+  "lns_noR_bins": 26,
+  "lns_noR_bins_time": 128
+ },
+ "bwmv_1_3_2.txt": {
+  "lns_R_bins": 27,
+  "lns_R_bins_time": 3,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 32
+ },
+ "bwmv_1_3_3.txt": {
+  "lns_R_bins": 26,
+  "lns_R_bins_time": 51,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 23
+ },
+ "bwmv_1_3_4.txt": {
+  "lns_R_bins": 26,
+  "lns_R_bins_time": 11,
+  "lns_noR_bins": 26,
+  "lns_noR_bins_time": 85
+ },
+ "bwmv_1_3_5.txt": {
+  "lns_R_bins": 28,
+  "lns_R_bins_time": 26,
+  "lns_noR_bins": 28,
+  "lns_noR_bins_time": 53
+ },
+ "bwmv_1_3_6.txt": {
+  "lns_R_bins": 31,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 31,
+  "lns_noR_bins_time": 19
+ },
+ "bwmv_1_3_7.txt": {
+  "lns_R_bins": 29,
+  "lns_R_bins_time": 47,
+  "lns_noR_bins": 29,
+  "lns_noR_bins_time": 175
+ },
+ "bwmv_1_3_8.txt": {
+  "lns_R_bins": 29,
+  "lns_R_bins_time": 41,
+  "lns_noR_bins": 30,
+  "lns_noR_bins_time": 484
+ },
+ "bwmv_1_3_9.txt": {
+  "lns_R_bins": 25,
+  "lns_R_bins_time": 367,
+  "lns_noR_bins": 26,
+  "lns_noR_bins_time": 120
+ },
+ "bwmv_1_4_0.txt": {
+  "lns_R_bins": 28,
+  "lns_R_bins_time": 521,
+  "lns_noR_bins": 28,
+  "lns_noR_bins_time": 2590
+ },
+ "bwmv_1_4_1.txt": {
+  "lns_R_bins": 31,
+  "lns_R_bins_time": 1170,
+  "lns_noR_bins": 31,
+  "lns_noR_bins_time": 2213
+ },
+ "bwmv_1_4_2.txt": {
+  "lns_R_bins": 27,
+  "lns_R_bins_time": 2928,
+  "lns_noR_bins": 29,
+  "lns_noR_bins_time": 155
+ },
+ "bwmv_1_4_3.txt": {
+  "lns_R_bins": 30,
+  "lns_R_bins_time": 57,
+  "lns_noR_bins": 30,
+  "lns_noR_bins_time": 180
+ },
+ "bwmv_1_4_4.txt": {
+  "lns_R_bins": 31,
+  "lns_R_bins_time": 159,
+  "lns_noR_bins": 32,
+  "lns_noR_bins_time": 78
+ },
+ "bwmv_1_4_5.txt": {
+  "lns_R_bins": 36,
+  "lns_R_bins_time": 42,
+  "lns_noR_bins": 37,
+  "lns_noR_bins_time": 18
+ },
+ "bwmv_1_4_6.txt": {
+  "lns_R_bins": 28,
+  "lns_R_bins_time": 5838,
+  "lns_noR_bins": 28,
+  "lns_noR_bins_time": 1039
+ },
+ "bwmv_1_4_7.txt": {
+  "lns_R_bins": 33,
+  "lns_R_bins_time": 73,
+  "lns_noR_bins": 33,
+  "lns_noR_bins_time": 4321
+ },
+ "bwmv_1_4_8.txt": {
+  "lns_R_bins": 31,
+  "lns_R_bins_time": 78,
+  "lns_noR_bins": 31,
+  "lns_noR_bins_time": 7878
+ },
+ "bwmv_1_4_9.txt": {
+  "lns_R_bins": 38,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 38,
+  "lns_noR_bins_time": 58
+ },
+ "bwmv_2_0_0.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_2_0_1.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_2_0_2.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_2_0_3.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_2_0_4.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_2_0_5.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_2_0_6.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_2_0_7.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_2_0_8.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_2_0_9.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_2_1_0.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 524
+ },
+ "bwmv_2_1_1.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 214,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 2498
+ },
+ "bwmv_2_1_2.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 65,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 868
+ },
+ "bwmv_2_1_3.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 3,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 1731
+ },
+ "bwmv_2_1_4.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 812
+ },
+ "bwmv_2_1_5.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 158,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 2054
+ },
+ "bwmv_2_1_6.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 8,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 1454
+ },
+ "bwmv_2_1_7.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 654
+ },
+ "bwmv_2_1_8.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 267,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 3894
+ },
+ "bwmv_2_1_9.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 1068,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 7871
+ },
+ "bwmv_2_2_0.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 432,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 16275
+ },
+ "bwmv_2_2_1.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 12,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 48
+ },
+ "bwmv_2_2_2.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 14176,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 460
+ },
+ "bwmv_2_2_3.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 501,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 5402
+ },
+ "bwmv_2_2_4.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 11,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 1200
+ },
+ "bwmv_2_2_5.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 25,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 115
+ },
+ "bwmv_2_2_6.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 4,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 5
+ },
+ "bwmv_2_2_7.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 4202,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 3143
+ },
+ "bwmv_2_2_8.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 340
+ },
+ "bwmv_2_2_9.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 6483,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 2666
+ },
+ "bwmv_2_3_0.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 665,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 7446
+ },
+ "bwmv_2_3_1.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 5,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 703
+ },
+ "bwmv_2_3_2.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 13,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 2727
+ },
+ "bwmv_2_3_3.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 141,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 311
+ },
+ "bwmv_2_3_4.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 226,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 12501
+ },
+ "bwmv_2_3_5.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 2576
+ },
+ "bwmv_2_3_6.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 147,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 59873
+ },
+ "bwmv_2_3_7.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 14,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 38
+ },
+ "bwmv_2_3_8.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 2099,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 19734
+ },
+ "bwmv_2_3_9.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 111,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 2558
+ },
+ "bwmv_2_4_0.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 576,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 5001
+ },
+ "bwmv_2_4_1.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 576,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 8061
+ },
+ "bwmv_2_4_2.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 58,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 252
+ },
+ "bwmv_2_4_3.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 2227,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 10873
+ },
+ "bwmv_2_4_4.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 1170,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 19308
+ },
+ "bwmv_2_4_5.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 355,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 8959
+ },
+ "bwmv_2_4_6.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 65,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 3290
+ },
+ "bwmv_2_4_7.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 510,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 5010
+ },
+ "bwmv_2_4_8.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 1136,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 1372
+ },
+ "bwmv_2_4_9.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 44,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 2774
+ },
+ "bwmv_3_0_0.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 35,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 4
+ },
+ "bwmv_3_0_1.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 2853
+ },
+ "bwmv_3_0_2.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 11,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 12
+ },
+ "bwmv_3_0_3.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 2632,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_3_0_4.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 1524,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 7
+ },
+ "bwmv_3_0_5.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 8
+ },
+ "bwmv_3_0_6.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 261,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_3_0_7.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 58
+ },
+ "bwmv_3_0_8.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 13,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 22
+ },
+ "bwmv_3_0_9.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_3_1_0.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 2265,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 7768
+ },
+ "bwmv_3_1_1.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 590,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 693
+ },
+ "bwmv_3_1_2.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 17,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 13
+ },
+ "bwmv_3_1_3.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 212,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 2280
+ },
+ "bwmv_3_1_4.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 12,
+  "lns_noR_bins_time": 273
+ },
+ "bwmv_3_1_5.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_3_1_6.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 450,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 2826
+ },
+ "bwmv_3_1_7.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 2,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 1
+ },
+ "bwmv_3_1_8.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 1723,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 2170
+ },
+ "bwmv_3_1_9.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 2782,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 298
+ },
+ "bwmv_3_2_0.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 319,
+  "lns_noR_bins": 16,
+  "lns_noR_bins_time": 11
+ },
+ "bwmv_3_2_1.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 2619,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 1086
+ },
+ "bwmv_3_2_2.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 5579,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 92
+ },
+ "bwmv_3_2_3.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 22,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 39
+ },
+ "bwmv_3_2_4.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 1392,
+  "lns_noR_bins": 12,
+  "lns_noR_bins_time": 989
+ },
+ "bwmv_3_2_5.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 5798,
+  "lns_noR_bins": 12,
+  "lns_noR_bins_time": 2178
+ },
+ "bwmv_3_2_6.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 31,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 2898
+ },
+ "bwmv_3_2_7.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 2777,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 18
+ },
+ "bwmv_3_2_8.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 5,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 418
+ },
+ "bwmv_3_2_9.txt": {
+  "lns_R_bins": 17,
+  "lns_R_bins_time": 2,
+  "lns_noR_bins": 18,
+  "lns_noR_bins_time": 6
+ },
+ "bwmv_3_3_0.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 7764,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 10438
+ },
+ "bwmv_3_3_1.txt": {
+  "lns_R_bins": 17,
+  "lns_R_bins_time": 2835,
+  "lns_noR_bins": 18,
+  "lns_noR_bins_time": 4376
+ },
+ "bwmv_3_3_2.txt": {
+  "lns_R_bins": 17,
+  "lns_R_bins_time": 95,
+  "lns_noR_bins": 18,
+  "lns_noR_bins_time": 751
+ },
+ "bwmv_3_3_3.txt": {
+  "lns_R_bins": 18,
+  "lns_R_bins_time": 398,
+  "lns_noR_bins": 18,
+  "lns_noR_bins_time": 167
+ },
+ "bwmv_3_3_4.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 6642,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 5429
+ },
+ "bwmv_3_3_5.txt": {
+  "lns_R_bins": 19,
+  "lns_R_bins_time": 471,
+  "lns_noR_bins": 20,
+  "lns_noR_bins_time": 38
+ },
+ "bwmv_3_3_6.txt": {
+  "lns_R_bins": 19,
+  "lns_R_bins_time": 5548,
+  "lns_noR_bins": 20,
+  "lns_noR_bins_time": 2250
+ },
+ "bwmv_3_3_7.txt": {
+  "lns_R_bins": 21,
+  "lns_R_bins_time": 105,
+  "lns_noR_bins": 22,
+  "lns_noR_bins_time": 66
+ },
+ "bwmv_3_3_8.txt": {
+  "lns_R_bins": 21,
+  "lns_R_bins_time": 522,
+  "lns_noR_bins": 21,
+  "lns_noR_bins_time": 349
+ },
+ "bwmv_3_3_9.txt": {
+  "lns_R_bins": 18,
+  "lns_R_bins_time": 361,
+  "lns_noR_bins": 18,
+  "lns_noR_bins_time": 6666
+ },
+ "bwmv_3_4_0.txt": {
+  "lns_R_bins": 19,
+  "lns_R_bins_time": 11114,
+  "lns_noR_bins": 19,
+  "lns_noR_bins_time": 6030
+ },
+ "bwmv_3_4_1.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 8932,
+  "lns_noR_bins": 22,
+  "lns_noR_bins_time": 4387
+ },
+ "bwmv_3_4_2.txt": {
+  "lns_R_bins": 18,
+  "lns_R_bins_time": 5749,
+  "lns_noR_bins": 19,
+  "lns_noR_bins_time": 5753
+ },
+ "bwmv_3_4_3.txt": {
+  "lns_R_bins": 20,
+  "lns_R_bins_time": 5026,
+  "lns_noR_bins": 20,
+  "lns_noR_bins_time": 1205
+ },
+ "bwmv_3_4_4.txt": {
+  "lns_R_bins": 21,
+  "lns_R_bins_time": 7141,
+  "lns_noR_bins": 22,
+  "lns_noR_bins_time": 412
+ },
+ "bwmv_3_4_5.txt": {
+  "lns_R_bins": 26,
+  "lns_R_bins_time": 63,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 39
+ },
+ "bwmv_3_4_6.txt": {
+  "lns_R_bins": 20,
+  "lns_R_bins_time": 789,
+  "lns_noR_bins": 20,
+  "lns_noR_bins_time": 268
+ },
+ "bwmv_3_4_7.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 143,
+  "lns_noR_bins": 23,
+  "lns_noR_bins_time": 171
+ },
+ "bwmv_3_4_8.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 94,
+  "lns_noR_bins": 22,
+  "lns_noR_bins_time": 196
+ },
+ "bwmv_3_4_9.txt": {
+  "lns_R_bins": 29,
+  "lns_R_bins_time": 4,
+  "lns_noR_bins": 29,
+  "lns_noR_bins_time": 94
+ },
+ "bwmv_4_0_0.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_4_0_1.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_4_0_2.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_4_0_3.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_4_0_4.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_4_0_5.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_4_0_6.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_4_0_7.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_4_0_8.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_4_0_9.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_4_1_0.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_4_1_1.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 6402,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 4272
+ },
+ "bwmv_4_1_2.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 1524,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 1316
+ },
+ "bwmv_4_1_3.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 25106,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 818
+ },
+ "bwmv_4_1_4.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 2010,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 4993
+ },
+ "bwmv_4_1_5.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 9280,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 10146
+ },
+ "bwmv_4_1_6.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 4304,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 21839
+ },
+ "bwmv_4_1_7.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 2752,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 10850
+ },
+ "bwmv_4_1_8.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 21203,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 14041
+ },
+ "bwmv_4_1_9.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 25950,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 8984
+ },
+ "bwmv_4_2_0.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 20004,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 26132
+ },
+ "bwmv_4_2_1.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 2575,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 9779
+ },
+ "bwmv_4_2_2.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 8118,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 13149
+ },
+ "bwmv_4_2_3.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 4093,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 20233
+ },
+ "bwmv_4_2_4.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 20125,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 15363
+ },
+ "bwmv_4_2_5.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 5821,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 12543
+ },
+ "bwmv_4_2_6.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 15504,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 36424
+ },
+ "bwmv_4_2_7.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 17138,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 14234
+ },
+ "bwmv_4_2_8.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 1132,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 13227
+ },
+ "bwmv_4_2_9.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 21084,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 14359
+ },
+ "bwmv_4_3_0.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 8540,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 13162
+ },
+ "bwmv_4_3_1.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 10735,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 9753
+ },
+ "bwmv_4_3_2.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 22957,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 27103
+ },
+ "bwmv_4_3_3.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 10728,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 27894
+ },
+ "bwmv_4_3_4.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 28183,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 32084
+ },
+ "bwmv_4_3_5.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 15235,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 5794
+ },
+ "bwmv_4_3_6.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 42265,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 31237
+ },
+ "bwmv_4_3_7.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 18961,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 14501
+ },
+ "bwmv_4_3_8.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 14562,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 23335
+ },
+ "bwmv_4_3_9.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 37868,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 24234
+ },
+ "bwmv_4_4_0.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 23490,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 25504
+ },
+ "bwmv_4_4_1.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 11572,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 24359
+ },
+ "bwmv_4_4_2.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 7789,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 32637
+ },
+ "bwmv_4_4_3.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 19597,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 10686
+ },
+ "bwmv_4_4_4.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 35404,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 15422
+ },
+ "bwmv_4_4_5.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 36165,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 20509
+ },
+ "bwmv_4_4_6.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 59136,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 31880
+ },
+ "bwmv_4_4_7.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 24834,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 39304
+ },
+ "bwmv_4_4_8.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 22341,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 11378
+ },
+ "bwmv_4_4_9.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 5024,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 3629
+ },
+ "bwmv_5_0_0.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_5_0_1.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 273,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_5_0_2.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 17,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 3
+ },
+ "bwmv_5_0_3.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 25,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_5_0_4.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 37,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 46
+ },
+ "bwmv_5_0_5.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 9,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_5_0_6.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 6,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_5_0_7.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 1947,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_5_0_8.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 70
+ },
+ "bwmv_5_0_9.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_5_1_0.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 156,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 1601
+ },
+ "bwmv_5_1_1.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 714,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 1434
+ },
+ "bwmv_5_1_2.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_5_1_3.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 109,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 19
+ },
+ "bwmv_5_1_4.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 134,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 22
+ },
+ "bwmv_5_1_5.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 12,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_5_1_6.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 111,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 3047
+ },
+ "bwmv_5_1_7.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 2,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 1
+ },
+ "bwmv_5_1_8.txt": {
+  "lns_R_bins": 9,
+  "lns_R_bins_time": 2539,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 96
+ },
+ "bwmv_5_1_9.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 18,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 48
+ },
+ "bwmv_5_2_0.txt": {
+  "lns_R_bins": 20,
+  "lns_R_bins_time": 662,
+  "lns_noR_bins": 20,
+  "lns_noR_bins_time": 89
+ },
+ "bwmv_5_2_1.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 10,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_5_2_2.txt": {
+  "lns_R_bins": 17,
+  "lns_R_bins_time": 223,
+  "lns_noR_bins": 19,
+  "lns_noR_bins_time": 7
+ },
+ "bwmv_5_2_3.txt": {
+  "lns_R_bins": 19,
+  "lns_R_bins_time": 5,
+  "lns_noR_bins": 20,
+  "lns_noR_bins_time": 3
+ },
+ "bwmv_5_2_4.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 1031,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 2188
+ },
+ "bwmv_5_2_5.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 5307,
+  "lns_noR_bins": 16,
+  "lns_noR_bins_time": 94
+ },
+ "bwmv_5_2_6.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 4197,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 1086
+ },
+ "bwmv_5_2_7.txt": {
+  "lns_R_bins": 18,
+  "lns_R_bins_time": 229,
+  "lns_noR_bins": 19,
+  "lns_noR_bins_time": 978
+ },
+ "bwmv_5_2_8.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 2226,
+  "lns_noR_bins": 16,
+  "lns_noR_bins_time": 582
+ },
+ "bwmv_5_2_9.txt": {
+  "lns_R_bins": 23,
+  "lns_R_bins_time": 16,
+  "lns_noR_bins": 24,
+  "lns_noR_bins_time": 1
+ },
+ "bwmv_5_3_0.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 8,
+  "lns_noR_bins": 22,
+  "lns_noR_bins_time": 69
+ },
+ "bwmv_5_3_1.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 273,
+  "lns_noR_bins": 23,
+  "lns_noR_bins_time": 3167
+ },
+ "bwmv_5_3_2.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 7,
+  "lns_noR_bins": 25,
+  "lns_noR_bins_time": 30
+ },
+ "bwmv_5_3_3.txt": {
+  "lns_R_bins": 23,
+  "lns_R_bins_time": 8,
+  "lns_noR_bins": 25,
+  "lns_noR_bins_time": 39
+ },
+ "bwmv_5_3_4.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 20,
+  "lns_noR_bins": 23,
+  "lns_noR_bins_time": 165
+ },
+ "bwmv_5_3_5.txt": {
+  "lns_R_bins": 25,
+  "lns_R_bins_time": 100,
+  "lns_noR_bins": 26,
+  "lns_noR_bins_time": 7
+ },
+ "bwmv_5_3_6.txt": {
+  "lns_R_bins": 26,
+  "lns_R_bins_time": 232,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 84
+ },
+ "bwmv_5_3_7.txt": {
+  "lns_R_bins": 26,
+  "lns_R_bins_time": 132,
+  "lns_noR_bins": 26,
+  "lns_noR_bins_time": 91
+ },
+ "bwmv_5_3_8.txt": {
+  "lns_R_bins": 26,
+  "lns_R_bins_time": 249,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 5537
+ },
+ "bwmv_5_3_9.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 372,
+  "lns_noR_bins": 23,
+  "lns_noR_bins_time": 3527
+ },
+ "bwmv_5_4_0.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 8194,
+  "lns_noR_bins": 24,
+  "lns_noR_bins_time": 6826
+ },
+ "bwmv_5_4_1.txt": {
+  "lns_R_bins": 28,
+  "lns_R_bins_time": 7578,
+  "lns_noR_bins": 29,
+  "lns_noR_bins_time": 572
+ },
+ "bwmv_5_4_2.txt": {
+  "lns_R_bins": 23,
+  "lns_R_bins_time": 4533,
+  "lns_noR_bins": 24,
+  "lns_noR_bins_time": 5451
+ },
+ "bwmv_5_4_3.txt": {
+  "lns_R_bins": 25,
+  "lns_R_bins_time": 747,
+  "lns_noR_bins": 26,
+  "lns_noR_bins_time": 571
+ },
+ "bwmv_5_4_4.txt": {
+  "lns_R_bins": 27,
+  "lns_R_bins_time": 422,
+  "lns_noR_bins": 28,
+  "lns_noR_bins_time": 2493
+ },
+ "bwmv_5_4_5.txt": {
+  "lns_R_bins": 33,
+  "lns_R_bins_time": 175,
+  "lns_noR_bins": 34,
+  "lns_noR_bins_time": 53
+ },
+ "bwmv_5_4_6.txt": {
+  "lns_R_bins": 25,
+  "lns_R_bins_time": 1253,
+  "lns_noR_bins": 25,
+  "lns_noR_bins_time": 3701
+ },
+ "bwmv_5_4_7.txt": {
+  "lns_R_bins": 29,
+  "lns_R_bins_time": 811,
+  "lns_noR_bins": 29,
+  "lns_noR_bins_time": 3529
+ },
+ "bwmv_5_4_8.txt": {
+  "lns_R_bins": 26,
+  "lns_R_bins_time": 3084,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 1357
+ },
+ "bwmv_5_4_9.txt": {
+  "lns_R_bins": 35,
+  "lns_R_bins_time": 35,
+  "lns_noR_bins": 35,
+  "lns_noR_bins_time": 352
+ },
+ "bwmv_6_0_0.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_6_0_1.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_6_0_2.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_6_0_3.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_6_0_4.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_6_0_5.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_6_0_6.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_6_0_7.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_6_0_8.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_6_0_9.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_6_1_0.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_6_1_1.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 2492,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 12650
+ },
+ "bwmv_6_1_2.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 1260,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 9893
+ },
+ "bwmv_6_1_3.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 6011,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_6_1_4.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 822,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 114
+ },
+ "bwmv_6_1_5.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 109,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 1697
+ },
+ "bwmv_6_1_6.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 6450,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 1484
+ },
+ "bwmv_6_1_7.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 7905,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 18186
+ },
+ "bwmv_6_1_8.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 40
+ },
+ "bwmv_6_1_9.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 13,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 17120
+ },
+ "bwmv_6_2_0.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 5512,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 14116
+ },
+ "bwmv_6_2_1.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 775,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 1618
+ },
+ "bwmv_6_2_2.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 7828,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 4976
+ },
+ "bwmv_6_2_3.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 12319,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 2877
+ },
+ "bwmv_6_2_4.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 775,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 10627
+ },
+ "bwmv_6_2_5.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 10820,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 1752
+ },
+ "bwmv_6_2_6.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 3850,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 8
+ },
+ "bwmv_6_2_7.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 21192,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 1929
+ },
+ "bwmv_6_2_8.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 9742,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 5356
+ },
+ "bwmv_6_2_9.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 6148,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 6554
+ },
+ "bwmv_6_3_0.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 22229,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 7936
+ },
+ "bwmv_6_3_1.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 14612,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 26182
+ },
+ "bwmv_6_3_2.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 7011,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 2234
+ },
+ "bwmv_6_3_3.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 48328,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 51083
+ },
+ "bwmv_6_3_4.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 22380,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 13802
+ },
+ "bwmv_6_3_5.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 9357,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 22472
+ },
+ "bwmv_6_3_6.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 8417,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 24157
+ },
+ "bwmv_6_3_7.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 35421,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 18378
+ },
+ "bwmv_6_3_8.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 7654,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 1679
+ },
+ "bwmv_6_3_9.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 12200,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 13525
+ },
+ "bwmv_6_4_0.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 24218,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 22011
+ },
+ "bwmv_6_4_1.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 37336,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 22629
+ },
+ "bwmv_6_4_2.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 4005,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 29054
+ },
+ "bwmv_6_4_3.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 30198,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 4859
+ },
+ "bwmv_6_4_4.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 24162,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 39853
+ },
+ "bwmv_6_4_5.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 23352,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 10012
+ },
+ "bwmv_6_4_6.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 40740,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 23731
+ },
+ "bwmv_6_4_7.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 8293,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 13848
+ },
+ "bwmv_6_4_8.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 16838,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 7708
+ },
+ "bwmv_6_4_9.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 17805,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 19114
+ },
+ "bwmv_7_0_0.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 26,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 265
+ },
+ "bwmv_7_0_1.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 1316,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_7_0_2.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 207,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 72
+ },
+ "bwmv_7_0_3.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 9
+ },
+ "bwmv_7_0_4.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_7_0_5.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 216,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 109
+ },
+ "bwmv_7_0_6.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 2139,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 261
+ },
+ "bwmv_7_0_7.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 11,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_7_0_8.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 6,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 37
+ },
+ "bwmv_7_0_9.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 146,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 15
+ },
+ "bwmv_7_1_0.txt": {
+  "lns_R_bins": 9,
+  "lns_R_bins_time": 4913,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 7030
+ },
+ "bwmv_7_1_1.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 121,
+  "lns_noR_bins": 12,
+  "lns_noR_bins_time": 170
+ },
+ "bwmv_7_1_2.txt": {
+  "lns_R_bins": 9,
+  "lns_R_bins_time": 4122,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 8041
+ },
+ "bwmv_7_1_3.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 894,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 11949
+ },
+ "bwmv_7_1_4.txt": {
+  "lns_R_bins": 9,
+  "lns_R_bins_time": 1063,
+  "lns_noR_bins": 10,
+  "lns_noR_bins_time": 12
+ },
+ "bwmv_7_1_5.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 319,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 328
+ },
+ "bwmv_7_1_6.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 680,
+  "lns_noR_bins": 12,
+  "lns_noR_bins_time": 8474
+ },
+ "bwmv_7_1_7.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 11,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 132
+ },
+ "bwmv_7_1_8.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 4133,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 680
+ },
+ "bwmv_7_1_9.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 2030,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 7294
+ },
+ "bwmv_7_2_0.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 537,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 2260
+ },
+ "bwmv_7_2_1.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 8421,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 182
+ },
+ "bwmv_7_2_2.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 2710,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 61
+ },
+ "bwmv_7_2_3.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 350,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 1268
+ },
+ "bwmv_7_2_4.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 6742,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 1418
+ },
+ "bwmv_7_2_5.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 3305,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 1512
+ },
+ "bwmv_7_2_6.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 7566,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 1820
+ },
+ "bwmv_7_2_7.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 289,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 10086
+ },
+ "bwmv_7_2_8.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 2990,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 5887
+ },
+ "bwmv_7_2_9.txt": {
+  "lns_R_bins": 18,
+  "lns_R_bins_time": 8015,
+  "lns_noR_bins": 19,
+  "lns_noR_bins_time": 5926
+ },
+ "bwmv_7_3_0.txt": {
+  "lns_R_bins": 19,
+  "lns_R_bins_time": 9562,
+  "lns_noR_bins": 21,
+  "lns_noR_bins_time": 14302
+ },
+ "bwmv_7_3_1.txt": {
+  "lns_R_bins": 23,
+  "lns_R_bins_time": 511,
+  "lns_noR_bins": 25,
+  "lns_noR_bins_time": 13811
+ },
+ "bwmv_7_3_2.txt": {
+  "lns_R_bins": 19,
+  "lns_R_bins_time": 8470,
+  "lns_noR_bins": 21,
+  "lns_noR_bins_time": 1588
+ },
+ "bwmv_7_3_3.txt": {
+  "lns_R_bins": 20,
+  "lns_R_bins_time": 1013,
+  "lns_noR_bins": 21,
+  "lns_noR_bins_time": 2678
+ },
+ "bwmv_7_3_4.txt": {
+  "lns_R_bins": 21,
+  "lns_R_bins_time": 1519,
+  "lns_noR_bins": 24,
+  "lns_noR_bins_time": 2169
+ },
+ "bwmv_7_3_5.txt": {
+  "lns_R_bins": 20,
+  "lns_R_bins_time": 2672,
+  "lns_noR_bins": 23,
+  "lns_noR_bins_time": 1681
+ },
+ "bwmv_7_3_6.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 5424,
+  "lns_noR_bins": 24,
+  "lns_noR_bins_time": 16625
+ },
+ "bwmv_7_3_7.txt": {
+  "lns_R_bins": 20,
+  "lns_R_bins_time": 7085,
+  "lns_noR_bins": 23,
+  "lns_noR_bins_time": 511
+ },
+ "bwmv_7_3_8.txt": {
+  "lns_R_bins": 21,
+  "lns_R_bins_time": 5542,
+  "lns_noR_bins": 24,
+  "lns_noR_bins_time": 5271
+ },
+ "bwmv_7_3_9.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 9353,
+  "lns_noR_bins": 24,
+  "lns_noR_bins_time": 26287
+ },
+ "bwmv_7_4_0.txt": {
+  "lns_R_bins": 25,
+  "lns_R_bins_time": 5195,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 8114
+ },
+ "bwmv_7_4_1.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 8544,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 4155
+ },
+ "bwmv_7_4_2.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 5015,
+  "lns_noR_bins": 25,
+  "lns_noR_bins_time": 8093
+ },
+ "bwmv_7_4_3.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 11522,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 320
+ },
+ "bwmv_7_4_4.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 6955,
+  "lns_noR_bins": 25,
+  "lns_noR_bins_time": 523
+ },
+ "bwmv_7_4_5.txt": {
+  "lns_R_bins": 26,
+  "lns_R_bins_time": 10754,
+  "lns_noR_bins": 28,
+  "lns_noR_bins_time": 4977
+ },
+ "bwmv_7_4_6.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 11841,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 9899
+ },
+ "bwmv_7_4_7.txt": {
+  "lns_R_bins": 26,
+  "lns_R_bins_time": 9506,
+  "lns_noR_bins": 29,
+  "lns_noR_bins_time": 8368
+ },
+ "bwmv_7_4_8.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 9878,
+  "lns_noR_bins": 25,
+  "lns_noR_bins_time": 11463
+ },
+ "bwmv_7_4_9.txt": {
+  "lns_R_bins": 30,
+  "lns_R_bins_time": 160,
+  "lns_noR_bins": 31,
+  "lns_noR_bins_time": 6821
+ },
+ "bwmv_8_0_0.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 9,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 5
+ },
+ "bwmv_8_0_1.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 5,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_8_0_2.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 45,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 26
+ },
+ "bwmv_8_0_3.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 23
+ },
+ "bwmv_8_0_4.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_8_0_5.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 18,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 28
+ },
+ "bwmv_8_0_6.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 311,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_8_0_7.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 512,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 947
+ },
+ "bwmv_8_0_8.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 50,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 815
+ },
+ "bwmv_8_0_9.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 135,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 2424
+ },
+ "bwmv_8_1_0.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 338,
+  "lns_noR_bins": 12,
+  "lns_noR_bins_time": 372
+ },
+ "bwmv_8_1_1.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 280,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 139
+ },
+ "bwmv_8_1_2.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 5480,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 59
+ },
+ "bwmv_8_1_3.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 925,
+  "lns_noR_bins": 12,
+  "lns_noR_bins_time": 1
+ },
+ "bwmv_8_1_4.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 4716,
+  "lns_noR_bins": 9,
+  "lns_noR_bins_time": 1979
+ },
+ "bwmv_8_1_5.txt": {
+  "lns_R_bins": 11,
+  "lns_R_bins_time": 425,
+  "lns_noR_bins": 12,
+  "lns_noR_bins_time": 7
+ },
+ "bwmv_8_1_6.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 80,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 3785
+ },
+ "bwmv_8_1_7.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 3624,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 155
+ },
+ "bwmv_8_1_8.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 830,
+  "lns_noR_bins": 9,
+  "lns_noR_bins_time": 727
+ },
+ "bwmv_8_1_9.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 12,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 14401
+ },
+ "bwmv_8_2_0.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 145,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 11242
+ },
+ "bwmv_8_2_1.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 10229,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 372
+ },
+ "bwmv_8_2_2.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 3411,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 9903
+ },
+ "bwmv_8_2_3.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 2366,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 817
+ },
+ "bwmv_8_2_4.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 5336,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 5514
+ },
+ "bwmv_8_2_5.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 969,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 439
+ },
+ "bwmv_8_2_6.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 1450,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 93
+ },
+ "bwmv_8_2_7.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 1614,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 894
+ },
+ "bwmv_8_2_8.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 2165,
+  "lns_noR_bins": 17,
+  "lns_noR_bins_time": 1760
+ },
+ "bwmv_8_2_9.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 5157,
+  "lns_noR_bins": 18,
+  "lns_noR_bins_time": 197
+ },
+ "bwmv_8_3_0.txt": {
+  "lns_R_bins": 19,
+  "lns_R_bins_time": 7788,
+  "lns_noR_bins": 22,
+  "lns_noR_bins_time": 17294
+ },
+ "bwmv_8_3_1.txt": {
+  "lns_R_bins": 21,
+  "lns_R_bins_time": 1993,
+  "lns_noR_bins": 24,
+  "lns_noR_bins_time": 5864
+ },
+ "bwmv_8_3_2.txt": {
+  "lns_R_bins": 18,
+  "lns_R_bins_time": 12269,
+  "lns_noR_bins": 21,
+  "lns_noR_bins_time": 2872
+ },
+ "bwmv_8_3_3.txt": {
+  "lns_R_bins": 18,
+  "lns_R_bins_time": 11263,
+  "lns_noR_bins": 20,
+  "lns_noR_bins_time": 5207
+ },
+ "bwmv_8_3_4.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 324,
+  "lns_noR_bins": 26,
+  "lns_noR_bins_time": 6341
+ },
+ "bwmv_8_3_5.txt": {
+  "lns_R_bins": 20,
+  "lns_R_bins_time": 5590,
+  "lns_noR_bins": 22,
+  "lns_noR_bins_time": 18546
+ },
+ "bwmv_8_3_6.txt": {
+  "lns_R_bins": 20,
+  "lns_R_bins_time": 5903,
+  "lns_noR_bins": 22,
+  "lns_noR_bins_time": 2626
+ },
+ "bwmv_8_3_7.txt": {
+  "lns_R_bins": 21,
+  "lns_R_bins_time": 6417,
+  "lns_noR_bins": 22,
+  "lns_noR_bins_time": 842
+ },
+ "bwmv_8_3_8.txt": {
+  "lns_R_bins": 20,
+  "lns_R_bins_time": 2193,
+  "lns_noR_bins": 21,
+  "lns_noR_bins_time": 3321
+ },
+ "bwmv_8_3_9.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 5714,
+  "lns_noR_bins": 24,
+  "lns_noR_bins_time": 3576
+ },
+ "bwmv_8_4_0.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 9430,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 756
+ },
+ "bwmv_8_4_1.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 4052,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 11246
+ },
+ "bwmv_8_4_2.txt": {
+  "lns_R_bins": 22,
+  "lns_R_bins_time": 10841,
+  "lns_noR_bins": 24,
+  "lns_noR_bins_time": 580
+ },
+ "bwmv_8_4_3.txt": {
+  "lns_R_bins": 28,
+  "lns_R_bins_time": 313,
+  "lns_noR_bins": 30,
+  "lns_noR_bins_time": 243
+ },
+ "bwmv_8_4_4.txt": {
+  "lns_R_bins": 26,
+  "lns_R_bins_time": 10074,
+  "lns_noR_bins": 29,
+  "lns_noR_bins_time": 16957
+ },
+ "bwmv_8_4_5.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 14070,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 848
+ },
+ "bwmv_8_4_6.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 9991,
+  "lns_noR_bins": 26,
+  "lns_noR_bins_time": 986
+ },
+ "bwmv_8_4_7.txt": {
+  "lns_R_bins": 26,
+  "lns_R_bins_time": 6978,
+  "lns_noR_bins": 28,
+  "lns_noR_bins_time": 9696
+ },
+ "bwmv_8_4_8.txt": {
+  "lns_R_bins": 25,
+  "lns_R_bins_time": 7475,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 5729
+ },
+ "bwmv_8_4_9.txt": {
+  "lns_R_bins": 29,
+  "lns_R_bins_time": 3027,
+  "lns_noR_bins": 32,
+  "lns_noR_bins_time": 18400
+ },
+ "bwmv_9_0_0.txt": {
+  "lns_R_bins": 19,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 19,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_0_1.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_0_2.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_0_3.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 16,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_0_4.txt": {
+  "lns_R_bins": 16,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 16,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_0_5.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 3,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_0_6.txt": {
+  "lns_R_bins": 9,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 9,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_0_7.txt": {
+  "lns_R_bins": 14,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_0_8.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 15,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_0_9.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_1_0.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 17,
+  "lns_noR_bins": 25,
+  "lns_noR_bins_time": 3
+ },
+ "bwmv_9_1_1.txt": {
+  "lns_R_bins": 32,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 32,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_1_2.txt": {
+  "lns_R_bins": 28,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 29,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_1_3.txt": {
+  "lns_R_bins": 31,
+  "lns_R_bins_time": 3,
+  "lns_noR_bins": 31,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_1_4.txt": {
+  "lns_R_bins": 27,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 27,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_9_1_5.txt": {
+  "lns_R_bins": 29,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 29,
+  "lns_noR_bins_time": 3
+ },
+ "bwmv_9_1_6.txt": {
+  "lns_R_bins": 24,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 24,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_1_7.txt": {
+  "lns_R_bins": 26,
+  "lns_R_bins_time": 9,
+  "lns_noR_bins": 26,
+  "lns_noR_bins_time": 1
+ },
+ "bwmv_9_1_8.txt": {
+  "lns_R_bins": 21,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 21,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_1_9.txt": {
+  "lns_R_bins": 33,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 34,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_2_0.txt": {
+  "lns_R_bins": 46,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 46,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_2_1.txt": {
+  "lns_R_bins": 44,
+  "lns_R_bins_time": 3,
+  "lns_noR_bins": 45,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_9_2_2.txt": {
+  "lns_R_bins": 46,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 46,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_2_3.txt": {
+  "lns_R_bins": 44,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 44,
+  "lns_noR_bins_time": 11
+ },
+ "bwmv_9_2_4.txt": {
+  "lns_R_bins": 41,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 41,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_2_5.txt": {
+  "lns_R_bins": 37,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 37,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_2_6.txt": {
+  "lns_R_bins": 40,
+  "lns_R_bins_time": 12,
+  "lns_noR_bins": 41,
+  "lns_noR_bins_time": 6
+ },
+ "bwmv_9_2_7.txt": {
+  "lns_R_bins": 47,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 47,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_2_8.txt": {
+  "lns_R_bins": 45,
+  "lns_R_bins_time": 3,
+  "lns_noR_bins": 45,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_9_2_9.txt": {
+  "lns_R_bins": 45,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 45,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_3_0.txt": {
+  "lns_R_bins": 58,
+  "lns_R_bins_time": 13,
+  "lns_noR_bins": 59,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_3_1.txt": {
+  "lns_R_bins": 57,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 58,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_3_2.txt": {
+  "lns_R_bins": 57,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 57,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_3_3.txt": {
+  "lns_R_bins": 52,
+  "lns_R_bins_time": 64,
+  "lns_noR_bins": 53,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_3_4.txt": {
+  "lns_R_bins": 61,
+  "lns_R_bins_time": 29,
+  "lns_noR_bins": 62,
+  "lns_noR_bins_time": 87
+ },
+ "bwmv_9_3_5.txt": {
+  "lns_R_bins": 62,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 62,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_3_6.txt": {
+  "lns_R_bins": 59,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 59,
+  "lns_noR_bins_time": 1
+ },
+ "bwmv_9_3_7.txt": {
+  "lns_R_bins": 58,
+  "lns_R_bins_time": 27,
+  "lns_noR_bins": 58,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_3_8.txt": {
+  "lns_R_bins": 49,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 49,
+  "lns_noR_bins_time": 8
+ },
+ "bwmv_9_3_9.txt": {
+  "lns_R_bins": 60,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 60,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_9_4_0.txt": {
+  "lns_R_bins": 71,
+  "lns_R_bins_time": 2,
+  "lns_noR_bins": 71,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_4_1.txt": {
+  "lns_R_bins": 64,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 64,
+  "lns_noR_bins_time": 132
+ },
+ "bwmv_9_4_2.txt": {
+  "lns_R_bins": 68,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 68,
+  "lns_noR_bins_time": 5
+ },
+ "bwmv_9_4_3.txt": {
+  "lns_R_bins": 78,
+  "lns_R_bins_time": 12,
+  "lns_noR_bins": 78,
+  "lns_noR_bins_time": 10
+ },
+ "bwmv_9_4_4.txt": {
+  "lns_R_bins": 65,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 65,
+  "lns_noR_bins_time": 12
+ },
+ "bwmv_9_4_5.txt": {
+  "lns_R_bins": 71,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 71,
+  "lns_noR_bins_time": 0
+ },
+ "bwmv_9_4_6.txt": {
+  "lns_R_bins": 66,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 66,
+  "lns_noR_bins_time": 2
+ },
+ "bwmv_9_4_7.txt": {
+  "lns_R_bins": 73,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 74,
+  "lns_noR_bins_time": 38
+ },
+ "bwmv_9_4_8.txt": {
+  "lns_R_bins": 65,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 66,
+  "lns_noR_bins_time": 1
+ },
+ "bwmv_9_4_9.txt": {
+  "lns_R_bins": 72,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 72,
+  "lns_noR_bins_time": 1
+ },
+ "cgcut1.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 42
+ },
+ "cgcut2.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 16908,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 0
+ },
+ "cgcut3.txt": {
+  "lns_R_bins": 19,
+  "lns_R_bins_time": 4823,
+  "lns_noR_bins": 23,
+  "lns_noR_bins_time": 6
+ },
+ "gcut1.txt": {
+  "lns_R_bins": 4,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 5,
+  "lns_noR_bins_time": 0
+ },
+ "gcut10.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 140
+ },
+ "gcut11.txt": {
+  "lns_R_bins": 8,
+  "lns_R_bins_time": 11,
+  "lns_noR_bins": 9,
+  "lns_noR_bins_time": 2
+ },
+ "gcut12.txt": {
+  "lns_R_bins": 15,
+  "lns_R_bins_time": 90,
+  "lns_noR_bins": 16,
+  "lns_noR_bins_time": 53
+ },
+ "gcut13.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 25672,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 10878
+ },
+ "gcut2.txt": {
+  "lns_R_bins": 5,
+  "lns_R_bins_time": 3,
+  "lns_noR_bins": 6,
+  "lns_noR_bins_time": 3
+ },
+ "gcut3.txt": {
+  "lns_R_bins": 7,
+  "lns_R_bins_time": 9965,
+  "lns_noR_bins": 8,
+  "lns_noR_bins_time": 373
+ },
+ "gcut4.txt": {
+  "lns_R_bins": 13,
+  "lns_R_bins_time": 9,
+  "lns_noR_bins": 14,
+  "lns_noR_bins_time": 30
+ },
+ "gcut5.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 14,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 1
+ },
+ "gcut6.txt": {
+  "lns_R_bins": 6,
+  "lns_R_bins_time": 5,
+  "lns_noR_bins": 7,
+  "lns_noR_bins_time": 0
+ },
+ "gcut7.txt": {
+  "lns_R_bins": 10,
+  "lns_R_bins_time": 5,
+  "lns_noR_bins": 11,
+  "lns_noR_bins_time": 5
+ },
+ "gcut8.txt": {
+  "lns_R_bins": 12,
+  "lns_R_bins_time": 30511,
+  "lns_noR_bins": 13,
+  "lns_noR_bins_time": 1374
+ },
+ "gcut9.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 26,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 0
+ },
+ "ngcut1.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 15,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 0
+ },
+ "ngcut10.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 0
+ },
+ "ngcut11.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 867,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 0
+ },
+ "ngcut12.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 5,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 3
+ },
+ "ngcut2.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 9,
+  "lns_noR_bins": 4,
+  "lns_noR_bins_time": 0
+ },
+ "ngcut3.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 1,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 6916
+ },
+ "ngcut4.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 0
+ },
+ "ngcut5.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 0
+ },
+ "ngcut6.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 0
+ },
+ "ngcut7.txt": {
+  "lns_R_bins": 1,
+  "lns_R_bins_time": 0,
+  "lns_noR_bins": 1,
+  "lns_noR_bins_time": 0
+ },
+ "ngcut8.txt": {
+  "lns_R_bins": 2,
+  "lns_R_bins_time": 3,
+  "lns_noR_bins": 2,
+  "lns_noR_bins_time": 0
+ },
+ "ngcut9.txt": {
+  "lns_R_bins": 3,
+  "lns_R_bins_time": 51,
+  "lns_noR_bins": 3,
+  "lns_noR_bins_time": 0
+ }
+}

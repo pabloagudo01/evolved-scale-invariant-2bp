@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+reproduced_results/
+reproduced_results_logs/
+paper/main.aux
+paper/main.log
+paper/main.out
+paper/main.blg
+paper/main.toc

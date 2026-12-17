@@ -1,0 +1,37 @@
+{
+  "train.json": {
+    "sha256": "ffcf48e94ad06f55a3940e24647884e96118602c551b01e525e0d78ad9e606a9",
+    "count": 140,
+    "seeds": "1000+1000*fam+j",
+    "n_range": [
+      24,
+      60
+    ]
+  },
+  "dev.json": {
+    "sha256": "f5ad82d8f48a12076ed01f8b1f3e8f078e516698147fc73be859d18537a5bc74",
+    "count": 84,
+    "seeds": "2000+1000*fam+j",
+    "n_range": [
+      30,
+      80
+    ]
+  },
+  "test_synth.json": {
+    "sha256": "c1df5b8233aada668974573122489ba07570d5726a3a58926d4be3cb4d947ca3",
+    "count": 70,
+    "seeds": "9000+1000*fam+j",
+    "n_range": [
+      30,
+      90
+    ],
+    "locked": true,
+    "note": "NO consultar hasta congelar el campe\u00f3n"
+  },
+  "canon_lns_large_rot1.json": {
+    "sha256": "6549a8a9b5e3230e181d670e6cc6799faf97a0be6068346ff85c44e1eaf7773d",
+    "count": 200,
+    "source": "lns-2bp largeScale/*.txt + largeScale-R reference",
+    "note": "rot=1; reference LNS bins in resultados/lns_large_ref.json"
+  }
+}

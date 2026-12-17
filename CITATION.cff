@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the accompanying manuscript and this repository."
+title: "Dimensionless evolved priority rules and large neighborhood search for 2D orthogonal bin packing: a reproducible paired evaluation"
+type: software
+authors:
+  - family-names: "Agudo Moreno"
+    given-names: "Pablo"
+    email: "paabloagudo01@gmail.com"
+    affiliation: "Independent Researcher"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/pabloagudo01/evolved-scale-invariant-2bp"
+url: "https://github.com/pabloagudo01/evolved-scale-invariant-2bp"
+keywords:
+  - "two-dimensional bin packing"
+  - "orthogonal packing"
+  - "genetic programming"
+  - "large neighborhood search"
+  - "MaxRects"
+  - "reproducibility"
+preferred-citation:
+  type: article
+  title: "Dimensionless evolved priority rules and large neighborhood search for 2D orthogonal bin packing: a reproducible paired evaluation"
+  authors:
+    - family-names: "Agudo Moreno"
+      given-names: "Pablo"
+      email: "paabloagudo01@gmail.com"
+      affiliation: "Independent Researcher"
+  year: 2026
+  month: 12
+  license: CC-BY-4.0

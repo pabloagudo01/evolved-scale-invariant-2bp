@@ -1,0 +1,7 @@
+protocol,mode,time_limit_s,iter_limit,method,n,total_bins,mean_bins,iters_total,zero_iter_instances,invalid,cpu_engine_sec_total,wall_engine_sec_total,max_sec_engine
+large_clean_t43,time,43.0,0,LNS-Evolved,200,12066,60.33,1265485,0,0,5510.644699999994,8608.251288458001,43.5251735
+large_clean_t43,time,43.0,0,LNS-Classical-BSSF|area,200,12194,60.97,11625870,0,0,5632.786773000002,8601.191229998003,43.123567916
+large_clean_t43,time,43.0,0,LNS-Classical-BSSF|maxside,200,12144,60.72,14081852,0,0,4745.445936999995,8601.506353659996,43.104782625
+large_clean_iter500,iter,0.0,500,LNS-Evolved,200,12083,60.415,100000,0,0,2444.1833189999993,4093.766283239003,135.338812875
+large_clean_iter500,iter,0.0,500,LNS-Classical-BSSF|area,200,12232,61.16,100000,0,0,128.71267799999998,249.482115083,5.542320875
+large_clean_iter500,iter,0.0,500,LNS-Classical-BSSF|maxside,200,12186,60.93,100000,0,0,81.78483000000001,145.54074837100003,2.699952584

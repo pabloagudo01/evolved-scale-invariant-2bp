@@ -1,0 +1,50 @@
+{
+ "suites": {
+  "CLASS-rot0": {
+   "n_instances": 500,
+   "n_methods": 7,
+   "n_layouts": 3500,
+   "invalid": 0
+  },
+  "CLASS-rot1": {
+   "n_instances": 500,
+   "n_methods": 7,
+   "n_layouts": 3500,
+   "invalid": 0
+  },
+  "lns2bp-rot0": {
+   "n_instances": 538,
+   "n_methods": 7,
+   "n_layouts": 3766,
+   "invalid": 0
+  },
+  "lns2bp-rot1": {
+   "n_instances": 538,
+   "n_methods": 7,
+   "n_layouts": 3766,
+   "invalid": 0
+  },
+  "BENG-rot0": {
+   "n_instances": 10,
+   "n_methods": 7,
+   "n_layouts": 70,
+   "invalid": 0
+  },
+  "BENG-rot1": {
+   "n_instances": 10,
+   "n_methods": 7,
+   "n_layouts": 70,
+   "invalid": 0
+  },
+  "LargeScale-R-rot1": {
+   "n_instances": 200,
+   "n_methods": 6,
+   "n_layouts": 1200,
+   "invalid": 0
+  }
+ },
+ "n_small_instances": 2096,
+ "n_large_instances": 200,
+ "total_validated_layouts": 15872,
+ "invalid_total": 0
+}

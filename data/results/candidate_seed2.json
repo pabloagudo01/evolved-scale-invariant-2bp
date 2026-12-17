@@ -1,0 +1,3413 @@
+{
+  "champion": {
+    "id": 28748,
+    "hash": "004a166ee414abe1548f0352",
+    "db_nb": 1213,
+    "place": [
+      "add",
+      [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      [
+        "f",
+        1
+      ]
+    ],
+    "item": [
+      "mul",
+      [
+        "mul",
+        [
+          "f",
+          32
+        ],
+        [
+          "f",
+          31
+        ]
+      ],
+      [
+        "neg",
+        [
+          "f",
+          31
+        ]
+      ]
+    ],
+    "place_str": "((clip01((bssf / wall)) * top) + ia)",
+    "item_str": "((contact * item_perim) * (-item_perim))",
+    "nodes": 14,
+    "depth": 4,
+    "train_nb": 1213,
+    "train_fit": 1213.0043160214286,
+    "train_ok": true,
+    "dev_nb": 927,
+    "dev_fit": 927.0042150952381,
+    "dev_avg_last": 0.42150952380952383,
+    "dev_valid": 84,
+    "dev_n": 84,
+    "dev_families": {
+      "uniform": 131,
+      "large": 345,
+      "bars": 53,
+      "bimodal": 162,
+      "guillotine": 50,
+      "nearsquare": 158,
+      "smalls": 28
+    },
+    "train_families": {
+      "uniform": 176,
+      "large": 399,
+      "bars": 73,
+      "bimodal": 236,
+      "guillotine": 79,
+      "nearsquare": 216,
+      "smalls": 34
+    },
+    "dev_ok": true,
+    "selected_ts": 1797497386.8024,
+    "selection_rule": "min dev bins, then dev fitness, then train bins, then nodes",
+    "dev_per_family": {
+      "uniform": 131,
+      "large": 345,
+      "bars": 53,
+      "bimodal": 162,
+      "guillotine": 50,
+      "nearsquare": 158,
+      "smalls": 28
+    },
+    "frozen": true
+  },
+  "candidates": [
+    {
+      "id": 28748,
+      "hash": "004a166ee414abe1548f0352",
+      "db_nb": 1213,
+      "place": [
+        "add",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ],
+        [
+          "f",
+          1
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            32
+          ],
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "((clip01((bssf / wall)) * top) + ia)",
+      "item_str": "((contact * item_perim) * (-item_perim))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042150952381,
+      "dev_avg_last": 0.42150952380952383,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true,
+      "selected_ts": 1797497386.8024,
+      "selection_rule": "min dev bins, then dev fitness, then train bins, then nodes",
+      "dev_per_family": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "frozen": true
+    },
+    {
+      "id": 40851,
+      "hash": "6d9c159e4c1b6bc4f54ff05f",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "tanh",
+              [
+                "f",
+                21
+              ]
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "(clip01((bssf / tanh(wall))) * top)",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043157642858,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042229166667,
+      "dev_avg_last": 0.4222916666666666,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 24872,
+      "hash": "8502a379c369741993bbb234",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "(clip01((bssf / wall)) * top)",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 12,
+      "depth": 3,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 25832,
+      "hash": "af53f2608757db3ef260d584",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            32
+          ],
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "(clip01((bssf / wall)) * top)",
+      "item_str": "((contact * item_perim) * (-item_perim))",
+      "nodes": 12,
+      "depth": 3,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 36831,
+      "hash": "ee2e7b9299a3e8d20ddf9185",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          32
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              31
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "(clip01((bssf / wall)) * top)",
+      "item_str": "(contact * (-(item_perim * item_perim)))",
+      "nodes": 12,
+      "depth": 3,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 25467,
+      "hash": "f02c941523f35a179b622d15",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "tanh",
+        [
+          "mul",
+          [
+            "f",
+            31
+          ],
+          [
+            "neg",
+            [
+              "mul",
+              [
+                "f",
+                32
+              ],
+              [
+                "f",
+                31
+              ]
+            ]
+          ]
+        ]
+      ],
+      "place_str": "(clip01((bssf / wall)) * top)",
+      "item_str": "tanh((item_perim * (-(contact * item_perim))))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 25688,
+      "hash": "cdca65bdab11170a60e9167c",
+      "db_nb": 1213,
+      "place": [
+        "sqrt",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "sqrt|(clip01((bssf / wall)) * top)|",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 26045,
+      "hash": "ee87e4ced1dfabe92136fbd3",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "(clip01(clip01((bssf / wall))) * top)",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 26543,
+      "hash": "e0d1b500e944cfd99360b6cf",
+      "db_nb": 1213,
+      "place": [
+        "tanh",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "tanh((clip01((bssf / wall)) * top))",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 27364,
+      "hash": "9a83374d75f9f67682b5d59f",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "abs",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            32
+          ],
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "(|clip01((bssf / wall))| * top)",
+      "item_str": "((contact * item_perim) * (-item_perim))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 27467,
+      "hash": "0aeba5da6ddd392848feacd5",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "abs",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "(|clip01((bssf / wall))| * top)",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 28622,
+      "hash": "4a59128693de31189e0537b2",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            32
+          ],
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "(clip01(clip01((bssf / wall))) * top)",
+      "item_str": "((contact * item_perim) * (-item_perim))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 28833,
+      "hash": "254a304a67b02202ba2be5fa",
+      "db_nb": 1213,
+      "place": [
+        "abs",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "|(clip01((bssf / wall)) * top)|",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 28879,
+      "hash": "638044a529906517459e7925",
+      "db_nb": 1213,
+      "place": [
+        "sq",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "((clip01((bssf / wall)) * top))^2",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 29019,
+      "hash": "76553fd9977e7ddbfda43f53",
+      "db_nb": 1213,
+      "place": [
+        "clamp01",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "clip01((clip01((bssf / wall)) * top))",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 30077,
+      "hash": "abf262544f1ac1f43a2fc054",
+      "db_nb": 1213,
+      "place": [
+        "sq",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            32
+          ],
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "((clip01((bssf / wall)) * top))^2",
+      "item_str": "((contact * item_perim) * (-item_perim))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 30127,
+      "hash": "e1e1b7788d69147fa25156a4",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "tanh",
+        [
+          "mul",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "(clip01((bssf / wall)) * top)",
+      "item_str": "tanh(((contact * item_perim) * (-item_perim)))",
+      "nodes": 13,
+      "depth": 3,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 30444,
+      "hash": "58434c548d9d302109b77785",
+      "db_nb": 1213,
+      "place": [
+        "abs",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            32
+          ],
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "|(clip01((bssf / wall)) * top)|",
+      "item_str": "((contact * item_perim) * (-item_perim))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 33597,
+      "hash": "7ae4fa3be9c4d5bd3e2670cd",
+      "db_nb": 1213,
+      "place": [
+        "clamp01",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            32
+          ],
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "clip01((clip01((bssf / wall)) * top))",
+      "item_str": "((contact * item_perim) * (-item_perim))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 35603,
+      "hash": "106ceee9959740d957a5d4a6",
+      "db_nb": 1213,
+      "place": [
+        "tanh",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            32
+          ],
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "tanh((clip01((bssf / wall)) * top))",
+      "item_str": "((contact * item_perim) * (-item_perim))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 36687,
+      "hash": "bf8dc9c2bae9afead2658f04",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "abs",
+            [
+              "mul",
+              [
+                "f",
+                32
+              ],
+              [
+                "f",
+                31
+              ]
+            ]
+          ]
+        ]
+      ],
+      "place_str": "(clip01((bssf / wall)) * top)",
+      "item_str": "(item_perim * (-|(contact * item_perim)|))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 38632,
+      "hash": "6da3cda4f234c07def67ce0d",
+      "db_nb": 1213,
+      "place": [
+        "sqrt",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            32
+          ],
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "sqrt|(clip01((bssf / wall)) * top)|",
+      "item_str": "((contact * item_perim) * (-item_perim))",
+      "nodes": 13,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 40168,
+      "hash": "d852e61882c5db3509e6ad92",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "clamp01",
+          [
+            "f",
+            15
+          ]
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            32
+          ],
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "(clip01((bssf / wall)) * clip01(top))",
+      "item_str": "((contact * item_perim) * (-item_perim))",
+      "nodes": 13,
+      "depth": 3,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 25352,
+      "hash": "8dbaee8afe8510b3ada9f474",
+      "db_nb": 1213,
+      "place": [
+        "add",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ],
+        [
+          "c",
+          1.3141
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "((clip01((bssf / wall)) * top) + 1.314)",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 26291,
+      "hash": "b0475bb408ff4145178acab7",
+      "db_nb": 1213,
+      "place": [
+        "sub",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ],
+        [
+          "c",
+          1.605
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "((clip01((bssf / wall)) * top) - 1.605)",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 26301,
+      "hash": "ae174683beaa3a3427889d5b",
+      "db_nb": 1213,
+      "place": [
+        "sub",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ],
+        [
+          "f",
+          28
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            32
+          ],
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "((clip01((bssf / wall)) * top) - slack)",
+      "item_str": "((contact * item_perim) * (-item_perim))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 27052,
+      "hash": "31f5cc9feb765820802de8df",
+      "db_nb": 1213,
+      "place": [
+        "sub",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ],
+        [
+          "c",
+          -0.6928
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "((clip01((bssf / wall)) * top) - -0.6928)",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 27478,
+      "hash": "498c66630df64676566a3102",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "abs",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "(|clip01((bssf / wall))| * top)",
+      "item_str": "(clip01((contact * item_perim)) * (-item_perim))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 27593,
+      "hash": "f5846b4f168a00a6c59d8ddf",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "add",
+        [
+          "mul",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ]
+        ],
+        [
+          "c",
+          0.6501
+        ]
+      ],
+      "place_str": "(clip01((bssf / wall)) * top)",
+      "item_str": "(((contact * item_perim) * (-item_perim)) + 0.6501)",
+      "nodes": 14,
+      "depth": 3,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 28058,
+      "hash": "016941675d094f7c0e302d49",
+      "db_nb": 1213,
+      "place": [
+        "sub",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ],
+        [
+          "c",
+          2.0
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            32
+          ],
+          [
+            "f",
+            31
+          ]
+        ],
+        [
+          "neg",
+          [
+            "f",
+            31
+          ]
+        ]
+      ],
+      "place_str": "((clip01((bssf / wall)) * top) - 2)",
+      "item_str": "((contact * item_perim) * (-item_perim))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 28249,
+      "hash": "f8450a299ba998573aff1a09",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ]
+        ],
+        [
+          "c",
+          0.1
+        ]
+      ],
+      "place_str": "(clip01((bssf / wall)) * top)",
+      "item_str": "(((contact * item_perim) * (-item_perim)) * 0.1)",
+      "nodes": 14,
+      "depth": 3,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 28355,
+      "hash": "ee866908f8901d923a0726a3",
+      "db_nb": 1213,
+      "place": [
+        "sub",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ],
+        [
+          "c",
+          0.2
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "((clip01((bssf / wall)) * top) - 0.2)",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 28517,
+      "hash": "2b0c446def3bc8af71c48bcf",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "sub",
+        [
+          "mul",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ]
+        ],
+        [
+          "c",
+          -0.6311
+        ]
+      ],
+      "place_str": "(clip01((bssf / wall)) * top)",
+      "item_str": "(((contact * item_perim) * (-item_perim)) - -0.6311)",
+      "nodes": 14,
+      "depth": 3,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 28521,
+      "hash": "44b5900e23bc49db93086130",
+      "db_nb": 1213,
+      "place": [
+        "add",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ],
+        [
+          "c",
+          -1.0
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "((clip01((bssf / wall)) * top) + -1)",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 28640,
+      "hash": "0eeded9f68cf3a04044d323e",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ],
+          [
+            "neg",
+            [
+              "f",
+              31
+            ]
+          ]
+        ],
+        [
+          "c",
+          1.2753
+        ]
+      ],
+      "place_str": "(clip01((bssf / wall)) * top)",
+      "item_str": "(((contact * item_perim) * (-item_perim)) * 1.275)",
+      "nodes": 14,
+      "depth": 3,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 29157,
+      "hash": "928ae3d4c97c0bc83c0a9b8a",
+      "db_nb": 1213,
+      "place": [
+        "sqrt",
+        [
+          "clamp01",
+          [
+            "mul",
+            [
+              "clamp01",
+              [
+                "div",
+                [
+                  "f",
+                  10
+                ],
+                [
+                  "f",
+                  21
+                ]
+              ]
+            ],
+            [
+              "f",
+              15
+            ]
+          ]
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "sqrt|clip01((clip01((bssf / wall)) * top))|",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 14,
+      "depth": 5,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 29191,
+      "hash": "04cd70563d1a0c634aba81ae",
+      "db_nb": 1213,
+      "place": [
+        "tanh",
+        [
+          "mul",
+          [
+            "clamp01",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ]
+          ],
+          [
+            "f",
+            15
+          ]
+        ]
+      ],
+      "item": [
+        "tanh",
+        [
+          "mul",
+          [
+            "f",
+            31
+          ],
+          [
+            "neg",
+            [
+              "mul",
+              [
+                "f",
+                32
+              ],
+              [
+                "f",
+                31
+              ]
+            ]
+          ]
+        ]
+      ],
+      "place_str": "tanh((clip01((bssf / wall)) * top))",
+      "item_str": "tanh((item_perim * (-(contact * item_perim))))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 29284,
+      "hash": "0bae5b6a611c881ddfc6fb56",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "div",
+            [
+              "f",
+              10
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "mul",
+          [
+            "f",
+            31
+          ],
+          [
+            "neg",
+            [
+              "mul",
+              [
+                "f",
+                32
+              ],
+              [
+                "f",
+                31
+              ]
+            ]
+          ]
+        ],
+        [
+          "c",
+          0.3
+        ]
+      ],
+      "place_str": "(clip01((bssf / wall)) * top)",
+      "item_str": "((item_perim * (-(contact * item_perim))) * 0.3)",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043160214286,
+      "train_ok": true,
+      "dev_nb": 927,
+      "dev_fit": 927.0042273571429,
+      "dev_avg_last": 0.4227357142857143,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 34742,
+      "hash": "f6b9ba6241394aa20c44fda0",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "clamp01",
+          [
+            "mul",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ],
+            [
+              "c",
+              1.4028
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "(clip01(((bssf / wall) * 1.403)) * top)",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043051,
+      "train_ok": true,
+      "dev_nb": 928,
+      "dev_fit": 928.0040896071429,
+      "dev_avg_last": 0.4089607142857142,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 53,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 29
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    },
+    {
+      "id": 24569,
+      "hash": "d2459b1c759a53663a9270ea",
+      "db_nb": 1213,
+      "place": [
+        "mul",
+        [
+          "sq",
+          [
+            "div",
+            [
+              "div",
+              [
+                "f",
+                10
+              ],
+              [
+                "f",
+                21
+              ]
+            ],
+            [
+              "f",
+              21
+            ]
+          ]
+        ],
+        [
+          "f",
+          15
+        ]
+      ],
+      "item": [
+        "mul",
+        [
+          "f",
+          31
+        ],
+        [
+          "neg",
+          [
+            "mul",
+            [
+              "f",
+              32
+            ],
+            [
+              "f",
+              31
+            ]
+          ]
+        ]
+      ],
+      "place_str": "((((bssf / wall) / wall))^2 * top)",
+      "item_str": "(item_perim * (-(contact * item_perim)))",
+      "nodes": 14,
+      "depth": 4,
+      "train_nb": 1213,
+      "train_fit": 1213.0043144785714,
+      "train_ok": true,
+      "dev_nb": 928,
+      "dev_fit": 928.0041030833333,
+      "dev_avg_last": 0.4103083333333335,
+      "dev_valid": 84,
+      "dev_n": 84,
+      "dev_families": {
+        "uniform": 131,
+        "large": 345,
+        "bars": 54,
+        "bimodal": 162,
+        "guillotine": 50,
+        "nearsquare": 158,
+        "smalls": 28
+      },
+      "train_families": {
+        "uniform": 176,
+        "large": 399,
+        "bars": 73,
+        "bimodal": 236,
+        "guillotine": 79,
+        "nearsquare": 216,
+        "smalls": 34
+      },
+      "dev_ok": true
+    }
+  ]
+}

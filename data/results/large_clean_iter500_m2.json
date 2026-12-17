@@ -1,0 +1,5047 @@
+{
+ "suite": "LargeScale-R-rot1",
+ "dataset": "canon_lns_large_rot1.json",
+ "dataset_sha256": "6549a8a9b5e3230e181d670e6cc6799faf97a0be6068346ff85c44e1eaf7773d",
+ "n_instances": 200,
+ "mode": "iter",
+ "time_limit_s": 0.0,
+ "iter_limit": 500,
+ "methods_requested": [
+  2
+ ],
+ "method_names": [
+  "LNS-Classical-BSSF|maxside"
+ ],
+ "workers": 4,
+ "note": "Equal-iteration deterministic control: 500 iterations/instance, no wall-clock stopping",
+ "lns_config_sha256": "5aed186dbd2f6cf3a6552f50143634325a4bdb16ac669bf10c0d304120b801aa",
+ "lns_engine_source_sha256": "d39cc4cea20bb820a5a3ffcbc9261693416fcb0f4f26458e2c36466044b9234e",
+ "lns_lib_sha256": "5dd5746ee504f039dfe2b72a39d05aa167ada7d9744087173cba7effeb76fb3f",
+ "base_seed": 20261217,
+ "seed_rule": "eval_seed = base_seed + instance_index (same for every repair method)",
+ "host": {
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "cpu_count": 8,
+  "python": "3.11.7"
+ },
+ "wall_sec": 40.81491470336914,
+ "ts": 1797513209.174643,
+ "summary": {
+  "LNS-Classical-BSSF|maxside": {
+   "bins": 12186,
+   "iters_total": 100000,
+   "zero_iter_instances": 0,
+   "lt10_iter_instances": 0,
+   "invalid": 0,
+   "cpu_engine_sec_total": 81.78483000000001,
+   "wall_engine_sec_total": 145.54074837100003,
+   "cpu_solve_sec_total": 81.85936500000003,
+   "wall_solve_sec_total": 145.6555340040286,
+   "max_sec_engine": 2.699952584,
+   "min_sec_engine": 0.067146792
+  }
+ },
+ "instances": [
+  {
+   "name": "100_10_0.txt",
+   "idx": 0,
+   "family": "large_i100_j10",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261217,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 106,
+     "min_fill": 0.8224805159903252,
+     "last_fill": 0.8707927976350444,
+     "iters": 500,
+     "sec_engine": 0.262861875,
+     "cpu_engine_sec": 0.156054,
+     "sec_solve": 0.26325104200077476,
+     "cpu_solve": 0.156374,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513169.089152
+  },
+  {
+   "name": "100_10_1.txt",
+   "idx": 1,
+   "family": "large_i100_j10",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261218,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 106,
+     "min_fill": 0.8358106019887127,
+     "last_fill": 0.8358106019887127,
+     "iters": 500,
+     "sec_engine": 0.306822666,
+     "cpu_engine_sec": 0.171366,
+     "sec_solve": 0.30712895800024853,
+     "cpu_solve": 0.17166900000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513169.147883
+  },
+  {
+   "name": "100_10_2.txt",
+   "idx": 2,
+   "family": "large_i100_j10",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261219,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 98,
+     "min_fill": 0.8430814969094329,
+     "last_fill": 0.8430814969094329,
+     "iters": 500,
+     "sec_engine": 0.4190115,
+     "cpu_engine_sec": 0.196013,
+     "sec_solve": 0.41933016699840664,
+     "cpu_solve": 0.19632800000000006,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513169.267905
+  },
+  {
+   "name": "100_10_3.txt",
+   "idx": 3,
+   "family": "large_i100_j10",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261220,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 98,
+     "min_fill": 0.8487489922063961,
+     "last_fill": 0.851720303681806,
+     "iters": 500,
+     "sec_engine": 0.315072,
+     "cpu_engine_sec": 0.178526,
+     "sec_solve": 0.3153716670021822,
+     "cpu_solve": 0.178821,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513169.1529
+  },
+  {
+   "name": "100_10_4.txt",
+   "idx": 4,
+   "family": "large_i100_j10",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261221,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 104,
+     "min_fill": 0.8455576457941414,
+     "last_fill": 0.893352593388874,
+     "iters": 500,
+     "sec_engine": 0.41853375,
+     "cpu_engine_sec": 0.16552,
+     "sec_solve": 0.4199237080028979,
+     "cpu_solve": 0.16590700000000003,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513169.5147588
+  },
+  {
+   "name": "100_10_5.txt",
+   "idx": 5,
+   "family": "large_i100_j10",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261222,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 102,
+     "min_fill": 0.8564801128728836,
+     "last_fill": 0.8859359043267939,
+     "iters": 500,
+     "sec_engine": 0.389567333,
+     "cpu_engine_sec": 0.172261,
+     "sec_solve": 0.39005987500058836,
+     "cpu_solve": 0.17261500000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513169.542092
+  },
+  {
+   "name": "100_10_6.txt",
+   "idx": 6,
+   "family": "large_i100_j10",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261223,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 95,
+     "min_fill": 0.8464824643912927,
+     "last_fill": 0.8749785004031174,
+     "iters": 500,
+     "sec_engine": 0.397054833,
+     "cpu_engine_sec": 0.176824,
+     "sec_solve": 0.3974028750017169,
+     "cpu_solve": 0.17716700000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513169.551906
+  },
+  {
+   "name": "100_10_7.txt",
+   "idx": 7,
+   "family": "large_i100_j10",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261224,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 102,
+     "min_fill": 0.8434506852996506,
+     "last_fill": 0.9273935098091911,
+     "iters": 500,
+     "sec_engine": 0.311024791,
+     "cpu_engine_sec": 0.165451,
+     "sec_solve": 0.3113630000007106,
+     "cpu_solve": 0.16578099999999996,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513169.584554
+  },
+  {
+   "name": "100_10_8.txt",
+   "idx": 8,
+   "family": "large_i100_j10",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261225,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 102,
+     "min_fill": 0.8349294544477291,
+     "last_fill": 0.918775530771298,
+     "iters": 500,
+     "sec_engine": 0.18981525,
+     "cpu_engine_sec": 0.136997,
+     "sec_solve": 0.19011804099864094,
+     "cpu_solve": 0.13729599999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513169.7072608
+  },
+  {
+   "name": "100_10_9.txt",
+   "idx": 9,
+   "family": "large_i100_j10",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261226,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 99,
+     "min_fill": 0.8455576457941414,
+     "last_fill": 0.859008331093792,
+     "iters": 500,
+     "sec_engine": 0.227984208,
+     "cpu_engine_sec": 0.15494,
+     "sec_solve": 0.2282449580015964,
+     "cpu_solve": 0.15519799999999995,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513169.772044
+  },
+  {
+   "name": "100_35_0.txt",
+   "idx": 10,
+   "family": "large_i100_j35",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261227,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 97,
+     "min_fill": 0.884891158290782,
+     "last_fill": 0.9173965331900027,
+     "iters": 500,
+     "sec_engine": 0.418669875,
+     "cpu_engine_sec": 0.285888,
+     "sec_solve": 0.4195990000007441,
+     "cpu_solve": 0.28624099999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513169.9781172
+  },
+  {
+   "name": "100_35_1.txt",
+   "idx": 11,
+   "family": "large_i100_j35",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261228,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 96,
+     "min_fill": 0.9066924213920989,
+     "last_fill": 0.9345763907551733,
+     "iters": 500,
+     "sec_engine": 0.441250083,
+     "cpu_engine_sec": 0.310681,
+     "sec_solve": 0.4417218749986205,
+     "cpu_solve": 0.31098900000000007,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513170.029464
+  },
+  {
+   "name": "100_35_2.txt",
+   "idx": 12,
+   "family": "large_i100_j35",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261229,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 92,
+     "min_fill": 0.9020085326525128,
+     "last_fill": 0.962008868583714,
+     "iters": 500,
+     "sec_engine": 0.683690666,
+     "cpu_engine_sec": 0.321473,
+     "sec_solve": 0.6839870410003641,
+     "cpu_solve": 0.321766,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513170.394441
+  },
+  {
+   "name": "100_35_3.txt",
+   "idx": 13,
+   "family": "large_i100_j35",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261230,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 98,
+     "min_fill": 0.8916857027680731,
+     "last_fill": 0.91723696586939,
+     "iters": 500,
+     "sec_engine": 0.614716125,
+     "cpu_engine_sec": 0.295127,
+     "sec_solve": 0.6150424590014154,
+     "cpu_solve": 0.2954499999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513170.3894029
+  },
+  {
+   "name": "100_35_4.txt",
+   "idx": 14,
+   "family": "large_i100_j35",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261231,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 99,
+     "min_fill": 0.8987647809728567,
+     "last_fill": 0.9493120128997581,
+     "iters": 500,
+     "sec_engine": 0.643877875,
+     "cpu_engine_sec": 0.291413,
+     "sec_solve": 0.6442182499995397,
+     "cpu_solve": 0.29174900000000004,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513170.624265
+  },
+  {
+   "name": "100_35_5.txt",
+   "idx": 15,
+   "family": "large_i100_j35",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261232,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 99,
+     "min_fill": 0.9055865358774523,
+     "last_fill": 0.9268069739317388,
+     "iters": 500,
+     "sec_engine": 0.689959833,
+     "cpu_engine_sec": 0.314267,
+     "sec_solve": 0.6903040420002071,
+     "cpu_solve": 0.314608,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513170.7218182
+  },
+  {
+   "name": "100_35_6.txt",
+   "idx": 16,
+   "family": "large_i100_j35",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261233,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 89,
+     "min_fill": 0.9200947325987637,
+     "last_fill": 0.9309103735554959,
+     "iters": 500,
+     "sec_engine": 0.544212375,
+     "cpu_engine_sec": 0.306961,
+     "sec_solve": 0.5445407919978607,
+     "cpu_solve": 0.30728500000000003,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513170.9363022
+  },
+  {
+   "name": "100_35_7.txt",
+   "idx": 17,
+   "family": "large_i100_j35",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261234,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 99,
+     "min_fill": 0.9044332840634238,
+     "last_fill": 0.9044332840634238,
+     "iters": 500,
+     "sec_engine": 0.467010666,
+     "cpu_engine_sec": 0.286551,
+     "sec_solve": 0.4673101249973115,
+     "cpu_solve": 0.2868489999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513170.8742132
+  },
+  {
+   "name": "100_35_8.txt",
+   "idx": 18,
+   "family": "large_i100_j35",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261235,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 97,
+     "min_fill": 0.9115758532652513,
+     "last_fill": 0.9265634238108036,
+     "iters": 500,
+     "sec_engine": 0.51208,
+     "cpu_engine_sec": 0.302302,
+     "sec_solve": 0.5124430830001074,
+     "cpu_solve": 0.30266100000000007,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513171.1389241
+  },
+  {
+   "name": "100_35_9.txt",
+   "idx": 19,
+   "family": "large_i100_j35",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261236,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 96,
+     "min_fill": 0.8944191749529696,
+     "last_fill": 0.9316030636925557,
+     "iters": 500,
+     "sec_engine": 0.496644041,
+     "cpu_engine_sec": 0.311144,
+     "sec_solve": 0.49702212500051246,
+     "cpu_solve": 0.31152,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513171.221048
+  },
+  {
+   "name": "100_60_0.txt",
+   "idx": 20,
+   "family": "large_i100_j60",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261237,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 102,
+     "min_fill": 0.9367068664337543,
+     "last_fill": 0.9433791319537759,
+     "iters": 500,
+     "sec_engine": 1.202604,
+     "cpu_engine_sec": 0.649878,
+     "sec_solve": 1.2031463340026676,
+     "cpu_solve": 0.6503270000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513172.103644
+  },
+  {
+   "name": "100_60_1.txt",
+   "idx": 21,
+   "family": "large_i100_j60",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261238,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 108,
+     "min_fill": 0.9185598629400699,
+     "last_fill": 0.9216615157215802,
+     "iters": 500,
+     "sec_engine": 1.154376291,
+     "cpu_engine_sec": 0.597242,
+     "sec_solve": 1.1547163750001346,
+     "cpu_solve": 0.5975779999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513172.1235259
+  },
+  {
+   "name": "100_60_2.txt",
+   "idx": 22,
+   "family": "large_i100_j60",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261239,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 104,
+     "min_fill": 0.9296738108035474,
+     "last_fill": 0.9296738108035474,
+     "iters": 500,
+     "sec_engine": 1.239254375,
+     "cpu_engine_sec": 0.590339,
+     "sec_solve": 1.239739415999793,
+     "cpu_solve": 0.5908170000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513172.407244
+  },
+  {
+   "name": "100_60_3.txt",
+   "idx": 23,
+   "family": "large_i100_j60",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261240,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 108,
+     "min_fill": 0.9299855549583446,
+     "last_fill": 0.9416914135984951,
+     "iters": 500,
+     "sec_engine": 1.371039458,
+     "cpu_engine_sec": 0.606543,
+     "sec_solve": 1.3718174579989864,
+     "cpu_solve": 0.6070760000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513172.599648
+  },
+  {
+   "name": "100_60_4.txt",
+   "idx": 24,
+   "family": "large_i100_j60",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261241,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 105,
+     "min_fill": 0.9291689062080086,
+     "last_fill": 0.9417253426498253,
+     "iters": 500,
+     "sec_engine": 1.381824042,
+     "cpu_engine_sec": 0.636019,
+     "sec_solve": 1.3841727090002678,
+     "cpu_solve": 0.6368710000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513173.492291
+  },
+  {
+   "name": "100_60_5.txt",
+   "idx": 25,
+   "family": "large_i100_j60",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261242,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 98,
+     "min_fill": 0.920247917226552,
+     "last_fill": 0.9256060198871271,
+     "iters": 500,
+     "sec_engine": 1.326655375,
+     "cpu_engine_sec": 0.607451,
+     "sec_solve": 1.3276215419973596,
+     "cpu_solve": 0.6082769999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513173.454588
+  },
+  {
+   "name": "100_60_6.txt",
+   "idx": 26,
+   "family": "large_i100_j60",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261243,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 101,
+     "min_fill": 0.9221717952163397,
+     "last_fill": 0.9690412523515184,
+     "iters": 500,
+     "sec_engine": 1.321527375,
+     "cpu_engine_sec": 0.646136,
+     "sec_solve": 1.322215916999994,
+     "cpu_solve": 0.6468189999999998,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513173.732658
+  },
+  {
+   "name": "100_60_7.txt",
+   "idx": 27,
+   "family": "large_i100_j60",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261244,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 101,
+     "min_fill": 0.9352620263370062,
+     "last_fill": 0.9417337409298575,
+     "iters": 500,
+     "sec_engine": 1.258176583,
+     "cpu_engine_sec": 0.652394,
+     "sec_solve": 1.2588863750024757,
+     "cpu_solve": 0.6530980000000004,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513173.862657
+  },
+  {
+   "name": "100_60_8.txt",
+   "idx": 28,
+   "family": "large_i100_j60",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261245,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 102,
+     "min_fill": 0.900909365761892,
+     "last_fill": 0.9247493953238377,
+     "iters": 500,
+     "sec_engine": 1.099818875,
+     "cpu_engine_sec": 0.621073,
+     "sec_solve": 1.1069774169991433,
+     "cpu_solve": 0.6223480000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513174.5668921
+  },
+  {
+   "name": "100_60_9.txt",
+   "idx": 29,
+   "family": "large_i100_j60",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261246,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 100,
+     "min_fill": 0.9349613679118517,
+     "last_fill": 0.941804958344531,
+     "iters": 500,
+     "sec_engine": 1.237590583,
+     "cpu_engine_sec": 0.66297,
+     "sec_solve": 1.2386150829988765,
+     "cpu_solve": 0.663986,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513174.736293
+  },
+  {
+   "name": "100_85_0.txt",
+   "idx": 30,
+   "family": "large_i100_j85",
+   "n": 2500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261247,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 103,
+     "min_fill": 0.9214354340231121,
+     "last_fill": 0.9298783929051331,
+     "iters": 500,
+     "sec_engine": 2.458159333,
+     "cpu_engine_sec": 1.365448,
+     "sec_solve": 2.4591016659978777,
+     "cpu_solve": 1.3663859999999994,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513176.327002
+  },
+  {
+   "name": "100_85_1.txt",
+   "idx": 31,
+   "family": "large_i100_j85",
+   "n": 2500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261248,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 103,
+     "min_fill": 0.9227059258263908,
+     "last_fill": 0.9494376511690406,
+     "iters": 500,
+     "sec_engine": 2.668520583,
+     "cpu_engine_sec": 1.39971,
+     "sec_solve": 2.6699433750000026,
+     "cpu_solve": 1.400792,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513176.543381
+  },
+  {
+   "name": "100_85_2.txt",
+   "idx": 32,
+   "family": "large_i100_j85",
+   "n": 2500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261249,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 106,
+     "min_fill": 0.9376850980919108,
+     "last_fill": 0.9459550524052674,
+     "iters": 500,
+     "sec_engine": 2.699952584,
+     "cpu_engine_sec": 1.492071,
+     "sec_solve": 2.7004752089997055,
+     "cpu_solve": 1.4925899999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513177.8077178
+  },
+  {
+   "name": "100_85_3.txt",
+   "idx": 33,
+   "family": "large_i100_j85",
+   "n": 2500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261250,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 103,
+     "min_fill": 0.9381214727223864,
+     "last_fill": 0.9494352996506316,
+     "iters": 500,
+     "sec_engine": 2.460821291,
+     "cpu_engine_sec": 1.369235,
+     "sec_solve": 2.461506832998566,
+     "cpu_solve": 1.369916,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513177.642292
+  },
+  {
+   "name": "100_85_4.txt",
+   "idx": 34,
+   "family": "large_i100_j85",
+   "n": 2500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261251,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 110,
+     "min_fill": 0.938566917495297,
+     "last_fill": 0.938566917495297,
+     "iters": 500,
+     "sec_engine": 2.158470167,
+     "cpu_engine_sec": 1.301996,
+     "sec_solve": 2.1592506250017323,
+     "cpu_solve": 1.3026469999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513178.988627
+  },
+  {
+   "name": "100_85_5.txt",
+   "idx": 35,
+   "family": "large_i100_j85",
+   "n": 2500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261252,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 103,
+     "min_fill": 0.92936979306638,
+     "last_fill": 0.9416356490190809,
+     "iters": 500,
+     "sec_engine": 2.47021975,
+     "cpu_engine_sec": 1.549285,
+     "sec_solve": 2.4707507499988424,
+     "cpu_solve": 1.54981,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513179.4919941
+  },
+  {
+   "name": "100_85_6.txt",
+   "idx": 36,
+   "family": "large_i100_j85",
+   "n": 2500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261253,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 104,
+     "min_fill": 0.9255566380005374,
+     "last_fill": 0.9423743617307175,
+     "iters": 500,
+     "sec_engine": 2.373257041,
+     "cpu_engine_sec": 1.503505,
+     "sec_solve": 2.374264874997607,
+     "cpu_solve": 1.5045019999999998,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.026623
+  },
+  {
+   "name": "100_85_7.txt",
+   "idx": 37,
+   "family": "large_i100_j85",
+   "n": 2500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261254,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 104,
+     "min_fill": 0.936905737704918,
+     "last_fill": 0.9597755979575383,
+     "iters": 500,
+     "sec_engine": 1.96281725,
+     "cpu_engine_sec": 1.244946,
+     "sec_solve": 1.963644249997742,
+     "cpu_solve": 1.2457440000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513179.783197
+  },
+  {
+   "name": "100_85_8.txt",
+   "idx": 38,
+   "family": "large_i100_j85",
+   "n": 2500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261255,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 105,
+     "min_fill": 0.9308630072561139,
+     "last_fill": 0.9440174012362268,
+     "iters": 500,
+     "sec_engine": 2.322622666,
+     "cpu_engine_sec": 1.494516,
+     "sec_solve": 2.32329595900228,
+     "cpu_solve": 1.49518,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.318923
+  },
+  {
+   "name": "100_85_9.txt",
+   "idx": 39,
+   "family": "large_i100_j85",
+   "n": 2500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261256,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 100,
+     "min_fill": 0.9384936844934157,
+     "last_fill": 0.9384936844934157,
+     "iters": 500,
+     "sec_engine": 2.252159542,
+     "cpu_engine_sec": 1.422779,
+     "sec_solve": 2.2527899999986403,
+     "cpu_solve": 1.423387,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.760256
+  },
+  {
+   "name": "20_10_0.txt",
+   "idx": 40,
+   "family": "large_i20_j10",
+   "n": 160,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261257,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 23,
+     "min_fill": 0.8179252889008332,
+     "last_fill": 0.8433562886320881,
+     "iters": 500,
+     "sec_engine": 0.072387584,
+     "cpu_engine_sec": 0.050202,
+     "sec_solve": 0.07276541600003839,
+     "cpu_solve": 0.050577000000000094,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513179.864508
+  },
+  {
+   "name": "20_10_1.txt",
+   "idx": 41,
+   "family": "large_i20_j10",
+   "n": 160,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261258,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 21,
+     "min_fill": 0.8387422735823703,
+     "last_fill": 0.8534799113141629,
+     "iters": 500,
+     "sec_engine": 0.077979792,
+     "cpu_engine_sec": 0.059178,
+     "sec_solve": 0.07816400000228896,
+     "cpu_solve": 0.05935699999999988,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513179.943234
+  },
+  {
+   "name": "20_10_2.txt",
+   "idx": 42,
+   "family": "large_i20_j10",
+   "n": 160,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261259,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 18,
+     "min_fill": 0.849917696855684,
+     "last_fill": 0.8536542596076323,
+     "iters": 500,
+     "sec_engine": 0.106517417,
+     "cpu_engine_sec": 0.063924,
+     "sec_solve": 0.10666641599891591,
+     "cpu_solve": 0.06407100000000021,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.050565
+  },
+  {
+   "name": "20_10_3.txt",
+   "idx": 43,
+   "family": "large_i20_j10",
+   "n": 160,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261260,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 19,
+     "min_fill": 0.8883069067454985,
+     "last_fill": 0.8884735286213383,
+     "iters": 500,
+     "sec_engine": 0.067987083,
+     "cpu_engine_sec": 0.058349,
+     "sec_solve": 0.06841250000070431,
+     "cpu_solve": 0.058722000000000385,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.0967271
+  },
+  {
+   "name": "20_10_4.txt",
+   "idx": 44,
+   "family": "large_i20_j10",
+   "n": 160,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261261,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 23,
+     "min_fill": 0.8171916151572158,
+     "last_fill": 0.8400786079011019,
+     "iters": 500,
+     "sec_engine": 0.067146792,
+     "cpu_engine_sec": 0.049062,
+     "sec_solve": 0.06733379200159106,
+     "cpu_solve": 0.04924799999999996,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.11844
+  },
+  {
+   "name": "20_10_5.txt",
+   "idx": 45,
+   "family": "large_i20_j10",
+   "n": 160,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261262,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 20,
+     "min_fill": 0.8836189868314969,
+     "last_fill": 0.8896432410642301,
+     "iters": 500,
+     "sec_engine": 0.094073541,
+     "cpu_engine_sec": 0.059785,
+     "sec_solve": 0.0943316250013595,
+     "cpu_solve": 0.0600360000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.19167
+  },
+  {
+   "name": "20_10_6.txt",
+   "idx": 46,
+   "family": "large_i20_j10",
+   "n": 160,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261263,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 21,
+     "min_fill": 0.8571143509809191,
+     "last_fill": 0.8954350309056706,
+     "iters": 500,
+     "sec_engine": 0.085172208,
+     "cpu_engine_sec": 0.055578,
+     "sec_solve": 0.08531966599912266,
+     "cpu_solve": 0.05572300000000041,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.204245
+  },
+  {
+   "name": "20_10_7.txt",
+   "idx": 47,
+   "family": "large_i20_j10",
+   "n": 160,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261264,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 21,
+     "min_fill": 0.8236314162859446,
+     "last_fill": 0.8604296560064498,
+     "iters": 500,
+     "sec_engine": 0.118663792,
+     "cpu_engine_sec": 0.056577,
+     "sec_solve": 0.11883012500038603,
+     "cpu_solve": 0.05674100000000015,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.310962
+  },
+  {
+   "name": "20_10_8.txt",
+   "idx": 48,
+   "family": "large_i20_j10",
+   "n": 160,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261265,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 22,
+     "min_fill": 0.8344453775866703,
+     "last_fill": 0.8545102123085192,
+     "iters": 500,
+     "sec_engine": 0.111945833,
+     "cpu_engine_sec": 0.051965,
+     "sec_solve": 0.11217237500022748,
+     "cpu_solve": 0.0521370000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.31689
+  },
+  {
+   "name": "20_10_9.txt",
+   "idx": 49,
+   "family": "large_i20_j10",
+   "n": 160,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261266,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 19,
+     "min_fill": 0.8542085460897608,
+     "last_fill": 0.8791447191615157,
+     "iters": 500,
+     "sec_engine": 0.107936459,
+     "cpu_engine_sec": 0.065972,
+     "sec_solve": 0.10812666700076079,
+     "cpu_solve": 0.06615899999999986,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.419678
+  },
+  {
+   "name": "20_35_0.txt",
+   "idx": 50,
+   "family": "large_i20_j35",
+   "n": 200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261267,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 23,
+     "min_fill": 0.8706268476216071,
+     "last_fill": 0.9028769148078474,
+     "iters": 500,
+     "sec_engine": 0.124574416,
+     "cpu_engine_sec": 0.070271,
+     "sec_solve": 0.12478175000069314,
+     "cpu_solve": 0.07047500000000007,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.545064
+  },
+  {
+   "name": "20_35_1.txt",
+   "idx": 51,
+   "family": "large_i20_j35",
+   "n": 200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261268,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 22,
+     "min_fill": 0.8663517871539909,
+     "last_fill": 0.8714891830153184,
+     "iters": 500,
+     "sec_engine": 0.123277584,
+     "cpu_engine_sec": 0.08379,
+     "sec_solve": 0.12347016700005042,
+     "cpu_solve": 0.0839789999999998,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.669184
+  },
+  {
+   "name": "20_35_2.txt",
+   "idx": 52,
+   "family": "large_i20_j35",
+   "n": 200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261269,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 20,
+     "min_fill": 0.8402237301800591,
+     "last_fill": 0.8402237301800591,
+     "iters": 500,
+     "sec_engine": 0.127788166,
+     "cpu_engine_sec": 0.089624,
+     "sec_solve": 0.12800608399993507,
+     "cpu_solve": 0.08983799999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.817315
+  },
+  {
+   "name": "20_35_3.txt",
+   "idx": 53,
+   "family": "large_i20_j35",
+   "n": 200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261270,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 19,
+     "min_fill": 0.9176971916151572,
+     "last_fill": 0.9331345740392367,
+     "iters": 500,
+     "sec_engine": 0.17763725,
+     "cpu_engine_sec": 0.090977,
+     "sec_solve": 0.17779487499865354,
+     "cpu_solve": 0.09113300000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513180.99588
+  },
+  {
+   "name": "20_35_4.txt",
+   "idx": 54,
+   "family": "large_i20_j35",
+   "n": 200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261271,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 22,
+     "min_fill": 0.9155210292932008,
+     "last_fill": 0.920524724536415,
+     "iters": 500,
+     "sec_engine": 0.147900875,
+     "cpu_engine_sec": 0.087174,
+     "sec_solve": 0.14811837500019465,
+     "cpu_solve": 0.08737499999999998,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.144618
+  },
+  {
+   "name": "20_35_5.txt",
+   "idx": 55,
+   "family": "large_i20_j35",
+   "n": 200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261272,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 19,
+     "min_fill": 0.9233277344799785,
+     "last_fill": 0.9351017871539908,
+     "iters": 500,
+     "sec_engine": 0.139612708,
+     "cpu_engine_sec": 0.095727,
+     "sec_solve": 0.13983795899912366,
+     "cpu_solve": 0.09594599999999998,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.199764
+  },
+  {
+   "name": "20_35_6.txt",
+   "idx": 56,
+   "family": "large_i20_j35",
+   "n": 200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261273,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 21,
+     "min_fill": 0.817714324106423,
+     "last_fill": 0.9351693093254502,
+     "iters": 500,
+     "sec_engine": 0.111024083,
+     "cpu_engine_sec": 0.084228,
+     "sec_solve": 0.11178991700217011,
+     "cpu_solve": 0.08442699999999992,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.2572951
+  },
+  {
+   "name": "20_35_7.txt",
+   "idx": 57,
+   "family": "large_i20_j35",
+   "n": 200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261274,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 21,
+     "min_fill": 0.8222487234614351,
+     "last_fill": 0.9120280166621876,
+     "iters": 500,
+     "sec_engine": 0.12049525,
+     "cpu_engine_sec": 0.083067,
+     "sec_solve": 0.1207157080025354,
+     "cpu_solve": 0.083254,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.321196
+  },
+  {
+   "name": "20_35_8.txt",
+   "idx": 58,
+   "family": "large_i20_j35",
+   "n": 200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261275,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 23,
+     "min_fill": 0.8429017737167428,
+     "last_fill": 0.8785057780166622,
+     "iters": 500,
+     "sec_engine": 0.115143541,
+     "cpu_engine_sec": 0.079549,
+     "sec_solve": 0.11532054099734523,
+     "cpu_solve": 0.07972299999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.373377
+  },
+  {
+   "name": "20_35_9.txt",
+   "idx": 59,
+   "family": "large_i20_j35",
+   "n": 200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261276,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 20,
+     "min_fill": 0.8244104407417361,
+     "last_fill": 0.9066813356624563,
+     "iters": 500,
+     "sec_engine": 0.126548125,
+     "cpu_engine_sec": 0.090331,
+     "sec_solve": 0.12677408400122658,
+     "cpu_solve": 0.09055299999999988,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.44784
+  },
+  {
+   "name": "20_60_0.txt",
+   "idx": 60,
+   "family": "large_i20_j60",
+   "n": 300,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261277,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 20,
+     "min_fill": 0.9392498656275194,
+     "last_fill": 0.9597063961300726,
+     "iters": 500,
+     "sec_engine": 0.323439625,
+     "cpu_engine_sec": 0.182068,
+     "sec_solve": 0.32364270800098893,
+     "cpu_solve": 0.18225199999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.645668
+  },
+  {
+   "name": "20_60_1.txt",
+   "idx": 61,
+   "family": "large_i20_j60",
+   "n": 300,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261278,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 21,
+     "min_fill": 0.9241581564095673,
+     "last_fill": 0.9241581564095673,
+     "iters": 500,
+     "sec_engine": 0.352331292,
+     "cpu_engine_sec": 0.190771,
+     "sec_solve": 0.3528494169986516,
+     "cpu_solve": 0.19103899999999996,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.727306
+  },
+  {
+   "name": "20_60_2.txt",
+   "idx": 62,
+   "family": "large_i20_j60",
+   "n": 300,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261279,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 19,
+     "min_fill": 0.8836542596076323,
+     "last_fill": 0.8836542596076323,
+     "iters": 500,
+     "sec_engine": 0.360580291,
+     "cpu_engine_sec": 0.194576,
+     "sec_solve": 0.36076845900242915,
+     "cpu_solve": 0.19476000000000004,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.809539
+  },
+  {
+   "name": "20_60_3.txt",
+   "idx": 63,
+   "family": "large_i20_j60",
+   "n": 300,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261280,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 21,
+     "min_fill": 0.8572735823703306,
+     "last_fill": 0.9554844127922602,
+     "iters": 500,
+     "sec_engine": 0.266679834,
+     "cpu_engine_sec": 0.171083,
+     "sec_solve": 0.26690195799892535,
+     "cpu_solve": 0.17128199999999993,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.9188612
+  },
+  {
+   "name": "20_60_4.txt",
+   "idx": 64,
+   "family": "large_i20_j60",
+   "n": 300,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261281,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 20,
+     "min_fill": 0.914111461972588,
+     "last_fill": 0.9258871943026068,
+     "iters": 500,
+     "sec_engine": 0.285071708,
+     "cpu_engine_sec": 0.196197,
+     "sec_solve": 0.28525312499914435,
+     "cpu_solve": 0.19637400000000005,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513182.013323
+  },
+  {
+   "name": "20_60_5.txt",
+   "idx": 65,
+   "family": "large_i20_j60",
+   "n": 300,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261282,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 22,
+     "min_fill": 0.815206261757592,
+     "last_fill": 0.815206261757592,
+     "iters": 500,
+     "sec_engine": 0.2136965,
+     "cpu_engine_sec": 0.15578,
+     "sec_solve": 0.21386891699876287,
+     "cpu_solve": 0.15594900000000012,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513181.975049
+  },
+  {
+   "name": "20_60_6.txt",
+   "idx": 66,
+   "family": "large_i20_j60",
+   "n": 300,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261283,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 19,
+     "min_fill": 0.8546600376242945,
+     "last_fill": 0.8999899220639613,
+     "iters": 500,
+     "sec_engine": 0.298326208,
+     "cpu_engine_sec": 0.195403,
+     "sec_solve": 0.298512875000597,
+     "cpu_solve": 0.19558700000000018,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513182.108871
+  },
+  {
+   "name": "20_60_7.txt",
+   "idx": 67,
+   "family": "large_i20_j60",
+   "n": 300,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261284,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 20,
+     "min_fill": 0.9194638538027412,
+     "last_fill": 0.9387248051599032,
+     "iters": 500,
+     "sec_engine": 0.293852625,
+     "cpu_engine_sec": 0.20116,
+     "sec_solve": 0.29406729199763504,
+     "cpu_solve": 0.20137099999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513182.2137332
+  },
+  {
+   "name": "20_60_8.txt",
+   "idx": 68,
+   "family": "large_i20_j60",
+   "n": 300,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261285,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 20,
+     "min_fill": 0.9086112604138672,
+     "last_fill": 0.9324099704380543,
+     "iters": 500,
+     "sec_engine": 0.286350334,
+     "cpu_engine_sec": 0.173302,
+     "sec_solve": 0.28668529199785553,
+     "cpu_solve": 0.17350399999999988,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513182.262636
+  },
+  {
+   "name": "20_60_9.txt",
+   "idx": 69,
+   "family": "large_i20_j60",
+   "n": 300,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261286,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 20,
+     "min_fill": 0.937241668906208,
+     "last_fill": 0.9599610319806504,
+     "iters": 500,
+     "sec_engine": 0.295940792,
+     "cpu_engine_sec": 0.1891,
+     "sec_solve": 0.2961221250006929,
+     "cpu_solve": 0.1892790000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513182.310557
+  },
+  {
+   "name": "20_85_0.txt",
+   "idx": 70,
+   "family": "large_i20_j85",
+   "n": 500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261287,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 24,
+     "min_fill": 0.8528043536683687,
+     "last_fill": 0.8672964256920183,
+     "iters": 500,
+     "sec_engine": 0.595688458,
+     "cpu_engine_sec": 0.396846,
+     "sec_solve": 0.5995203749989741,
+     "cpu_solve": 0.39704499999999987,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513182.712713
+  },
+  {
+   "name": "20_85_1.txt",
+   "idx": 71,
+   "family": "large_i20_j85",
+   "n": 500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261288,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 21,
+     "min_fill": 0.9161663531308788,
+     "last_fill": 0.9251152244020424,
+     "iters": 500,
+     "sec_engine": 0.630506875,
+     "cpu_engine_sec": 0.419419,
+     "sec_solve": 0.6307064999964496,
+     "cpu_solve": 0.41961800000000005,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513182.846226
+  },
+  {
+   "name": "20_85_2.txt",
+   "idx": 72,
+   "family": "large_i20_j85",
+   "n": 500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261289,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 20,
+     "min_fill": 0.8999059392636388,
+     "last_fill": 0.9054736629938188,
+     "iters": 500,
+     "sec_engine": 0.662007083,
+     "cpu_engine_sec": 0.434529,
+     "sec_solve": 0.6623754579995875,
+     "cpu_solve": 0.43481700000000023,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513182.926477
+  },
+  {
+   "name": "20_85_3.txt",
+   "idx": 73,
+   "family": "large_i20_j85",
+   "n": 500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261290,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 20,
+     "min_fill": 0.9216655468959957,
+     "last_fill": 0.9677012227895727,
+     "iters": 500,
+     "sec_engine": 0.654930375,
+     "cpu_engine_sec": 0.449419,
+     "sec_solve": 0.6551787089993013,
+     "cpu_solve": 0.44966399999999995,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513183.328085
+  },
+  {
+   "name": "20_85_4.txt",
+   "idx": 74,
+   "family": "large_i20_j85",
+   "n": 500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261291,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 21,
+     "min_fill": 0.8378940472991131,
+     "last_fill": 0.8559792394517602,
+     "iters": 500,
+     "sec_engine": 0.627557625,
+     "cpu_engine_sec": 0.413659,
+     "sec_solve": 0.6277495840004121,
+     "cpu_solve": 0.4138500000000005,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513183.341791
+  },
+  {
+   "name": "20_85_5.txt",
+   "idx": 75,
+   "family": "large_i20_j85",
+   "n": 500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261292,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 22,
+     "min_fill": 0.8932534936844934,
+     "last_fill": 0.9084305294275732,
+     "iters": 500,
+     "sec_engine": 0.603847959,
+     "cpu_engine_sec": 0.408203,
+     "sec_solve": 0.6042723329992441,
+     "cpu_solve": 0.408409,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513183.4578319
+  },
+  {
+   "name": "20_85_6.txt",
+   "idx": 76,
+   "family": "large_i20_j85",
+   "n": 500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261293,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 20,
+     "min_fill": 0.9035353399623757,
+     "last_fill": 0.9189811206664875,
+     "iters": 500,
+     "sec_engine": 0.870957667,
+     "cpu_engine_sec": 0.463057,
+     "sec_solve": 0.8712740420014597,
+     "cpu_solve": 0.46325899999999987,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513183.8012118
+  },
+  {
+   "name": "20_85_7.txt",
+   "idx": 77,
+   "family": "large_i20_j85",
+   "n": 500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261294,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 22,
+     "min_fill": 0.9402193630744423,
+     "last_fill": 0.940622144584789,
+     "iters": 500,
+     "sec_engine": 0.795636541,
+     "cpu_engine_sec": 0.396781,
+     "sec_solve": 0.7958338749995164,
+     "cpu_solve": 0.3969760000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513184.125403
+  },
+  {
+   "name": "20_85_8.txt",
+   "idx": 78,
+   "family": "large_i20_j85",
+   "n": 500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261295,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 21,
+     "min_fill": 0.9357739854877721,
+     "last_fill": 0.9407649153453372,
+     "iters": 500,
+     "sec_engine": 0.869057292,
+     "cpu_engine_sec": 0.429745,
+     "sec_solve": 0.8692746669985354,
+     "cpu_solve": 0.4299590000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513184.212647
+  },
+  {
+   "name": "20_85_9.txt",
+   "idx": 79,
+   "family": "large_i20_j85",
+   "n": 500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261296,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 20,
+     "min_fill": 0.9163363343187315,
+     "last_fill": 0.922678379467885,
+     "iters": 500,
+     "sec_engine": 0.851734458,
+     "cpu_engine_sec": 0.430557,
+     "sec_solve": 0.8519554170015908,
+     "cpu_solve": 0.43077399999999977,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513184.313555
+  },
+  {
+   "name": "40_10_0.txt",
+   "idx": 80,
+   "family": "large_i40_j10",
+   "n": 320,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261297,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 44,
+     "min_fill": 0.8680892233270626,
+     "last_fill": 0.8838789975812954,
+     "iters": 500,
+     "sec_engine": 0.128331833,
+     "cpu_engine_sec": 0.078213,
+     "sec_solve": 0.1285242499980086,
+     "cpu_solve": 0.07840100000000039,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513183.93118
+  },
+  {
+   "name": "40_10_1.txt",
+   "idx": 81,
+   "family": "large_i40_j10",
+   "n": 320,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261298,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 43,
+     "min_fill": 0.8502123085192153,
+     "last_fill": 0.8513571620532115,
+     "iters": 500,
+     "sec_engine": 0.122898792,
+     "cpu_engine_sec": 0.080396,
+     "sec_solve": 0.12309358299899031,
+     "cpu_solve": 0.0805889999999998,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513184.054975
+  },
+  {
+   "name": "40_10_2.txt",
+   "idx": 82,
+   "family": "large_i40_j10",
+   "n": 320,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261299,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 37,
+     "min_fill": 0.9055079279763505,
+     "last_fill": 0.921500268744961,
+     "iters": 500,
+     "sec_engine": 0.181982125,
+     "cpu_engine_sec": 0.095512,
+     "sec_solve": 0.18217604199890047,
+     "cpu_solve": 0.09570200000000018,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513184.308394
+  },
+  {
+   "name": "40_10_3.txt",
+   "idx": 83,
+   "family": "large_i40_j10",
+   "n": 320,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261300,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 40,
+     "min_fill": 0.8713202096210696,
+     "last_fill": 0.8713202096210696,
+     "iters": 500,
+     "sec_engine": 0.159959292,
+     "cpu_engine_sec": 0.087604,
+     "sec_solve": 0.16015312499803258,
+     "cpu_solve": 0.08779399999999993,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513184.472949
+  },
+  {
+   "name": "40_10_4.txt",
+   "idx": 84,
+   "family": "large_i40_j10",
+   "n": 320,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261301,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 43,
+     "min_fill": 0.8101293335124966,
+     "last_fill": 0.8165449475947326,
+     "iters": 500,
+     "sec_engine": 0.226112041,
+     "cpu_engine_sec": 0.07452,
+     "sec_solve": 0.22633683300227858,
+     "cpu_solve": 0.07474199999999998,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513184.675361
+  },
+  {
+   "name": "40_10_5.txt",
+   "idx": 85,
+   "family": "large_i40_j10",
+   "n": 320,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261302,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 40,
+     "min_fill": 0.8509446385380274,
+     "last_fill": 0.902905468959957,
+     "iters": 500,
+     "sec_engine": 0.229763291,
+     "cpu_engine_sec": 0.088815,
+     "sec_solve": 0.230110667002009,
+     "cpu_solve": 0.08904599999999996,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513184.707863
+  },
+  {
+   "name": "40_10_6.txt",
+   "idx": 86,
+   "family": "large_i40_j10",
+   "n": 320,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261303,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 40,
+     "min_fill": 0.8504306638000537,
+     "last_fill": 0.8880939263638806,
+     "iters": 500,
+     "sec_engine": 0.251320667,
+     "cpu_engine_sec": 0.089526,
+     "sec_solve": 0.2516349170000467,
+     "cpu_solve": 0.089754,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513184.9284658
+  },
+  {
+   "name": "40_10_7.txt",
+   "idx": 87,
+   "family": "large_i40_j10",
+   "n": 320,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261304,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 40,
+     "min_fill": 0.8783754367105617,
+     "last_fill": 0.8988917629669444,
+     "iters": 500,
+     "sec_engine": 0.241417375,
+     "cpu_engine_sec": 0.086593,
+     "sec_solve": 0.241720833000727,
+     "cpu_solve": 0.08689399999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513184.949412
+  },
+  {
+   "name": "40_10_8.txt",
+   "idx": 88,
+   "family": "large_i40_j10",
+   "n": 320,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261305,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 43,
+     "min_fill": 0.8171916151572158,
+     "last_fill": 0.941604407417361,
+     "iters": 500,
+     "sec_engine": 0.223588958,
+     "cpu_engine_sec": 0.080796,
+     "sec_solve": 0.22397199999977602,
+     "cpu_solve": 0.08100599999999991,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513184.932749
+  },
+  {
+   "name": "40_10_9.txt",
+   "idx": 89,
+   "family": "large_i40_j10",
+   "n": 320,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261306,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 39,
+     "min_fill": 0.8561142837946788,
+     "last_fill": 0.868016662187584,
+     "iters": 500,
+     "sec_engine": 0.139748625,
+     "cpu_engine_sec": 0.08512,
+     "sec_solve": 0.13996229199983645,
+     "cpu_solve": 0.08532800000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513185.01557
+  },
+  {
+   "name": "40_35_0.txt",
+   "idx": 90,
+   "family": "large_i40_j35",
+   "n": 400,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261307,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 41,
+     "min_fill": 0.8720649690943295,
+     "last_fill": 0.9038202096210696,
+     "iters": 500,
+     "sec_engine": 0.19648775,
+     "cpu_engine_sec": 0.130472,
+     "sec_solve": 0.1968472920016211,
+     "cpu_solve": 0.13074000000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513185.1287072
+  },
+  {
+   "name": "40_35_1.txt",
+   "idx": 91,
+   "family": "large_i40_j35",
+   "n": 400,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261308,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 40,
+     "min_fill": 0.871792192958882,
+     "last_fill": 0.8737721714592851,
+     "iters": 500,
+     "sec_engine": 0.208276583,
+     "cpu_engine_sec": 0.136752,
+     "sec_solve": 0.20868283299932955,
+     "cpu_solve": 0.13708500000000012,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513185.1425438
+  },
+  {
+   "name": "40_35_2.txt",
+   "idx": 92,
+   "family": "large_i40_j35",
+   "n": 400,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261309,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 39,
+     "min_fill": 0.8729293200752486,
+     "last_fill": 0.9276629266326256,
+     "iters": 500,
+     "sec_engine": 0.229738417,
+     "cpu_engine_sec": 0.151032,
+     "sec_solve": 0.22992183300084434,
+     "cpu_solve": 0.151213,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513185.180313
+  },
+  {
+   "name": "40_35_3.txt",
+   "idx": 93,
+   "family": "large_i40_j35",
+   "n": 400,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261310,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 37,
+     "min_fill": 0.885268744961032,
+     "last_fill": 0.885268744961032,
+     "iters": 500,
+     "sec_engine": 0.229772917,
+     "cpu_engine_sec": 0.14888,
+     "sec_solve": 0.22997729200142203,
+     "cpu_solve": 0.14908100000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513185.246568
+  },
+  {
+   "name": "40_35_4.txt",
+   "idx": 94,
+   "family": "large_i40_j35",
+   "n": 400,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261311,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 39,
+     "min_fill": 0.8683801397473797,
+     "last_fill": 0.9154588820209622,
+     "iters": 500,
+     "sec_engine": 0.186605459,
+     "cpu_engine_sec": 0.128662,
+     "sec_solve": 0.18694854199929978,
+     "cpu_solve": 0.12895500000000004,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513185.316572
+  },
+  {
+   "name": "40_35_5.txt",
+   "idx": 95,
+   "family": "large_i40_j35",
+   "n": 400,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261312,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 37,
+     "min_fill": 0.8572873555495835,
+     "last_fill": 0.9138910911045418,
+     "iters": 500,
+     "sec_engine": 0.1813835,
+     "cpu_engine_sec": 0.134882,
+     "sec_solve": 0.18161241699999664,
+     "cpu_solve": 0.13510799999999978,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513185.3250911
+  },
+  {
+   "name": "40_35_6.txt",
+   "idx": 96,
+   "family": "large_i40_j35",
+   "n": 400,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261313,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 37,
+     "min_fill": 0.8811475409836066,
+     "last_fill": 0.8878147675356087,
+     "iters": 500,
+     "sec_engine": 0.196787625,
+     "cpu_engine_sec": 0.140687,
+     "sec_solve": 0.19696220900004846,
+     "cpu_solve": 0.140857,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513185.378156
+  },
+  {
+   "name": "40_35_7.txt",
+   "idx": 97,
+   "family": "large_i40_j35",
+   "n": 400,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261314,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 37,
+     "min_fill": 0.9065637597420049,
+     "last_fill": 0.906975275463585,
+     "iters": 500,
+     "sec_engine": 0.239547625,
+     "cpu_engine_sec": 0.15005,
+     "sec_solve": 0.2398475000009057,
+     "cpu_solve": 0.15023600000000004,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513185.4875689
+  },
+  {
+   "name": "40_35_8.txt",
+   "idx": 98,
+   "family": "large_i40_j35",
+   "n": 400,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261315,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 38,
+     "min_fill": 0.8949079548508465,
+     "last_fill": 0.8949079548508465,
+     "iters": 500,
+     "sec_engine": 0.266552042,
+     "cpu_engine_sec": 0.155365,
+     "sec_solve": 0.2667331250013376,
+     "cpu_solve": 0.15554400000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513185.584152
+  },
+  {
+   "name": "40_35_9.txt",
+   "idx": 99,
+   "family": "large_i40_j35",
+   "n": 400,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261316,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 39,
+     "min_fill": 0.8876165681268476,
+     "last_fill": 0.8915452835259339,
+     "iters": 500,
+     "sec_engine": 0.249160209,
+     "cpu_engine_sec": 0.139365,
+     "sec_solve": 0.24986558299860917,
+     "cpu_solve": 0.14006699999999994,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513185.628983
+  },
+  {
+   "name": "40_60_0.txt",
+   "idx": 100,
+   "family": "large_i40_j60",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261317,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 44,
+     "min_fill": 0.9291037355549584,
+     "last_fill": 0.9323669712442891,
+     "iters": 500,
+     "sec_engine": 0.476404375,
+     "cpu_engine_sec": 0.294363,
+     "sec_solve": 0.47672200000306475,
+     "cpu_solve": 0.2946770000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513185.978267
+  },
+  {
+   "name": "40_60_1.txt",
+   "idx": 101,
+   "family": "large_i40_j60",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261318,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 43,
+     "min_fill": 0.8750352727761355,
+     "last_fill": 0.886443496371943,
+     "iters": 500,
+     "sec_engine": 0.52117925,
+     "cpu_engine_sec": 0.266231,
+     "sec_solve": 0.5214464589989802,
+     "cpu_solve": 0.26646499999999995,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513186.1072068
+  },
+  {
+   "name": "40_60_2.txt",
+   "idx": 102,
+   "family": "large_i40_j60",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261319,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 40,
+     "min_fill": 0.9076612469766192,
+     "last_fill": 0.9154061408223596,
+     "iters": 500,
+     "sec_engine": 0.639761584,
+     "cpu_engine_sec": 0.288759,
+     "sec_solve": 0.6399960419985291,
+     "cpu_solve": 0.28898899999999994,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513186.270546
+  },
+  {
+   "name": "40_60_3.txt",
+   "idx": 103,
+   "family": "large_i40_j60",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261320,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 40,
+     "min_fill": 0.8996986697124429,
+     "last_fill": 0.8996986697124429,
+     "iters": 500,
+     "sec_engine": 0.625654209,
+     "cpu_engine_sec": 0.292467,
+     "sec_solve": 0.6259453330021643,
+     "cpu_solve": 0.292754,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513186.3476229
+  },
+  {
+   "name": "40_60_4.txt",
+   "idx": 104,
+   "family": "large_i40_j60",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261321,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 41,
+     "min_fill": 0.9366588282719699,
+     "last_fill": 0.9724761488847085,
+     "iters": 500,
+     "sec_engine": 0.619166292,
+     "cpu_engine_sec": 0.289658,
+     "sec_solve": 0.6193982500008133,
+     "cpu_solve": 0.2898870000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513186.599034
+  },
+  {
+   "name": "40_60_5.txt",
+   "idx": 105,
+   "family": "large_i40_j60",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261322,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 43,
+     "min_fill": 0.881771365224402,
+     "last_fill": 0.8839740661112604,
+     "iters": 500,
+     "sec_engine": 0.514189625,
+     "cpu_engine_sec": 0.282221,
+     "sec_solve": 0.5146824580006069,
+     "cpu_solve": 0.2826310000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513186.623534
+  },
+  {
+   "name": "40_60_6.txt",
+   "idx": 106,
+   "family": "large_i40_j60",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261323,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 38,
+     "min_fill": 0.8845915076592313,
+     "last_fill": 0.9023562214458479,
+     "iters": 500,
+     "sec_engine": 0.457482834,
+     "cpu_engine_sec": 0.290484,
+     "sec_solve": 0.45802720899882843,
+     "cpu_solve": 0.29081,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513186.730121
+  },
+  {
+   "name": "40_60_7.txt",
+   "idx": 107,
+   "family": "large_i40_j60",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261324,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 43,
+     "min_fill": 0.8915049717817791,
+     "last_fill": 0.8936179790378931,
+     "iters": 500,
+     "sec_engine": 0.41628925,
+     "cpu_engine_sec": 0.263634,
+     "sec_solve": 0.41652912499921513,
+     "cpu_solve": 0.263868,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513186.765684
+  },
+  {
+   "name": "40_60_8.txt",
+   "idx": 108,
+   "family": "large_i40_j60",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261325,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 43,
+     "min_fill": 0.9282272910507928,
+     "last_fill": 0.9544181671593658,
+     "iters": 500,
+     "sec_engine": 0.485509792,
+     "cpu_engine_sec": 0.290989,
+     "sec_solve": 0.4857633749998058,
+     "cpu_solve": 0.29123699999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513187.0862951
+  },
+  {
+   "name": "40_60_9.txt",
+   "idx": 109,
+   "family": "large_i40_j60",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261326,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 42,
+     "min_fill": 0.9309137328675088,
+     "last_fill": 0.9348118785272777,
+     "iters": 500,
+     "sec_engine": 0.471817125,
+     "cpu_engine_sec": 0.282955,
+     "sec_solve": 0.47229454099942814,
+     "cpu_solve": 0.2834269999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513187.0986428
+  },
+  {
+   "name": "40_85_0.txt",
+   "idx": 110,
+   "family": "large_i40_j85",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261327,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 43,
+     "min_fill": 0.9172063961300726,
+     "last_fill": 0.9338823568933082,
+     "iters": 500,
+     "sec_engine": 1.222444875,
+     "cpu_engine_sec": 0.670017,
+     "sec_solve": 1.2229084999999031,
+     "cpu_solve": 0.670464,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513187.9572558
+  },
+  {
+   "name": "40_85_1.txt",
+   "idx": 111,
+   "family": "large_i40_j85",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261328,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 42,
+     "min_fill": 0.9156775732330019,
+     "last_fill": 0.9162056570814298,
+     "iters": 500,
+     "sec_engine": 1.3240675,
+     "cpu_engine_sec": 0.67726,
+     "sec_solve": 1.3244904589992075,
+     "cpu_solve": 0.6775960000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513188.0982652
+  },
+  {
+   "name": "40_85_2.txt",
+   "idx": 112,
+   "family": "large_i40_j85",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261329,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 41,
+     "min_fill": 0.9246170384305294,
+     "last_fill": 0.9318879333512496,
+     "iters": 500,
+     "sec_engine": 1.394667917,
+     "cpu_engine_sec": 0.710252,
+     "sec_solve": 1.3951671659997373,
+     "cpu_solve": 0.710699,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513188.4840372
+  },
+  {
+   "name": "40_85_3.txt",
+   "idx": 113,
+   "family": "large_i40_j85",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261330,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 44,
+     "min_fill": 0.916865090029562,
+     "last_fill": 0.916865090029562,
+     "iters": 500,
+     "sec_engine": 1.26570425,
+     "cpu_engine_sec": 0.682367,
+     "sec_solve": 1.2660421670007054,
+     "cpu_solve": 0.682701,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513188.812106
+  },
+  {
+   "name": "40_85_4.txt",
+   "idx": 114,
+   "family": "large_i40_j85",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261331,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 44,
+     "min_fill": 0.9194322762698199,
+     "last_fill": 0.9214911986025262,
+     "iters": 500,
+     "sec_engine": 1.075067375,
+     "cpu_engine_sec": 0.640167,
+     "sec_solve": 1.0929635829998006,
+     "cpu_solve": 0.640733,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513189.0961459
+  },
+  {
+   "name": "40_85_5.txt",
+   "idx": 115,
+   "family": "large_i40_j85",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261332,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 43,
+     "min_fill": 0.9185995028218221,
+     "last_fill": 0.9185995028218221,
+     "iters": 500,
+     "sec_engine": 1.089493875,
+     "cpu_engine_sec": 0.66074,
+     "sec_solve": 1.0897650839979178,
+     "cpu_solve": 0.661006,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513189.190915
+  },
+  {
+   "name": "40_85_6.txt",
+   "idx": 116,
+   "family": "large_i40_j85",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261333,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 42,
+     "min_fill": 0.8996633969363075,
+     "last_fill": 0.9166373286750873,
+     "iters": 500,
+     "sec_engine": 1.075171917,
+     "cpu_engine_sec": 0.668137,
+     "sec_solve": 1.0756843330018455,
+     "cpu_solve": 0.6686130000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513189.562863
+  },
+  {
+   "name": "40_85_7.txt",
+   "idx": 117,
+   "family": "large_i40_j85",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261334,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 42,
+     "min_fill": 0.9300631550658425,
+     "last_fill": 0.9321318194033862,
+     "iters": 500,
+     "sec_engine": 1.088309375,
+     "cpu_engine_sec": 0.645679,
+     "sec_solve": 1.0887954999998328,
+     "cpu_solve": 0.646036,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513189.903434
+  },
+  {
+   "name": "40_85_8.txt",
+   "idx": 118,
+   "family": "large_i40_j85",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261335,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 42,
+     "min_fill": 0.9220938591776404,
+     "last_fill": 0.954343254501478,
+     "iters": 500,
+     "sec_engine": 1.168533875,
+     "cpu_engine_sec": 0.713075,
+     "sec_solve": 1.169107375000749,
+     "cpu_solve": 0.7136429999999998,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.366739
+  },
+  {
+   "name": "40_85_9.txt",
+   "idx": 119,
+   "family": "large_i40_j85",
+   "n": 1000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261336,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 39,
+     "min_fill": 0.939812214458479,
+     "last_fill": 0.9409264982531578,
+     "iters": 500,
+     "sec_engine": 1.049635792,
+     "cpu_engine_sec": 0.696982,
+     "sec_solve": 1.0499761249993753,
+     "cpu_solve": 0.697319,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.817808
+  },
+  {
+   "name": "60_10_0.txt",
+   "idx": 120,
+   "family": "large_i60_j10",
+   "n": 480,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261337,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 65,
+     "min_fill": 0.8283848427841978,
+     "last_fill": 0.9055139747379737,
+     "iters": 500,
+     "sec_engine": 0.162779541,
+     "cpu_engine_sec": 0.102463,
+     "sec_solve": 0.1630098750028992,
+     "cpu_solve": 0.10268800000000011,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.067608
+  },
+  {
+   "name": "60_10_1.txt",
+   "idx": 121,
+   "family": "large_i60_j10",
+   "n": 480,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261338,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 66,
+     "min_fill": 0.8375974200483741,
+     "last_fill": 0.8633576323568933,
+     "iters": 500,
+     "sec_engine": 0.175316209,
+     "cpu_engine_sec": 0.107013,
+     "sec_solve": 0.17566891600290546,
+     "cpu_solve": 0.10736000000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.167714
+  },
+  {
+   "name": "60_10_2.txt",
+   "idx": 122,
+   "family": "large_i60_j10",
+   "n": 480,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261339,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 58,
+     "min_fill": 0.8451162321956464,
+     "last_fill": 0.8451162321956464,
+     "iters": 500,
+     "sec_engine": 0.184222,
+     "cpu_engine_sec": 0.123634,
+     "sec_solve": 0.1844487910020689,
+     "cpu_solve": 0.12384899999999988,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.253046
+  },
+  {
+   "name": "60_10_3.txt",
+   "idx": 123,
+   "family": "large_i60_j10",
+   "n": 480,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261340,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 59,
+     "min_fill": 0.8310897608169847,
+     "last_fill": 0.8729578742273583,
+     "iters": 500,
+     "sec_engine": 0.183870917,
+     "cpu_engine_sec": 0.119137,
+     "sec_solve": 0.184073417000036,
+     "cpu_solve": 0.11933699999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.353148
+  },
+  {
+   "name": "60_10_4.txt",
+   "idx": 124,
+   "family": "large_i60_j10",
+   "n": 480,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261341,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 64,
+     "min_fill": 0.8315345337274926,
+     "last_fill": 0.88532551733405,
+     "iters": 500,
+     "sec_engine": 0.183073625,
+     "cpu_engine_sec": 0.108375,
+     "sec_solve": 0.18327933300315635,
+     "cpu_solve": 0.108576,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.437408
+  },
+  {
+   "name": "60_10_5.txt",
+   "idx": 125,
+   "family": "large_i60_j10",
+   "n": 480,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261342,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 59,
+     "min_fill": 0.8530690674549852,
+     "last_fill": 0.888350241870465,
+     "iters": 500,
+     "sec_engine": 0.165734791,
+     "cpu_engine_sec": 0.118724,
+     "sec_solve": 0.16590633300074842,
+     "cpu_solve": 0.11889399999999994,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.530262
+  },
+  {
+   "name": "60_10_6.txt",
+   "idx": 126,
+   "family": "large_i60_j10",
+   "n": 480,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261343,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 58,
+     "min_fill": 0.8463669040580489,
+     "last_fill": 0.8463669040580489,
+     "iters": 500,
+     "sec_engine": 0.173305208,
+     "cpu_engine_sec": 0.119368,
+     "sec_solve": 0.17392341700178804,
+     "cpu_solve": 0.11993099999999979,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.543054
+  },
+  {
+   "name": "60_10_7.txt",
+   "idx": 127,
+   "family": "large_i60_j10",
+   "n": 480,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261344,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 59,
+     "min_fill": 0.8601158962644451,
+     "last_fill": 0.9434627788228971,
+     "iters": 500,
+     "sec_engine": 0.165691167,
+     "cpu_engine_sec": 0.123789,
+     "sec_solve": 0.16589100000055623,
+     "cpu_solve": 0.12398600000000015,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.604287
+  },
+  {
+   "name": "60_10_8.txt",
+   "idx": 128,
+   "family": "large_i60_j10",
+   "n": 480,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261345,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 62,
+     "min_fill": 0.851185165278151,
+     "last_fill": 0.8594541117979038,
+     "iters": 500,
+     "sec_engine": 0.175866875,
+     "cpu_engine_sec": 0.114699,
+     "sec_solve": 0.17608429200117826,
+     "cpu_solve": 0.11490500000000003,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.707316
+  },
+  {
+   "name": "60_10_9.txt",
+   "idx": 129,
+   "family": "large_i60_j10",
+   "n": 480,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261346,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 59,
+     "min_fill": 0.8479178984144047,
+     "last_fill": 0.8836461972588014,
+     "iters": 500,
+     "sec_engine": 0.157448042,
+     "cpu_engine_sec": 0.105762,
+     "sec_solve": 0.15773008299947833,
+     "cpu_solve": 0.10604099999999983,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.702243
+  },
+  {
+   "name": "60_35_0.txt",
+   "idx": 130,
+   "family": "large_i60_j35",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261347,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 60,
+     "min_fill": 0.8941437113679118,
+     "last_fill": 0.8956859715130341,
+     "iters": 500,
+     "sec_engine": 0.316979375,
+     "cpu_engine_sec": 0.192969,
+     "sec_solve": 0.31719183300083387,
+     "cpu_solve": 0.1931790000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.922674
+  },
+  {
+   "name": "60_35_1.txt",
+   "idx": 131,
+   "family": "large_i60_j35",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261348,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 59,
+     "min_fill": 0.8981826122010212,
+     "last_fill": 0.9029410776672937,
+     "iters": 500,
+     "sec_engine": 0.27702675,
+     "cpu_engine_sec": 0.181856,
+     "sec_solve": 0.27727466600117623,
+     "cpu_solve": 0.1820999999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513190.980902
+  },
+  {
+   "name": "60_35_2.txt",
+   "idx": 132,
+   "family": "large_i60_j35",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261349,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 57,
+     "min_fill": 0.8951357162053212,
+     "last_fill": 0.9394144719161516,
+     "iters": 500,
+     "sec_engine": 0.305873667,
+     "cpu_engine_sec": 0.191283,
+     "sec_solve": 0.3060985410011199,
+     "cpu_solve": 0.191504,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513191.01811
+  },
+  {
+   "name": "60_35_3.txt",
+   "idx": 133,
+   "family": "large_i60_j35",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261350,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 54,
+     "min_fill": 0.912554420854609,
+     "last_fill": 0.930586199946251,
+     "iters": 500,
+     "sec_engine": 0.334015084,
+     "cpu_engine_sec": 0.19771,
+     "sec_solve": 0.334267499998532,
+     "cpu_solve": 0.19795200000000013,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513191.15357
+  },
+  {
+   "name": "60_35_4.txt",
+   "idx": 134,
+   "family": "large_i60_j35",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261351,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 58,
+     "min_fill": 0.8674368449341575,
+     "last_fill": 0.9864633163128191,
+     "iters": 500,
+     "sec_engine": 0.26700825,
+     "cpu_engine_sec": 0.186923,
+     "sec_solve": 0.2672141670009296,
+     "cpu_solve": 0.18712799999999996,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513191.191285
+  },
+  {
+   "name": "60_35_5.txt",
+   "idx": 135,
+   "family": "large_i60_j35",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261352,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 57,
+     "min_fill": 0.9049492743886052,
+     "last_fill": 0.9049492743886052,
+     "iters": 500,
+     "sec_engine": 0.310764917,
+     "cpu_engine_sec": 0.206888,
+     "sec_solve": 0.311090957999113,
+     "cpu_solve": 0.20715799999999984,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513191.330587
+  },
+  {
+   "name": "60_35_6.txt",
+   "idx": 136,
+   "family": "large_i60_j35",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261353,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 54,
+     "min_fill": 0.8740012765385649,
+     "last_fill": 0.941557041117979,
+     "iters": 500,
+     "sec_engine": 0.352648125,
+     "cpu_engine_sec": 0.203387,
+     "sec_solve": 0.3528586250031367,
+     "cpu_solve": 0.20359400000000005,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513191.507755
+  },
+  {
+   "name": "60_35_7.txt",
+   "idx": 137,
+   "family": "large_i60_j35",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261354,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 55,
+     "min_fill": 0.9076259742004837,
+     "last_fill": 0.928693227626982,
+     "iters": 500,
+     "sec_engine": 0.482957125,
+     "cpu_engine_sec": 0.205567,
+     "sec_solve": 0.4831538329999603,
+     "cpu_solve": 0.20576100000000008,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513191.8149602
+  },
+  {
+   "name": "60_35_8.txt",
+   "idx": 138,
+   "family": "large_i60_j35",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261355,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 59,
+     "min_fill": 0.8763198736898683,
+     "last_fill": 0.9173804084923408,
+     "iters": 500,
+     "sec_engine": 0.42400175,
+     "cpu_engine_sec": 0.180728,
+     "sec_solve": 0.424271542000497,
+     "cpu_solve": 0.18099600000000005,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513191.823616
+  },
+  {
+   "name": "60_35_9.txt",
+   "idx": 139,
+   "family": "large_i60_j35",
+   "n": 600,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261356,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 56,
+     "min_fill": 0.9211099166890621,
+     "last_fill": 0.923331765654394,
+     "iters": 500,
+     "sec_engine": 0.439458083,
+     "cpu_engine_sec": 0.215462,
+     "sec_solve": 0.4396580829998129,
+     "cpu_solve": 0.21565899999999982,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513191.948621
+  },
+  {
+   "name": "60_60_0.txt",
+   "idx": 140,
+   "family": "large_i60_j60",
+   "n": 900,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261357,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 61,
+     "min_fill": 0.9079105079279763,
+     "last_fill": 0.9079105079279763,
+     "iters": 500,
+     "sec_engine": 0.851789958,
+     "cpu_engine_sec": 0.38699,
+     "sec_solve": 0.8521860830005608,
+     "cpu_solve": 0.38738,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513192.553958
+  },
+  {
+   "name": "60_60_1.txt",
+   "idx": 141,
+   "family": "large_i60_j60",
+   "n": 900,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261358,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 62,
+     "min_fill": 0.9213648884708412,
+     "last_fill": 0.9314196452566514,
+     "iters": 500,
+     "sec_engine": 0.840328875,
+     "cpu_engine_sec": 0.388445,
+     "sec_solve": 0.8405695830006152,
+     "cpu_solve": 0.3886839999999998,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513192.658952
+  },
+  {
+   "name": "60_60_2.txt",
+   "idx": 142,
+   "family": "large_i60_j60",
+   "n": 900,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261359,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 60,
+     "min_fill": 0.9274838753023381,
+     "last_fill": 0.9274838753023381,
+     "iters": 500,
+     "sec_engine": 0.900536917,
+     "cpu_engine_sec": 0.422275,
+     "sec_solve": 0.9007929580002383,
+     "cpu_solve": 0.422528,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513192.726346
+  },
+  {
+   "name": "60_60_3.txt",
+   "idx": 143,
+   "family": "large_i60_j60",
+   "n": 900,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261360,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 62,
+     "min_fill": 0.9364948938457404,
+     "last_fill": 0.9435843859177641,
+     "iters": 500,
+     "sec_engine": 0.905181708,
+     "cpu_engine_sec": 0.399987,
+     "sec_solve": 0.9057400839992624,
+     "cpu_solve": 0.40053799999999984,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513192.85641
+  },
+  {
+   "name": "60_60_4.txt",
+   "idx": 144,
+   "family": "large_i60_j60",
+   "n": 900,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261361,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 65,
+     "min_fill": 0.9164838081160979,
+     "last_fill": 0.9177244020424618,
+     "iters": 500,
+     "sec_engine": 0.707165792,
+     "cpu_engine_sec": 0.411656,
+     "sec_solve": 0.7075855840012082,
+     "cpu_solve": 0.412026,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513193.263912
+  },
+  {
+   "name": "60_60_5.txt",
+   "idx": 145,
+   "family": "large_i60_j60",
+   "n": 900,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261362,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 63,
+     "min_fill": 0.9209624428916958,
+     "last_fill": 0.937949475947326,
+     "iters": 500,
+     "sec_engine": 0.65116,
+     "cpu_engine_sec": 0.388697,
+     "sec_solve": 0.6514149590002489,
+     "cpu_solve": 0.38895,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513193.381943
+  },
+  {
+   "name": "60_60_6.txt",
+   "idx": 146,
+   "family": "large_i60_j60",
+   "n": 900,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261363,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 58,
+     "min_fill": 0.9349190405804891,
+     "last_fill": 0.9430579817253426,
+     "iters": 500,
+     "sec_engine": 0.70702925,
+     "cpu_engine_sec": 0.408837,
+     "sec_solve": 0.7076723749996745,
+     "cpu_solve": 0.40947299999999975,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513193.566742
+  },
+  {
+   "name": "60_60_7.txt",
+   "idx": 147,
+   "family": "large_i60_j60",
+   "n": 900,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261364,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 65,
+     "min_fill": 0.8897295753829616,
+     "last_fill": 0.9160827062617576,
+     "iters": 500,
+     "sec_engine": 0.630945209,
+     "cpu_engine_sec": 0.37814,
+     "sec_solve": 0.631292083999142,
+     "cpu_solve": 0.378479,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513193.700136
+  },
+  {
+   "name": "60_60_8.txt",
+   "idx": 148,
+   "family": "large_i60_j60",
+   "n": 900,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261365,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 61,
+     "min_fill": 0.9320360790110186,
+     "last_fill": 0.9409261623219565,
+     "iters": 500,
+     "sec_engine": 0.714389875,
+     "cpu_engine_sec": 0.426206,
+     "sec_solve": 0.7147284580023552,
+     "cpu_solve": 0.426539,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513193.9821491
+  },
+  {
+   "name": "60_60_9.txt",
+   "idx": 149,
+   "family": "large_i60_j60",
+   "n": 900,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261366,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 62,
+     "min_fill": 0.8929924751410911,
+     "last_fill": 0.9127092851384037,
+     "iters": 500,
+     "sec_engine": 0.6739465,
+     "cpu_engine_sec": 0.376853,
+     "sec_solve": 0.6742783750014496,
+     "cpu_solve": 0.3771739999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513194.0584362
+  },
+  {
+   "name": "60_85_0.txt",
+   "idx": 150,
+   "family": "large_i60_j85",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261367,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 69,
+     "min_fill": 0.934452096210696,
+     "last_fill": 0.9477237301800592,
+     "iters": 500,
+     "sec_engine": 1.623740459,
+     "cpu_engine_sec": 0.891036,
+     "sec_solve": 1.6245103340006608,
+     "cpu_solve": 0.8917999999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513195.200618
+  },
+  {
+   "name": "60_85_1.txt",
+   "idx": 151,
+   "family": "large_i60_j85",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261368,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 66,
+     "min_fill": 0.9285585192152647,
+     "last_fill": 0.9328433216877183,
+     "iters": 500,
+     "sec_engine": 1.650841584,
+     "cpu_engine_sec": 0.915782,
+     "sec_solve": 1.6512091250006051,
+     "cpu_solve": 0.9161460000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513195.367378
+  },
+  {
+   "name": "60_85_2.txt",
+   "idx": 152,
+   "family": "large_i60_j85",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261369,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 61,
+     "min_fill": 0.9356658156409567,
+     "last_fill": 0.9751316850309056,
+     "iters": 500,
+     "sec_engine": 1.884008625,
+     "cpu_engine_sec": 1.060068,
+     "sec_solve": 1.884765625,
+     "cpu_solve": 1.060816,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513195.891499
+  },
+  {
+   "name": "60_85_3.txt",
+   "idx": 153,
+   "family": "large_i60_j85",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261370,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 65,
+     "min_fill": 0.9119460494490729,
+     "last_fill": 0.9147900429991938,
+     "iters": 500,
+     "sec_engine": 1.691684167,
+     "cpu_engine_sec": 0.912364,
+     "sec_solve": 1.6926199160006945,
+     "cpu_solve": 0.9131129999999998,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513195.758986
+  },
+  {
+   "name": "60_85_4.txt",
+   "idx": 154,
+   "family": "large_i60_j85",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261371,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 64,
+     "min_fill": 0.9138255845202903,
+     "last_fill": 0.9419769551195915,
+     "iters": 500,
+     "sec_engine": 1.377401083,
+     "cpu_engine_sec": 0.861461,
+     "sec_solve": 1.3779057920000923,
+     "cpu_solve": 0.8619360000000005,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513196.582607
+  },
+  {
+   "name": "60_85_5.txt",
+   "idx": 155,
+   "family": "large_i60_j85",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261372,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 63,
+     "min_fill": 0.9299402042461704,
+     "last_fill": 0.9437573904864284,
+     "iters": 500,
+     "sec_engine": 1.771803041,
+     "cpu_engine_sec": 0.924475,
+     "sec_solve": 1.7726656250015367,
+     "cpu_solve": 0.92516,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513197.143518
+  },
+  {
+   "name": "60_85_6.txt",
+   "idx": 156,
+   "family": "large_i60_j85",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261373,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 61,
+     "min_fill": 0.929563289438323,
+     "last_fill": 0.9482706261757592,
+     "iters": 500,
+     "sec_engine": 2.193768292,
+     "cpu_engine_sec": 1.009576,
+     "sec_solve": 2.194485584001086,
+     "cpu_solve": 1.0102889999999998,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513197.957152
+  },
+  {
+   "name": "60_85_7.txt",
+   "idx": 157,
+   "family": "large_i60_j85",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261374,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 61,
+     "min_fill": 0.9371758263907551,
+     "last_fill": 0.9373243079817254,
+     "iters": 500,
+     "sec_engine": 1.843797125,
+     "cpu_engine_sec": 0.861474,
+     "sec_solve": 1.8446005419973517,
+     "cpu_solve": 0.8622749999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513197.739756
+  },
+  {
+   "name": "60_85_8.txt",
+   "idx": 158,
+   "family": "large_i60_j85",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261375,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 62,
+     "min_fill": 0.9028053614619725,
+     "last_fill": 0.9324240795485085,
+     "iters": 500,
+     "sec_engine": 2.076360208,
+     "cpu_engine_sec": 0.981954,
+     "sec_solve": 2.077349082999717,
+     "cpu_solve": 0.982907,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513199.225892
+  },
+  {
+   "name": "60_85_9.txt",
+   "idx": 159,
+   "family": "large_i60_j85",
+   "n": 1500,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261376,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 64,
+     "min_fill": 0.9345189465197528,
+     "last_fill": 0.93971613813491,
+     "iters": 500,
+     "sec_engine": 1.8683745,
+     "cpu_engine_sec": 0.892188,
+     "sec_solve": 1.8689736250016722,
+     "cpu_solve": 0.8927669999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513199.2584288
+  },
+  {
+   "name": "80_10_0.txt",
+   "idx": 160,
+   "family": "large_i80_j10",
+   "n": 640,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261377,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 86,
+     "min_fill": 0.8067320612738511,
+     "last_fill": 0.8757766729373824,
+     "iters": 500,
+     "sec_engine": 0.33172825,
+     "cpu_engine_sec": 0.119835,
+     "sec_solve": 0.33251066600132617,
+     "cpu_solve": 0.12061300000000008,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513198.0741398
+  },
+  {
+   "name": "80_10_1.txt",
+   "idx": 161,
+   "family": "large_i80_j10",
+   "n": 640,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261378,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 84,
+     "min_fill": 0.8444349637194303,
+     "last_fill": 0.8546378661650094,
+     "iters": 500,
+     "sec_engine": 0.21854375,
+     "cpu_engine_sec": 0.123672,
+     "sec_solve": 0.21909387499908917,
+     "cpu_solve": 0.12421900000000008,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513198.178
+  },
+  {
+   "name": "80_10_2.txt",
+   "idx": 162,
+   "family": "large_i80_j10",
+   "n": 640,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261379,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 79,
+     "min_fill": 0.8334762160709487,
+     "last_fill": 0.8524405401773717,
+     "iters": 500,
+     "sec_engine": 0.224417916,
+     "cpu_engine_sec": 0.142678,
+     "sec_solve": 0.22489266699994914,
+     "cpu_solve": 0.14315000000000033,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513198.300746
+  },
+  {
+   "name": "80_10_3.txt",
+   "idx": 163,
+   "family": "large_i80_j10",
+   "n": 640,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261380,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 78,
+     "min_fill": 0.8471748185971513,
+     "last_fill": 0.9227993147003494,
+     "iters": 500,
+     "sec_engine": 0.232498417,
+     "cpu_engine_sec": 0.141241,
+     "sec_solve": 0.2340691669996886,
+     "cpu_solve": 0.14157700000000029,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513198.42884
+  },
+  {
+   "name": "80_10_4.txt",
+   "idx": 164,
+   "family": "large_i80_j10",
+   "n": 640,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261381,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 83,
+     "min_fill": 0.8171916151572158,
+     "last_fill": 0.8285598629400699,
+     "iters": 500,
+     "sec_engine": 0.247714458,
+     "cpu_engine_sec": 0.133789,
+     "sec_solve": 0.24802466700202785,
+     "cpu_solve": 0.13409499999999985,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513198.550654
+  },
+  {
+   "name": "80_10_5.txt",
+   "idx": 165,
+   "family": "large_i80_j10",
+   "n": 640,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261382,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 81,
+     "min_fill": 0.8512973662993819,
+     "last_fill": 0.8849368449341575,
+     "iters": 500,
+     "sec_engine": 0.375223208,
+     "cpu_engine_sec": 0.142793,
+     "sec_solve": 0.3754893750010524,
+     "cpu_solve": 0.14305600000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513199.2327948
+  },
+  {
+   "name": "80_10_6.txt",
+   "idx": 166,
+   "family": "large_i80_j10",
+   "n": 640,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261383,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 78,
+     "min_fill": 0.8354729911314163,
+     "last_fill": 0.8967911851652781,
+     "iters": 500,
+     "sec_engine": 0.387267292,
+     "cpu_engine_sec": 0.142732,
+     "sec_solve": 0.38753300000098534,
+     "cpu_solve": 0.142994,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513199.340339
+  },
+  {
+   "name": "80_10_7.txt",
+   "idx": 167,
+   "family": "large_i80_j10",
+   "n": 640,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261384,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 80,
+     "min_fill": 0.8630129669443698,
+     "last_fill": 0.9121207336737436,
+     "iters": 500,
+     "sec_engine": 0.232675292,
+     "cpu_engine_sec": 0.137528,
+     "sec_solve": 0.23315412500232924,
+     "cpu_solve": 0.1379999999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513199.4612591
+  },
+  {
+   "name": "80_10_8.txt",
+   "idx": 168,
+   "family": "large_i80_j10",
+   "n": 640,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261385,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 84,
+     "min_fill": 0.8331386052136522,
+     "last_fill": 0.8604561945713518,
+     "iters": 500,
+     "sec_engine": 0.209084333,
+     "cpu_engine_sec": 0.127817,
+     "sec_solve": 0.20928237499902025,
+     "cpu_solve": 0.12801300000000004,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513199.4469419
+  },
+  {
+   "name": "80_10_9.txt",
+   "idx": 169,
+   "family": "large_i80_j10",
+   "n": 640,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261386,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 78,
+     "min_fill": 0.8315345337274926,
+     "last_fill": 0.8923118785272777,
+     "iters": 500,
+     "sec_engine": 0.212196083,
+     "cpu_engine_sec": 0.134644,
+     "sec_solve": 0.2124721670006693,
+     "cpu_solve": 0.13491600000000004,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513199.472787
+  },
+  {
+   "name": "80_35_0.txt",
+   "idx": 170,
+   "family": "large_i80_j35",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261387,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 80,
+     "min_fill": 0.8843529965063155,
+     "last_fill": 0.9378117441547971,
+     "iters": 500,
+     "sec_engine": 0.371944917,
+     "cpu_engine_sec": 0.229151,
+     "sec_solve": 0.3722010420024162,
+     "cpu_solve": 0.229404,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513199.714096
+  },
+  {
+   "name": "80_35_1.txt",
+   "idx": 171,
+   "family": "large_i80_j35",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261388,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 79,
+     "min_fill": 0.8891877183552809,
+     "last_fill": 0.9737368986831497,
+     "iters": 500,
+     "sec_engine": 0.492572917,
+     "cpu_engine_sec": 0.244128,
+     "sec_solve": 0.49297037499854923,
+     "cpu_solve": 0.244409,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513199.942137
+  },
+  {
+   "name": "80_35_2.txt",
+   "idx": 172,
+   "family": "large_i80_j35",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261389,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 74,
+     "min_fill": 0.8980489115829078,
+     "last_fill": 0.9164972453641494,
+     "iters": 500,
+     "sec_engine": 0.555178041,
+     "cpu_engine_sec": 0.262505,
+     "sec_solve": 0.5554917080007726,
+     "cpu_solve": 0.26278200000000007,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513200.0185769
+  },
+  {
+   "name": "80_35_3.txt",
+   "idx": 173,
+   "family": "large_i80_j35",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261390,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 78,
+     "min_fill": 0.8591588282719699,
+     "last_fill": 0.8591588282719699,
+     "iters": 500,
+     "sec_engine": 0.488332792,
+     "cpu_engine_sec": 0.231077,
+     "sec_solve": 0.48902191600063816,
+     "cpu_solve": 0.2314369999999999,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513199.966041
+  },
+  {
+   "name": "80_35_4.txt",
+   "idx": 174,
+   "family": "large_i80_j35",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261391,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 78,
+     "min_fill": 0.9098464794410105,
+     "last_fill": 0.911180462241333,
+     "iters": 500,
+     "sec_engine": 0.546444958,
+     "cpu_engine_sec": 0.262749,
+     "sec_solve": 0.5466735409972898,
+     "cpu_solve": 0.262976,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513200.2624261
+  },
+  {
+   "name": "80_35_5.txt",
+   "idx": 175,
+   "family": "large_i80_j35",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261392,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 79,
+     "min_fill": 0.9033714055361461,
+     "last_fill": 0.9540681268476217,
+     "iters": 500,
+     "sec_engine": 0.406828333,
+     "cpu_engine_sec": 0.230719,
+     "sec_solve": 0.40726250000079744,
+     "cpu_solve": 0.23101100000000008,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513200.35099
+  },
+  {
+   "name": "80_35_6.txt",
+   "idx": 176,
+   "family": "large_i80_j35",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261393,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 72,
+     "min_fill": 0.8907246036011824,
+     "last_fill": 0.8907857430798173,
+     "iters": 500,
+     "sec_engine": 0.449576708,
+     "cpu_engine_sec": 0.241022,
+     "sec_solve": 0.45000112500201794,
+     "cpu_solve": 0.24144100000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513200.4184399
+  },
+  {
+   "name": "80_35_7.txt",
+   "idx": 177,
+   "family": "large_i80_j35",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261394,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 77,
+     "min_fill": 0.8995095404461166,
+     "last_fill": 0.9146899355012094,
+     "iters": 500,
+     "sec_engine": 0.437172458,
+     "cpu_engine_sec": 0.239758,
+     "sec_solve": 0.4381185829988681,
+     "cpu_solve": 0.24019100000000027,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513200.463456
+  },
+  {
+   "name": "80_35_8.txt",
+   "idx": 178,
+   "family": "large_i80_j35",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261395,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 77,
+     "min_fill": 0.867192958882021,
+     "last_fill": 0.8926562080085998,
+     "iters": 500,
+     "sec_engine": 0.447052833,
+     "cpu_engine_sec": 0.234301,
+     "sec_solve": 0.44731366700216313,
+     "cpu_solve": 0.23455999999999988,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513200.711627
+  },
+  {
+   "name": "80_35_9.txt",
+   "idx": 179,
+   "family": "large_i80_j35",
+   "n": 800,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261396,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 78,
+     "min_fill": 0.8817616232195646,
+     "last_fill": 0.9288880677237302,
+     "iters": 500,
+     "sec_engine": 0.444702,
+     "cpu_engine_sec": 0.243094,
+     "sec_solve": 0.4449656249998952,
+     "cpu_solve": 0.2433510000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513200.800456
+  },
+  {
+   "name": "80_60_0.txt",
+   "idx": 180,
+   "family": "large_i80_j60",
+   "n": 1200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261397,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 81,
+     "min_fill": 0.9179951625907015,
+     "last_fill": 0.9373861193227627,
+     "iters": 500,
+     "sec_engine": 0.91276275,
+     "cpu_engine_sec": 0.536225,
+     "sec_solve": 0.9132782080014294,
+     "cpu_solve": 0.536637,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513201.334757
+  },
+  {
+   "name": "80_60_1.txt",
+   "idx": 181,
+   "family": "large_i80_j60",
+   "n": 1200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261398,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 81,
+     "min_fill": 0.9239485353399624,
+     "last_fill": 0.9387496640687987,
+     "iters": 500,
+     "sec_engine": 0.900866209,
+     "cpu_engine_sec": 0.531859,
+     "sec_solve": 0.9012751249974826,
+     "cpu_solve": 0.5322630000000004,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513201.3672059
+  },
+  {
+   "name": "80_60_2.txt",
+   "idx": 182,
+   "family": "large_i80_j60",
+   "n": 1200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261399,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 82,
+     "min_fill": 0.9318150362805697,
+     "last_fill": 0.9318150362805697,
+     "iters": 500,
+     "sec_engine": 0.871751417,
+     "cpu_engine_sec": 0.544877,
+     "sec_solve": 0.8721901660028379,
+     "cpu_solve": 0.5452570000000001,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513201.588435
+  },
+  {
+   "name": "80_60_3.txt",
+   "idx": 183,
+   "family": "large_i80_j60",
+   "n": 1200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261400,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 87,
+     "min_fill": 0.9355139747379737,
+     "last_fill": 0.9355139747379737,
+     "iters": 500,
+     "sec_engine": 0.75763825,
+     "cpu_engine_sec": 0.466873,
+     "sec_solve": 0.7580885419993137,
+     "cpu_solve": 0.46728499999999995,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513201.563512
+  },
+  {
+   "name": "80_60_4.txt",
+   "idx": 184,
+   "family": "large_i80_j60",
+   "n": 1200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261401,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 83,
+     "min_fill": 0.9175120935232465,
+     "last_fill": 0.9263333109379199,
+     "iters": 500,
+     "sec_engine": 0.787033541,
+     "cpu_engine_sec": 0.513273,
+     "sec_solve": 0.7873469999976805,
+     "cpu_solve": 0.5135799999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513202.125014
+  },
+  {
+   "name": "80_60_5.txt",
+   "idx": 185,
+   "family": "large_i80_j60",
+   "n": 1200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261402,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 82,
+     "min_fill": 0.9283707336737436,
+     "last_fill": 0.9493573636119322,
+     "iters": 500,
+     "sec_engine": 0.790945458,
+     "cpu_engine_sec": 0.51769,
+     "sec_solve": 0.7913384999992559,
+     "cpu_solve": 0.5180789999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513202.357388
+  },
+  {
+   "name": "80_60_6.txt",
+   "idx": 186,
+   "family": "large_i80_j60",
+   "n": 1200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261403,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 83,
+     "min_fill": 0.9225685299650631,
+     "last_fill": 0.9303453372749261,
+     "iters": 500,
+     "sec_engine": 0.813696375,
+     "cpu_engine_sec": 0.538564,
+     "sec_solve": 0.8161208749988873,
+     "cpu_solve": 0.5389620000000002,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513202.408614
+  },
+  {
+   "name": "80_60_7.txt",
+   "idx": 187,
+   "family": "large_i80_j60",
+   "n": 1200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261404,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 84,
+     "min_fill": 0.8944591507659232,
+     "last_fill": 0.913099973125504,
+     "iters": 500,
+     "sec_engine": 0.775040084,
+     "cpu_engine_sec": 0.511083,
+     "sec_solve": 0.7755355830013286,
+     "cpu_solve": 0.511574,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513202.515124
+  },
+  {
+   "name": "80_60_8.txt",
+   "idx": 188,
+   "family": "large_i80_j60",
+   "n": 1200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261405,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 85,
+     "min_fill": 0.9288605213652245,
+     "last_fill": 0.9721986697124428,
+     "iters": 500,
+     "sec_engine": 0.796144791,
+     "cpu_engine_sec": 0.533418,
+     "sec_solve": 0.7964596249985334,
+     "cpu_solve": 0.5337300000000003,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513202.924001
+  },
+  {
+   "name": "80_60_9.txt",
+   "idx": 189,
+   "family": "large_i80_j60",
+   "n": 1200,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261406,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 82,
+     "min_fill": 0.934739317387799,
+     "last_fill": 0.9554514915345337,
+     "iters": 500,
+     "sec_engine": 0.778191833,
+     "cpu_engine_sec": 0.505927,
+     "sec_solve": 0.7786238329972548,
+     "cpu_solve": 0.5063530000000003,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513203.139186
+  },
+  {
+   "name": "80_85_0.txt",
+   "idx": 190,
+   "family": "large_i80_j85",
+   "n": 2000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261407,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 85,
+     "min_fill": 0.9345582504703037,
+     "last_fill": 0.9512815775329213,
+     "iters": 500,
+     "sec_engine": 1.988879166,
+     "cpu_engine_sec": 1.207475,
+     "sec_solve": 1.9895412080004462,
+     "cpu_solve": 1.208078,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513204.4051142
+  },
+  {
+   "name": "80_85_1.txt",
+   "idx": 191,
+   "family": "large_i80_j85",
+   "n": 2000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261408,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 84,
+     "min_fill": 0.9276730045686643,
+     "last_fill": 0.9315227761354474,
+     "iters": 500,
+     "sec_engine": 2.005858375,
+     "cpu_engine_sec": 1.181479,
+     "sec_solve": 2.0062689160004084,
+     "cpu_solve": 1.181886,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513204.526458
+  },
+  {
+   "name": "80_85_2.txt",
+   "idx": 192,
+   "family": "large_i80_j85",
+   "n": 2000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261409,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 82,
+     "min_fill": 0.9356641359849502,
+     "last_fill": 0.939697661918839,
+     "iters": 500,
+     "sec_engine": 2.020276667,
+     "cpu_engine_sec": 1.21112,
+     "sec_solve": 2.0212098749980214,
+     "cpu_solve": 1.2119380000000004,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513204.951197
+  },
+  {
+   "name": "80_85_3.txt",
+   "idx": 193,
+   "family": "large_i80_j85",
+   "n": 2000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261410,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 84,
+     "min_fill": 0.9204921392098898,
+     "last_fill": 0.9284318731523784,
+     "iters": 500,
+     "sec_engine": 2.076949792,
+     "cpu_engine_sec": 1.17699,
+     "sec_solve": 2.077459500000259,
+     "cpu_solve": 1.177496,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513205.651187
+  },
+  {
+   "name": "80_85_4.txt",
+   "idx": 194,
+   "family": "large_i80_j85",
+   "n": 2000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261411,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 85,
+     "min_fill": 0.9389374496103198,
+     "last_fill": 0.9556160978231658,
+     "iters": 500,
+     "sec_engine": 2.165905542,
+     "cpu_engine_sec": 1.236709,
+     "sec_solve": 2.1667779170020367,
+     "cpu_solve": 1.2375629999999997,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513206.584374
+  },
+  {
+   "name": "80_85_5.txt",
+   "idx": 195,
+   "family": "large_i80_j85",
+   "n": 2000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261412,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 82,
+     "min_fill": 0.9291161650094061,
+     "last_fill": 0.9330499193765117,
+     "iters": 500,
+     "sec_engine": 2.097777375,
+     "cpu_engine_sec": 1.204396,
+     "sec_solve": 2.098735042000044,
+     "cpu_solve": 1.205343,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513206.64541
+  },
+  {
+   "name": "80_85_6.txt",
+   "idx": 196,
+   "family": "large_i80_j85",
+   "n": 2000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261413,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 83,
+     "min_fill": 0.9397803009943564,
+     "last_fill": 0.9446932948132223,
+     "iters": 500,
+     "sec_engine": 2.178224792,
+     "cpu_engine_sec": 1.228419,
+     "sec_solve": 2.178754458000185,
+     "cpu_solve": 1.228926,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513207.645795
+  },
+  {
+   "name": "80_85_7.txt",
+   "idx": 197,
+   "family": "large_i80_j85",
+   "n": 2000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261414,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 84,
+     "min_fill": 0.9237076726686375,
+     "last_fill": 0.9306033324375168,
+     "iters": 500,
+     "sec_engine": 2.061713875,
+     "cpu_engine_sec": 1.162505,
+     "sec_solve": 2.062476458999299,
+     "cpu_solve": 1.163255,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513207.7189739
+  },
+  {
+   "name": "80_85_8.txt",
+   "idx": 198,
+   "family": "large_i80_j85",
+   "n": 2000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261415,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 83,
+     "min_fill": 0.9325678581026606,
+     "last_fill": 0.9511280569739318,
+     "iters": 500,
+     "sec_engine": 2.083658458,
+     "cpu_engine_sec": 1.162054,
+     "sec_solve": 2.0846621669988963,
+     "cpu_solve": 1.163033,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513208.7361221
+  },
+  {
+   "name": "80_85_9.txt",
+   "idx": 199,
+   "family": "large_i80_j85",
+   "n": 2000,
+   "W": 1220,
+   "H": 2440,
+   "rot": 1,
+   "lns_seed": 20261416,
+   "lns": {
+    "LNS-Classical-BSSF|maxside": {
+     "bins": 82,
+     "min_fill": 0.9251011152915882,
+     "last_fill": 0.9251011152915882,
+     "iters": 500,
+     "sec_engine": 1.962264833,
+     "cpu_engine_sec": 1.144501,
+     "sec_solve": 1.9627591669996036,
+     "cpu_solve": 1.14499,
+     "valid": true,
+     "errs": []
+    }
+   },
+   "done_ts": 1797513209.111627
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "note": "Extended validation accounting. validation_summary.json (canonical runs) is kept unchanged; this file adds the corrected Greedy-Evolved rerun and the two complementary clean LargeScale-R protocols. Validation_checks_total counts every validated layout; primary_distinct_layouts counts distinct primary layouts (canonical 15872 + 200 corrected LargeScale greedy layouts + 1200 clean LargeScale layouts).",
+ "canonical": {
+  "n_small_instances": 2096,
+  "n_large_instances": 200,
+  "total_validated_layouts": 15872,
+  "invalid_total": 0
+ },
+ "greedy_engine_rerun": {
+  "n_instances": 2296,
+  "layouts_validated": 2296,
+  "invalid": 0,
+  "bin_mismatches_vs_canonical": 0,
+  "note": "Corrected Greedy-Evolved via the frozen LNS engine with zero iterations. The 2096 small layouts replace the old slow-path measurements (identical bin counts); the 200 LargeScale-R layouts are new primary layouts."
+ },
+ "new_large_clean": {
+  "large_clean_t43": {
+   "mode": "time",
+   "time_limit_s": 43.0,
+   "iter_limit": 0,
+   "n_instances": 200,
+   "n_methods": 3,
+   "n_layouts": 600,
+   "invalid": 0,
+   "zero_iter_instances": 0
+  },
+  "large_clean_iter500": {
+   "mode": "iter",
+   "time_limit_s": 0.0,
+   "iter_limit": 500,
+   "n_instances": 200,
+   "n_methods": 3,
+   "n_layouts": 600,
+   "invalid": 0,
+   "zero_iter_instances": 0
+  }
+ },
+ "validation_checks_total": 19368,
+ "primary_distinct_layouts": 17272,
+ "invalid_total": 0,
+ "deterministic_revalidation": {
+  "n_layouts": 800,
+  "invalid": 0,
+  "bin_or_iter_mismatches": 0,
+  "min_fill_mismatches": 0,
+  "note": "Separate independent re-solve of the 200 corrected greedy layouts and 600 deterministic 500-iteration layouts; these 800 layouts are already counted in the clean/greedy blocks and are not double-counted in validation_checks_total."
+ }
+}
